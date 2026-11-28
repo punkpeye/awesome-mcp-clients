@@ -899,7 +899,7 @@ Think n8n + ChatGPT. **FLUJO** is a desktop application that integrates with MCP
 <tr><th align="left">License</th><td>GPL-3.0</td></tr>
 <tr><th align="left">Type</th><td>Mobile app</td></tr>
 <tr><th align="left">Platforms</th><td>Android</td></tr>
-<tr><th align="left">Pricing</th><td>Free</td></tr>
+<tr><th align="left">Pricing</th><td>Free Demo; paid Full capacity; GPL-3.0 source</td></tr>
 <tr><th align="left">Programming Languages</th><td>Kotlin</td></tr>
 </table>
 
@@ -909,6 +909,8 @@ Think n8n + ChatGPT. **FLUJO** is a desktop application that integrates with MCP
 * Built-in MCP host server (`127.0.0.1:8765`, Bearer auth) that exposes the phone's own tools to other agents.
 * Works with cloud APIs (OpenAI, Anthropic, Gemini, OpenRouter, DeepSeek and others), any custom OpenAI-compatible gateway, and self-hosted Ollama / LM Studio / llama.cpp / vLLM.
 * Built-in tools: files across app sandbox, phone storage, SAF and SFTP; persistent shell and SSH (including Cloudflare Access); multi-tab agent browser; reading and operating the screen of other Android apps via the Accessibility API.
+
+[Demo APK, capacity limits and setup](https://silentfish.dev/download). Includes 76 built-in tools/Code Mode, assistant profiles, scoped memory and compatible on-device models. Bring your own model/API access.
 
 ### Goose
 
