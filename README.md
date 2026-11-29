@@ -1611,6 +1611,20 @@ Self-hosted multi-agent AI runtime. Acts as both an MCP client and an MCP server
 
 `npm install -g @swarmclawai/swarmclaw`
 
+### Sol Next
+
+<table>
+<tr><th align="left">GitHub</th><td>https://github.com/chongyangzhang92-hub/Sol-Next</td></tr>
+<tr><th align="left">Website</th><td>https://chongyangzhang92-hub.github.io/Sol-Next/</td></tr>
+<tr><th align="left">License</th><td>Apache-2.0</td></tr>
+<tr><th align="left">Type</th><td>Android app, CLI, MCP Server</td></tr>
+<tr><th align="left">Platforms</th><td>Android 10–16, Linux, macOS, Windows</td></tr>
+<tr><th align="left">Pricing</th><td>Free &amp; Open Source</td></tr>
+<tr><th align="left">Programming Languages</th><td>Rust, Kotlin</td></tr>
+</table>
+
+Fast, token-efficient open-source Android AI agent with built-in MCP/A2A client support, zero-dependency Rust `stdio` MCP server (`sol-mcp`), isolated background virtual display, offline voice, and BYOK / local Ollama model connectivity.
+
 ### Tambo
 
 <table>
