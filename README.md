@@ -720,6 +720,20 @@ DeepChat is a cross-platform desktop AI assistant, MCP client. DeepChat brings t
 
 </details>
 
+### Destiny
+
+<table>
+<tr><th align="left">GitHub</th><td>https://github.com/karany97/destiny</td></tr>
+<tr><th align="left">Website</th><td>https://nandai.org/</td></tr>
+<tr><th align="left">License</th><td>MIT (CLI/MCP suite)</td></tr>
+<tr><th align="left">Type</th><td>Desktop app, CLI</td></tr>
+<tr><th align="left">Platforms</th><td>MacOS</td></tr>
+<tr><th align="left">Pricing</th><td>Free</td></tr>
+<tr><th align="left">Programming Languages</th><td>Swift, Python</td></tr>
+</table>
+
+Destiny is a native macOS Swift 6 / Metal 3 offline AI workstation paired with an open MIT 12-tool MCP suite and `mcp-audit` security CLI. Supports local Apple Silicon inference with zero telemetry alongside pre-commit security hooks and Homebrew installation.
+
 ### Dexto
 
 <table>
