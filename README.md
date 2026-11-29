@@ -64,6 +64,7 @@ A curated list of awesome Model Context Protocol (MCP) clients.
     - [Glue](#glue)
     - [HyperChat](#hyperchat)
     - [JDBCX](#jdbcx)
+    - [Jarvis Workshop](#jarvis-workshop)
     - [kibitz](#kibitz)
     - [LangBot](#LangBot)
     - [Klavis AI](#klavis-ai)
@@ -992,6 +993,25 @@ JDBCX extends JDBC by providing enhanced support for data formats and compressio
 ![JDBC Client - DBeaver](./screenshots/jdbcx/dbeaver.png)
 </details>
 
+### Jarvis Workshop
+
+<table>
+<tr><th align="left">GitHub</th><td>https://github.com/vyva360-byte/jarvis-workshop</td></tr>
+<tr><th align="left">Website</th><td>-</td></tr>
+<tr><th align="left">License</th><td>MIT</td></tr>
+<tr><th align="left">Type</th><td>Desktop app</td></tr>
+<tr><th align="left">Platforms</th><td>Windows</td></tr>
+<tr><th align="left">Pricing</th><td>Free</td></tr>
+<tr><th align="left">Programming Languages</th><td>Python, JavaScript</td></tr>
+</table>
+
+Jarvis Workshop is a local voice assistant for Windows. It answers out loud, shows your Markdown or Obsidian notes as a 3D graph and answers from them, and controls the PC through built-in tools. It loads the MCP servers already configured for Claude Code or OpenCode and exposes their tools to the model. Works with OpenRouter, Gemini, Ollama or any OpenAI-compatible server.
+
+<details>
+<summary>Screenshots</summary>
+
+![](./screenshots/jarvis-workshop/jarvis-workshop.png)
+</details>
 ### kibitz
 
 <table>
