@@ -98,6 +98,7 @@ A curated list of awesome Model Context Protocol (MCP) clients.
     - [Vercade](#vercade)
     - [VS Code GitHub Copilot](#vs-code-github-copilot)
     - [Windsurf](#windsurf)
+    - [Wisa](#wisa)
     - [Witsy](#witsy)
     - [Enconvo](#enconvo)
     - [y-cli](#y-cli)
@@ -1806,6 +1807,20 @@ The first agentic IDE, and then some. The Windsurf Editor is where the work of d
 ![Adding New MCP Server](./screenshots/windsurf/easy-add-mcp-servers.png)
 ![Settings Interface](./screenshots/windsurf/settings-cascade-mcp.png)
 </details>
+
+### Wisa
+
+<table>
+<tr><th align="left">GitHub</th><td>https://github.com/smokeyduck/wisa-studio</td></tr>
+<tr><th align="left">Website</th><td>https://smokeyduck.github.io/wisa-studio/en/</td></tr>
+<tr><th align="left">License</th><td>Mixed MIT and scoped PolyForm Strict 1.0.0; see <a href="https://github.com/smokeyduck/wisa-studio/blob/main/LICENSE-SCOPE.md">license scope</a></td></tr>
+<tr><th align="left">Type</th><td>Desktop app</td></tr>
+<tr><th align="left">Platforms</th><td>Windows, macOS, Linux</td></tr>
+<tr><th align="left">Pricing</th><td>Free download; model and connected-service usage may cost extra</td></tr>
+<tr><th align="left">Programming Languages</th><td>TypeScript</td></tr>
+</table>
+
+[Wisa](https://github.com/smokeyduck/wisa-studio) is an oh-my-pi-based desktop workspace for parallel coding-agent sessions, split views and supported model-provider choice. Its MCP interface provides server configuration, connection status and tool discovery; see the [MCP setup guide](https://smokeyduck.github.io/wisa-studio/en/mcp/).
 
 ### Witsy
 
