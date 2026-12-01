@@ -1478,7 +1478,7 @@ A terminal client for Ollama, with support for MCP servers.
 <tr><th align="left">Programming Languages</th><td>Go</td></tr>
 </table>
 
-San is a terminal-native runtime for specialized AI agents that runs Model Context Protocol (MCP) servers unmodified, alongside Claude Code skills, plugins, and subagents. It is provider-agnostic (Anthropic, OpenAI, Google, DeepSeek, Moonshot, Qwen, MiniMax, GLM), ships as a single ~12 MB binary with zero runtime dependencies, and adds swappable search backends, custom personas, sandboxed subagents, lifecycle hooks, and a self-evolving memory loop.
+San is a model-agnostic terminal agent harness. Its Model Context Protocol (MCP) client connects to configured servers over stdio or HTTP, discovers their tools, and makes them available to agents.
 
 ### Slack MCP Client
 
