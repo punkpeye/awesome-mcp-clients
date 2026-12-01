@@ -1466,6 +1466,20 @@ A terminal client for Ollama, with support for MCP servers.
 
 </details>
 
+### San
+
+<table>
+<tr><th align="left">GitHub</th><td>https://github.com/genai-io/san</td></tr>
+<tr><th align="left">Website</th><td>https://genai-io.github.io/san/</td></tr>
+<tr><th align="left">License</th><td>Apache 2.0</td></tr>
+<tr><th align="left">Type</th><td>Terminal / CLI</td></tr>
+<tr><th align="left">Platforms</th><td>MacOS, Linux, Windows</td></tr>
+<tr><th align="left">Pricing</th><td>Free</td></tr>
+<tr><th align="left">Programming Languages</th><td>Go</td></tr>
+</table>
+
+San is a model-agnostic terminal agent harness. Its Model Context Protocol (MCP) client connects to configured servers over stdio or HTTP, discovers their tools, and makes them available to agents.
+
 ### Slack MCP Client
 
 <table>
