@@ -84,6 +84,7 @@ A curated list of awesome Model Context Protocol (MCP) clients.
     - [Nerve](#nerve)
     - [NextChat](#nextchat)
     - [Octomind](#octomind)
+    - [OpenWork](#openwork)
     - [oterm](#oterm)
     - [Slack MCP Client](#slack-mcp-client)
     - [Runbear](#runbear)
@@ -1443,6 +1444,20 @@ Light and Fast AI Assistant, with Claude, DeepSeek, GPT4, Gemini Pro & MCP suppo
 ![](https://github.com/ChatGPTNextWeb/NextChat/blob/main/docs/images/cover.png)
 
 </details>
+
+### OpenWork
+
+<table>
+<tr><th align="left">GitHub</th><td>https://github.com/different-ai/openwork</td></tr>
+<tr><th align="left">Website</th><td>https://openworklabs.com</td></tr>
+<tr><th align="left">License</th><td>MIT</td></tr>
+<tr><th align="left">Type</th><td>Desktop app</td></tr>
+<tr><th align="left">Platforms</th><td>macOS, Windows, Linux</td></tr>
+<tr><th align="left">Pricing</th><td>Free (Open Source)</td></tr>
+<tr><th align="left">Programming Languages</th><td>TypeScript</td></tr>
+</table>
+
+**OpenWork** is an open-source desktop AI agent workspace powered by OpenCode. Connect local or remote MCP servers, run interactive MCP Apps inline in chat, bring your own keys or local models (Ollama, LM Studio), and share skills and MCP connections across a team.
 
 ### oterm
 
