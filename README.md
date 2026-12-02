@@ -34,6 +34,7 @@ A curated list of awesome Model Context Protocol (MCP) clients.
     - [Agent Bridge](#agent-bridge)
     - [AgentOne](#agentone)
     - [AIaW](#aiaw)
+    - [aiFetchly](#aifetchly)
     - [Ano](#ano)
     - [AstrBot](#AstrBot)
     - [Autohand Code CLI](#autohand-code-cli)
@@ -276,6 +277,20 @@ AIaW is a cross-platform, full-featured and lightweight AI Chat client with full
 ![](./screenshots/aiaw/dark.png)
 
 </details>
+
+### aiFetchly
+
+<table>
+  <tr><th align="left">GitHub</th><td>https://github.com/robertzengcn/aiFetchly</td></tr>
+<tr><th align="left">Website</th><td>https://www.aifetchly.com</td></tr>
+<tr><th align="left">License</th><td>Apache 2.0</td></tr>
+<tr><th align="left">Type</th><td>Desktop app</td></tr>
+<tr><th align="left">Platforms</th><td>Windows, MacOS, Linux</td></tr>
+<tr><th align="left">Pricing</th><td>Freemium (Plus from $10/mo)</td></tr>
+<tr><th align="left">Programming Languages</th><td>TypeScript, Vue</td></tr>
+</table>
+
+aiFetchly is an open-source, local-first desktop AI agent for business automation: research, document processing, customer communication, scheduled workflows, plugins, and a local knowledge base. Free Community edition; Plus from $10/mo.
 
 ### Ano
 
