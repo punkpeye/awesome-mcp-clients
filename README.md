@@ -101,6 +101,7 @@ A curated list of awesome Model Context Protocol (MCP) clients.
     - [Witsy](#witsy)
     - [Enconvo](#enconvo)
     - [y-cli](#y-cli)
+    - [YPipe](#ypipe)
     - [Yume](#yume)
     - [Zed](#zed)
     - [MindPal](#mindpal)
@@ -1873,6 +1874,20 @@ A tiny command-line interface chat application that brings AI conversations to y
 ![MCP Demo](./screenshots/y-cli/mcp.gif)
 
 </details>
+
+### YPipe
+
+<table>
+<tr><th align="left">GitHub</th><td>https://github.com/iunera/ypipe</td></tr>
+<tr><th align="left">Website</th><td>https://ypipe.com/</td></tr>
+<tr><th align="left">License</th><td>Proprietary (Apache-2.0 open-weights extractor)</td></tr>
+<tr><th align="left">Type</th><td>Desktop app, CLI, Docker</td></tr>
+<tr><th align="left">Platforms</th><td>Windows, MacOS, Linux, Docker</td></tr>
+<tr><th align="left">Pricing</th><td>Free Community Edition, Paid Enterprise</td></tr>
+<tr><th align="left">Programming Languages</th><td>Java</td></tr>
+</table>
+
+Local-first neuro-symbolic AI platform and MCP client by iunera for running compact on-premise models (800M–32B via Ollama, llama.cpp, vLLM, or cloud endpoints). Includes 1-click MCP Couplings with bundled Node.js, Python (`uv`), and Java (JBang) runtimes so local stdio and HTTP MCP servers run without separate environment setup, plus the deterministic `ypipe Manifold Engine` for multi-step MCP tool chaining, scoped RAG (`KnowledgePipe Context`), and verbatim span-grounded extraction.
 
 ### Yume
 
