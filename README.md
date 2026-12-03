@@ -1089,14 +1089,22 @@ Kiro is an AI assistant and IDE built to assist developers. Kiro helps you do yo
 
 <table>
 <tr><th align="left">GitHub</th><td>https://github.com/madebyzan/knovum</td></tr>
-<tr><th align="left">License</th><td>Source-available (Free for personal use)</td></tr>
+<tr><th align="left">Website</th><td>https://madebyzan.github.io/knovum/</td></tr>
+<tr><th align="left">License</th><td>MIT</td></tr>
 <tr><th align="left">Type</th><td>Desktop app</td></tr>
 <tr><th align="left">Platforms</th><td>MacOS, Windows</td></tr>
 <tr><th align="left">Pricing</th><td>Free</td></tr>
 <tr><th align="left">Programming Languages</th><td>Rust, TypeScript, Vue</td></tr>
 </table>
 
-Local-first desktop visual AI knowledge workspace on an infinite canvas, featuring local RAG (LanceDB/SQLite) and Model Context Protocol (MCP) tool integration.
+Knovum is a local-first desktop workspace for the material you collect — notes, PDFs, webpages, recordings, video — where AI answers cite the exact page, paragraph or timestamp they came from. It uses external MCP servers as agent tools, and exposes your own library through a loopback-only MCP server, so another agent on your machine can search and read your Space without the files leaving it.
+
+<details>
+<summary>Screenshots</summary>
+
+![Knovum](./screenshots/knovum/showcase.png)
+
+</details>
 
 ### LibreChat
 
