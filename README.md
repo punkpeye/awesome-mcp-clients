@@ -83,6 +83,7 @@ A curated list of awesome Model Context Protocol (MCP) clients.
     - [MCP SuperAssistant](#mcp-superassistant)
     - [Nerve](#nerve)
     - [NextChat](#nextchat)
+    - [Ninja Builder](#ninja-builder)
     - [Octomind](#octomind)
     - [oterm](#oterm)
     - [Slack MCP Client](#slack-mcp-client)
@@ -1441,6 +1442,27 @@ Light and Fast AI Assistant, with Claude, DeepSeek, GPT4, Gemini Pro & MCP suppo
 <summary>Screenshots</summary>
 
 ![](https://github.com/ChatGPTNextWeb/NextChat/blob/main/docs/images/cover.png)
+
+</details>
+
+### Ninja Builder
+
+<table>
+<tr><th align="left">GitHub</th><td>-</td></tr>
+<tr><th align="left">Website</th><td>https://ninjabuilder.app</td></tr>
+<tr><th align="left">License</th><td>Proprietary</td></tr>
+<tr><th align="left">Type</th><td>Desktop app</td></tr>
+<tr><th align="left">Platforms</th><td>Windows, MacOS, Linux</td></tr>
+<tr><th align="left">Pricing</th><td>Paid (14-day free trial)</td></tr>
+<tr><th align="left">Programming Languages</th><td>-</td></tr>
+</table>
+
+Ninja Builder runs the AI account you already have (Claude, ChatGPT/Codex, Gemini, GitHub Copilot, Cursor) or a local model via Ollama or an OpenAI-compatible server as a team of agents that plan, build and check work. It supports MCP servers, and has a live preview beside the chat with click-to-comment, a built-in Git client with checkpoints, and memory of your corrections.
+
+<details>
+<summary>Screenshots</summary>
+
+[Demo video](https://youtu.be/Ep5b-n10Tq0)
 
 </details>
 
