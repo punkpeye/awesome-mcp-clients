@@ -1097,7 +1097,7 @@ Kiro is an AI assistant and IDE built to assist developers. Kiro helps you do yo
 <tr><th align="left">Programming Languages</th><td>Rust, TypeScript, Vue</td></tr>
 </table>
 
-Knovum is a local-first desktop workspace for the material you collect — notes, PDFs, webpages, recordings, video — where AI answers cite the exact page, paragraph or timestamp they came from. It uses external MCP servers as agent tools, and exposes your own library through a loopback-only MCP server, so another agent on your machine can search and read your Space without the files leaving it.
+Knovum is a local-first desktop knowledge workspace that connects to external MCP servers as agent tools and exposes your own library through a loopback-only MCP server.
 
 <details>
 <summary>Screenshots</summary>
