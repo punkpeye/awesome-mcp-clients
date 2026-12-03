@@ -1882,12 +1882,12 @@ A tiny command-line interface chat application that brings AI conversations to y
 <tr><th align="left">Website</th><td>https://yardlet.app</td></tr>
 <tr><th align="left">License</th><td>MIT</td></tr>
 <tr><th align="left">Type</th><td>Desktop app</td></tr>
-<tr><th align="left">Platforms</th><td>MacOS</td></tr>
+<tr><th align="left">Platforms</th><td>macOS, iOS, Android</td></tr>
 <tr><th align="left">Pricing</th><td>Free</td></tr>
 <tr><th align="left">Programming Languages</th><td>Swift</td></tr>
 </table>
 
-Native macOS app for running Codex, Claude Code and other coding agent CLIs side by side in one window. It connects to remote MCP servers (OAuth, access tokens or API keys) and local stdio servers, keeps their sign-ins in the macOS Keychain, and offers the same connectors, such as Gmail, GitHub and Slack, to the agents it runs through its own MCP server. Each agent keeps its own CLI, sign-in and session history.
+Native macOS Agentic Development Environment (ADE) with iOS and Android companion apps for running 10 coding agent CLIs (Claude Code, Codex, Antigravity CLI, OpenCode, Cursor Agent, Pi, Grok Build, Hermes, Kiro CLI, and Kimi Code) side by side in one window. It connects to remote MCP servers (OAuth, access tokens, or API keys) and local stdio servers, stores sign-ins in the macOS Keychain, and exposes shared connectors (including Gmail, Google Calendar/Drive, GitHub, and Slack) to agents through its per-session MCP server. Supports MCP Code Mode for sandboxed JavaScript tool-call chaining with per-inner-call approvals, while keeping each agent's own CLI, sign-in, and native session history intact.
 
 <details>
 <summary>Screenshots</summary>
