@@ -79,6 +79,7 @@ A curated list of awesome Model Context Protocol (MCP) clients.
     - [McPico](#mcpico)
     - [MCP Simple Slackbot](#mcp-simple-slackbot)
     - [Memex](#memex)
+    - [Mixdog](#mixdog)
     - [MCPOmni Connect](#mcpomni-connect)
     - [MCP SuperAssistant](#mcp-superassistant)
     - [Nerve](#nerve)
@@ -1380,6 +1381,20 @@ Add MCP Capabilities to Chatgpt, Gemini, Grok, Google AI Studio, DeepSeek, AI St
 ![](./screenshots/mcp-superassistant/chatgpt.jpg)
 
 </details>
+
+### Mixdog
+
+<table>
+<tr><th align="left">GitHub</th><td>https://github.com/tribgames/mixdog</td></tr>
+<tr><th align="left">Website</th><td>https://mixdog.ai/</td></tr>
+<tr><th align="left">License</th><td>Apache-2.0</td></tr>
+<tr><th align="left">Type</th><td>Desktop app</td></tr>
+<tr><th align="left">Platforms</th><td>Windows, macOS, Linux</td></tr>
+<tr><th align="left">Pricing</th><td>Free</td></tr>
+<tr><th align="left">Programming Languages</th><td>Rust, TypeScript</td></tr>
+</table>
+
+**Mixdog** is an open-source desktop coding agent and multi-agent workspace with native MCP server support. It works with existing Claude, ChatGPT/Codex, Grok, and Muse Code subscriptions, API keys, or local models, mixes models by role in parallel (Solo to Swarm), and includes an embedded tree-sitter/ast-grep code graph and auto reasoning effort.
 
 ### Nerve
 
