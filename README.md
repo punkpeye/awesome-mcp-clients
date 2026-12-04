@@ -86,6 +86,7 @@ A curated list of awesome Model Context Protocol (MCP) clients.
     - [Octomind](#octomind)
     - [oterm](#oterm)
     - [Slack MCP Client](#slack-mcp-client)
+    - [RailCall](#railcall)
     - [Runbear](#runbear)
     - [Superinterface](#superinterface)
     - [SeekChat](#seekchat)
@@ -1496,6 +1497,20 @@ Key features:
 
 ![](./screenshots/slack-mcp-client/demo.gif)
 </details>
+
+### RailCall
+
+<table>
+<tr><th align="left">GitHub</th><td>-</td></tr>
+<tr><th align="left">Website</th><td>https://railcall.ai</td></tr>
+<tr><th align="left">License</th><td>Proprietary</td></tr>
+<tr><th align="left">Type</th><td>Desktop app, Web app</td></tr>
+<tr><th align="left">Platforms</th><td>macOS, Windows, Linux, Web</td></tr>
+<tr><th align="left">Pricing</th><td>Freemium</td></tr>
+<tr><th align="left">Programming Languages</th><td>TypeScript, Rust</td></tr>
+</table>
+
+**RailCall** is a local-first and metered multi-model AI workspace and MCP client for macOS, Windows, Linux, and Web. It connects to local stdio and remote HTTP/SSE MCP servers with pre-dispatch SHA-256 tool-manifest hash pinning (`notifications/tools/list_changed` drift protection), runs local Apple Silicon models alongside 20-model consensus synthesis, and signs WebCrypto-verifiable Ed25519 per-task cost receipts.
 
 ### Runbear
 
