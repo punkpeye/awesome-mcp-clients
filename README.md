@@ -51,6 +51,7 @@ A curated list of awesome Model Context Protocol (MCP) clients.
     - [console-chat-gpt](#console-chat-gpt)
     - [ContextKit](#contextkit)
     - [Copilot-MCP](#copilot-mcp)
+    - [Cosvexa](#cosvexa)
     - [Cursor](#cursor)
     - [Continue](#continue)
     - [DeepChat](#deepchat)
@@ -651,6 +652,20 @@ VSCode extension that acts as a Model Context Protocol (MCP) client, enabling in
 ![](./screenshots/copilot-mcp/preview.png)
 
 </details>
+
+### Cosvexa
+
+<table>
+<tr><th align="left">GitHub</th><td>-</td></tr>
+<tr><th align="left">Website</th><td>https://cosvexa.ai/desktop</td></tr>
+<tr><th align="left">License</th><td>Proprietary</td></tr>
+<tr><th align="left">Type</th><td>Desktop app</td></tr>
+<tr><th align="left">Platforms</th><td>Windows, MacOS, Linux</td></tr>
+<tr><th align="left">Pricing</th><td>Freemium</td></tr>
+<tr><th align="left">Programming Languages</th><td>TypeScript</td></tr>
+</table>
+
+Cosvexa Desktop is a multi-model chat app and code agent: GPT, Claude, Gemini, open models and the in-house Cosvexa-1 from one account and credit balance. Its code agent reads and edits files and runs commands in your folders. Add your own MCP servers (stdio, Streamable HTTP or SSE) in Settings; environment and header values are stored encrypted on the device, each tool can be set to ask before every call, and servers are never loaded from a project folder.
 
 ### Cursor
 
