@@ -69,6 +69,7 @@ A curated list of awesome Model Context Protocol (MCP) clients.
     - [Klavis AI](#klavis-ai)
     - [Kiro](#kiro)
     - [LibreChat](#librechat)
+    - [Lumzel](#lumzel)
     - [Lutra](#lutra)
     - [mcp-agent](#mcp-agent)
     - [LobeHub](#lobehub)
@@ -115,6 +116,10 @@ A curated list of awesome Model Context Protocol (MCP) clients.
     - [Qordinate](#qordinate)
     - [PraisonAI](#praisonai)
   - [Servers](#servers)
+
+### Lumzel
+
+[Lumzel](https://www.lumzel.app) is a native Rust + Tauri desktop workbench for macOS, Windows, and Linux that unifies 12 AI coding agents (Claude Code, Codex, Gemini, Cursor, Grok, Kimi, MiniMax Code, etc.) with built-in MCP client support, per-project Loadout MCP/skill profiles, and a Host MCP Gateway for remote control from ChatGPT, Grok, and 8 IM channels.
 
 ### OpenClaw
 
