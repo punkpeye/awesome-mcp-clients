@@ -63,6 +63,7 @@ A curated list of awesome Model Context Protocol (MCP) clients.
     - [Goose](#goose)
     - [Glue](#glue)
     - [HyperChat](#hyperchat)
+    - [ISHTI](#ishti)
     - [JDBCX](#jdbcx)
     - [kibitz](#kibitz)
     - [LangBot](#LangBot)
@@ -968,6 +969,26 @@ HyperChat is an open Chat client that can use various LLM APIs to provide the be
 ![](./screenshots/hyperchat/image45.png)
 ![](./screenshots/hyperchat/image46.png)
 ![](./screenshots/hyperchat/image48.png)
+
+</details>
+
+### ISHTI
+
+<table>
+<tr><th align="left">GitHub</th><td>https://github.com/ishtiaq-ahmed-dev/ishti-ai</td></tr>
+<tr><th align="left">License</th><td>MIT</td></tr>
+<tr><th align="left">Type</th><td>Desktop app</td></tr>
+<tr><th align="left">Platforms</th><td>Windows</td></tr>
+<tr><th align="left">Pricing</th><td>Free</td></tr>
+<tr><th align="left">Programming Languages</th><td>Python, TypeScript</td></tr>
+</table>
+
+A private, local-first personal assistant for Windows that is both an MCP client and an MCP server. Each tool of an added server becomes an ISHTI skill: read-only tools run directly, anything else asks the owner first. Works with Ollama or any OpenAI-compatible API, and server secrets stay in Windows Credential Manager.
+
+<details>
+<summary>Screenshots</summary>
+
+![](https://raw.githubusercontent.com/ishtiaq-ahmed-dev/ishti-ai/main/docs/screenshots/chat.png)
 
 </details>
 
