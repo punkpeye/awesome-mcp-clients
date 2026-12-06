@@ -1394,7 +1394,7 @@ Add MCP Capabilities to Chatgpt, Gemini, Grok, Google AI Studio, DeepSeek, AI St
 <tr><th align="left">Programming Languages</th><td>TypeScript</td></tr>
 </table>
 
-Mercury CLI is an open-source terminal coding agent for macOS, Linux and Windows with a built-in MCP client (`/mcp`), parallel sessions on one screen, crewmates in isolated git worktrees with file leases, 22 model providers plus local and rented GPU weights (`/localsetup` and `/llmhost`), project memory across sessions, LSP, a DAP debugger, and built-in browser and computer use.
+Mercury CLI is an open-source terminal coding agent for macOS, Linux and Windows with a built-in MCP client (`/mcp`), parallel sessions on one screen, crewmates in isolated git worktrees with file leases, 80+ model providers plus local and rented GPU weights (`/localsetup` and `/llmhost`), project memory across sessions, LSP, a DAP debugger, and built-in browser and computer use.
 
 ### Nerve
 
