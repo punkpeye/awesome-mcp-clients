@@ -48,6 +48,7 @@ A curated list of awesome Model Context Protocol (MCP) clients.
     - [Claude Code Open](#claude-code-open)
     - [ClaudeMind](#claudemind)
     - [Cline](#cline)
+    - [Cocobox](#cocobox)
     - [console-chat-gpt](#console-chat-gpt)
     - [ContextKit](#contextkit)
     - [Copilot-MCP](#copilot-mcp)
@@ -588,6 +589,27 @@ Cline can handle complex software development tasks step-by-step. With tools tha
 <summary>Screenshots</summary>
 
 ![](./screenshots/cline/cline-demo.gif)
+
+</details>
+
+### Cocobox
+
+<table>
+<tr><th align="left">GitHub</th><td>-</td></tr>
+<tr><th align="left">Website</th><td>https://cocobox.io</td></tr>
+<tr><th align="left">License</th><td>Proprietary</td></tr>
+<tr><th align="left">Type</th><td>Desktop app</td></tr>
+<tr><th align="left">Platforms</th><td>MacOS, Linux</td></tr>
+<tr><th align="left">Pricing</th><td>Free</td></tr>
+<tr><th align="left">Programming Languages</th><td>Rust</td></tr>
+</table>
+
+Cocobox runs coding agents such as Claude Code, Codex, Copilot and Gemini side by side, each on its own git worktree. MCP servers, local or remote, are added once in Settings and every agent tab gets their tools; servers already set up in other agent tools on the Mac can be imported. Server tokens and environment variables are kept in the system keychain.
+
+<details>
+<summary>Screenshots</summary>
+
+![](./screenshots/cocobox/cocobox.webp)
 
 </details>
 
