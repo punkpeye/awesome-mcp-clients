@@ -114,6 +114,7 @@ A curated list of awesome Model Context Protocol (MCP) clients.
     - [Zin MCP Client](#zin-mcp-client)
     - [Qordinate](#qordinate)
     - [PraisonAI](#praisonai)
+    - [RudderWP](#rudderwp)
   - [Servers](#servers)
 
 ### OpenClaw
@@ -2187,6 +2188,20 @@ Qordinate is a personal assistant that talks on your behalf, it knows what to sh
 </table>
 
 PraisonAI is a production-ready Multi-AI Agents framework with native MCP integration. Features fastest agent instantiation (3.77μs), 100+ LLM support via LiteLLM, agentic workflows (route/parallel/loop/repeat), built-in memory, and self-reflection. Available as Python & JavaScript SDKs.
+
+### RudderWP
+
+<table>
+<tr><th align="left">Website</th><td>https://rudderwp.com</td></tr>
+<tr><th align="left">Skills Repo</th><td>https://github.com/Bibarud/rudderwp-skills</td></tr>
+<tr><th align="left">License</th><td>GPL-2.0-or-later</td></tr>
+<tr><th align="left">Type</th><td>WordPress Plugin (Self-hosted Web App)</td></tr>
+<tr><th align="left">Platforms</th><td>WordPress 6.2+ (PHP 7.4+)</td></tr>
+<tr><th align="left">Pricing</th><td>Paid (One-time license)</td></tr>
+<tr><th align="left">Programming Languages</th><td>PHP, JavaScript</td></tr>
+</table>
+
+RudderWP is a self-hosted Remote MCP client (Streamable HTTP, JSON-RPC 2.0) built directly into WordPress Admin. Import `mcp.json` or paste any Remote MCP server URL to discover tools via `tools/list`, encrypt credentials with AES-256-CBC, run reusable `SKILL.md` playbooks, and pause every write action behind an inline Approve/Reject queue or Telegram Bot Bridge.
 
 ## Servers
 
