@@ -84,6 +84,7 @@ A curated list of awesome Model Context Protocol (MCP) clients.
     - [Nerve](#nerve)
     - [NextChat](#nextchat)
     - [Octomind](#octomind)
+    - [Openpals](#openpals)
     - [oterm](#oterm)
     - [Slack MCP Client](#slack-mcp-client)
     - [Runbear](#runbear)
@@ -1441,6 +1442,28 @@ Light and Fast AI Assistant, with Claude, DeepSeek, GPT4, Gemini Pro & MCP suppo
 <summary>Screenshots</summary>
 
 ![](https://github.com/ChatGPTNextWeb/NextChat/blob/main/docs/images/cover.png)
+
+</details>
+
+### Openpals
+
+<table>
+<tr><th align="left">GitHub</th><td>https://github.com/borjasolerme/Openpals</td></tr>
+<tr><th align="left">Website</th><td>https://github.com/borjasolerme/Openpals/releases/latest</td></tr>
+<tr><th align="left">License</th><td>Apache 2.0</td></tr>
+<tr><th align="left">Type</th><td>Desktop app, Web app</td></tr>
+<tr><th align="left">Platforms</th><td>MacOS, Linux</td></tr>
+<tr><th align="left">Pricing</th><td>Free</td></tr>
+<tr><th align="left">Programming Languages</th><td>TypeScript</td></tr>
+</table>
+
+Self-hosted chat app where every contact is an AI bot with its own memory, skills, automations and connected apps. Bots run on Claude Code or Codex, and you add any MCP server you run yourself in Apps → MCP servers, then choose which bots may use it.
+
+<details>
+<summary>Screenshots</summary>
+
+![](https://raw.githubusercontent.com/borjasolerme/Openpals/main/docs/assets/screenshots/chat.png)
+![](https://raw.githubusercontent.com/borjasolerme/Openpals/main/docs/assets/screenshots/connect-apps.png)
 
 </details>
 
