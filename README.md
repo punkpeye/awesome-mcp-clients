@@ -104,6 +104,7 @@ A curated list of awesome Model Context Protocol (MCP) clients.
     - [Yume](#yume)
     - [Zed](#zed)
     - [MindPal](#mindpal)
+    - [Minotauris](#minotauris)
     - [WhatsMCP](#whatsmcp)
     - [Runbear](#runbear)
     - [BoltAI](#boltai)
@@ -1938,6 +1939,20 @@ Key features:
 ![](./screenshots/mindpal/mcp-integration.jpg)
 
 </details>
+
+### Minotauris
+
+<table>
+<tr><th align="left">GitHub</th><td>N/A</td></tr>
+<tr><th align="left">Website</th><td>https://www.minotauris.app/download</td></tr>
+<tr><th align="left">License</th><td>Proprietary</td></tr>
+<tr><th align="left">Type</th><td>Desktop app</td></tr>
+<tr><th align="left">Platforms</th><td>Windows, MacOS</td></tr>
+<tr><th align="left">Pricing</th><td>Free</td></tr>
+<tr><th align="left">Programming Languages</th><td>TypeScript, Rust</td></tr>
+</table>
+
+Minotauris is a desktop app that works as an MCP client. It starts local servers as stdio processes and connects to remote servers over Streamable HTTP, speaks both the 2025-11-25 and 2026-07-28 protocol revisions, and signs in with an access key or browser sign-in. The client contract for server authors is at https://www.minotauris.app/mcp.
 
 ### WhatsMCP
 
