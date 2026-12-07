@@ -61,6 +61,7 @@ A curated list of awesome Model Context Protocol (MCP) clients.
     - [Enola.dev](#enola)
     - [FLUJO](#flujo)
     - [Goose](#goose)
+    - [Glow](#glow)
     - [Glue](#glue)
     - [HyperChat](#hyperchat)
     - [JDBCX](#jdbcx)
@@ -915,6 +916,20 @@ Goose is a general-purpose AI agent that can dynamically plug into new extension
 ![List Tools](./screenshots/goose/list%20tools.png)
 
 </details>
+
+### Glow
+
+<table>
+<tr><th align="left">GitHub</th><td>-</td></tr>
+<tr><th align="left">Website</th><td>https://getglow.ai</td></tr>
+<tr><th align="left">License</th><td>-</td></tr>
+<tr><th align="left">Type</th><td>Web app</td></tr>
+<tr><th align="left">Platforms</th><td>Web</td></tr>
+<tr><th align="left">Pricing</th><td>Free tier + usage-based</td></tr>
+<tr><th align="left">Programming Languages</th><td>-</td></tr>
+</table>
+
+Glow is a collaborative visual AI workflow automation platform where AI Agent steps connect directly to external Streamable HTTP and SSE MCP servers alongside 2,000+ app integrations, Python/JavaScript steps, and human-in-the-loop approvals. [Learn more.](https://docs.getglow.ai/developers/mcp/agent-tools)
 
 ### Glue
 
