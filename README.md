@@ -84,6 +84,7 @@ A curated list of awesome Model Context Protocol (MCP) clients.
     - [Nerve](#nerve)
     - [NextChat](#nextchat)
     - [Octomind](#octomind)
+    - [Olivares AI](#olivares-ai)
     - [oterm](#oterm)
     - [Slack MCP Client](#slack-mcp-client)
     - [Runbear](#runbear)
@@ -1443,6 +1444,20 @@ Light and Fast AI Assistant, with Claude, DeepSeek, GPT4, Gemini Pro & MCP suppo
 ![](https://github.com/ChatGPTNextWeb/NextChat/blob/main/docs/images/cover.png)
 
 </details>
+
+### Olivares AI
+
+<table>
+<tr><th align="left">GitHub</th><td>https://github.com/olivaresai/olivares</td></tr>
+<tr><th align="left">Website</th><td>https://olivares.ai</td></tr>
+<tr><th align="left">License</th><td>AGPL-3.0-only</td></tr>
+<tr><th align="left">Type</th><td>Web app</td></tr>
+<tr><th align="left">Platforms</th><td>Linux (server), Web (browser)</td></tr>
+<tr><th align="left">Pricing</th><td>Free (Community AGPL-3.0; optional commercial Engineer/Business builds)</td></tr>
+<tr><th align="left">Programming Languages</th><td>Go, TypeScript</td></tr>
+</table>
+
+Self-hosted Linux AI server for one builder, a team, or an organization that runs 12 official AI coding tools (Claude Code, Antigravity, Codex, OpenCode, Grok Build, Cursor CLI, and more), ACP Registry agents, and local models from any browser with zero desktop installs, deny-closed MCP tool-call checks, own-session `/session/mcp` coordination, OS-level session confinement, sealed host-proxy provider keys, host terminals, diffs, Git/PR workflows, and an Ed25519-signed audit ledger.
 
 ### oterm
 
