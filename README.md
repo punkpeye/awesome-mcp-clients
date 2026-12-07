@@ -62,6 +62,7 @@ A curated list of awesome Model Context Protocol (MCP) clients.
     - [FLUJO](#flujo)
     - [Goose](#goose)
     - [Glue](#glue)
+    - [Guaardvark](#guaardvark)
     - [HyperChat](#hyperchat)
     - [JDBCX](#jdbcx)
     - [kibitz](#kibitz)
@@ -937,6 +938,20 @@ Glue is a full-featured, thread-first team chat platform with a built-in AI agen
 ![Glue Create Issue](./screenshots/glue/glue-create-issue.png)
 
 </details>
+
+### Guaardvark
+
+<table>
+<tr><th align="left">GitHub</th><td>https://github.com/guaardvark/guaardvark</td></tr>
+<tr><th align="left">Website</th><td>https://guaardvark.com</td></tr>
+<tr><th align="left">License</th><td>MIT</td></tr>
+<tr><th align="left">Type</th><td>Self-hosted AI studio</td></tr>
+<tr><th align="left">Platforms</th><td>Linux, Windows (WSL2), Docker</td></tr>
+<tr><th align="left">Pricing</th><td>Free</td></tr>
+<tr><th align="left">Programming Languages</th><td>Python, JavaScript</td></tr>
+</table>
+
+**Guaardvark** runs chat on a local Ollama model and, as an MCP client, lets that chat call tools on the MCP servers you add in its settings. It is also an MCP server, so Claude Code, Cursor and Codex can drive its image, video, music and voice generation on your own GPU.
 
 ### HyperChat
 
