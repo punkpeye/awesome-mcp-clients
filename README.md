@@ -1675,6 +1675,7 @@ Key features:
 
 - Connects to any MCP server via Server-Sent Events (SSE).  
 - Works with the [Apify MCP Server](https://apify.com/apify/actors-mcp-server) to interact with one or more Apify [Actors](https://apify.com/store).  
+- [SpecStream MCP Server](https://specstream.ai/docs) : Live web search, URL extraction, and 24.57M+ structured CSV datasets across 140+ families and 36 native languages over MCP and REST.
 - Dynamically utilizes tools based on context and user queries (if supported by the server).  
 - Open-source—review, suggest improvements, or modify as needed.
 
