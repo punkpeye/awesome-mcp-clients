@@ -63,6 +63,7 @@ A curated list of awesome Model Context Protocol (MCP) clients.
     - [Goose](#goose)
     - [Glue](#glue)
     - [HyperChat](#hyperchat)
+    - [InfraChat](#infrachat)  
     - [JDBCX](#jdbcx)
     - [kibitz](#kibitz)
     - [LangBot](#LangBot)
@@ -968,6 +969,29 @@ HyperChat is an open Chat client that can use various LLM APIs to provide the be
 ![](./screenshots/hyperchat/image45.png)
 ![](./screenshots/hyperchat/image46.png)
 ![](./screenshots/hyperchat/image48.png)
+
+</details>
+
+### InfraChat
+
+<table>
+<tr><th align="left">GitHub</th><td>https://github.com/lordraw77/infrachat</td></tr>
+<tr><th align="left">Website</th><td>https://lordraw77.github.io/infrachat/</td></tr>
+<tr><th align="left">License</th><td>MIT<a href="https://github.com/lordraw77/infrachat/blob/main/LICENSE">*</a></td></tr>
+<tr><th align="left">Type</th><td>Web app</td></tr>
+<tr><th align="left">Platforms</th><td>Docker, Linux, macOS, Windows</td></tr>
+<tr><th align="left">Pricing</th><td>Free</td></tr>
+<tr><th align="left">Programming Languages</th><td>Python, TypeScript</td></tr>
+</table>
+
+InfraChat is a self-hosted web UI (Angular + FastAPI) for managing Proxmox clusters and Linux servers over SSH in natural language through MCP servers, featuring domain-based tool routing, local/cloud LLM support (Ollama, NVIDIA, OpenAI-compatible), LDAP authentication, and an append-only audit trail.
+
+<details>
+<summary>Screenshots</summary>
+
+![](./screenshots/infrachat/chat.png)
+![](./screenshots/infrachat/config.png)
+![](./screenshots/infrachat/audit.png)
 
 </details>
 
