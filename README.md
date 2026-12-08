@@ -57,6 +57,7 @@ A curated list of awesome Model Context Protocol (MCP) clients.
     - [Dexto](#dexto)
     - [DocsGPT](#docsgpt)
     - [Dolphin-MCP](#dolphin-mcp)
+    - [FastAgent](#fastagent)
     - [Fastchat MCP](#fastchat-mcp)
     - [Enola.dev](#enola)
     - [FLUJO](#flujo)
@@ -777,6 +778,22 @@ DocsGPT is a privacy-focused, open-source AI platform designed to create intelli
 ![](./screenshots/dolphin-mcp/dolphin-mcp.png)
 
 </details>
+
+### FastAgent
+
+<table>
+<tr><th align="left">GitHub</th><td>https://github.com/fastagent-sh/fastagent</td></tr>
+<tr><th align="left">Website</th><td>https://fastagent.sh</td></tr>
+<tr><th align="left">License</th><td>MIT</td></tr>
+<tr><th align="left">Type</th><td>TypeScript Agent Runtime, CLI</td></tr>
+<tr><th align="left">Platforms</th><td>Linux, Windows, MacOS, Docker</td></tr>
+<tr><th align="left">Pricing</th><td>Free</td></tr>
+<tr><th align="left">Programming Languages</th><td>TypeScript, Node.js</td></tr>
+</table>
+
+**FastAgent** is a production-grade TypeScript AI agent runtime with built-in `.mcp.json` MCP server support, Human-in-the-Loop (HITL) approvals, isolated sandboxes, and durable PostgreSQL/SQLite sessions.
+
+`npm create fastagent@latest my-agent`
 
 ### Fastchat MCP
 
