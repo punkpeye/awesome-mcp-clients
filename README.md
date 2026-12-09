@@ -34,6 +34,7 @@ A curated list of awesome Model Context Protocol (MCP) clients.
     - [Agent Bridge](#agent-bridge)
     - [AgentOne](#agentone)
     - [AIaW](#aiaw)
+    - [AndCode](#andcode)
     - [Ano](#ano)
     - [AstrBot](#AstrBot)
     - [Autohand Code CLI](#autohand-code-cli)
@@ -276,6 +277,20 @@ AIaW is a cross-platform, full-featured and lightweight AI Chat client with full
 ![](./screenshots/aiaw/dark.png)
 
 </details>
+
+### AndCode
+
+<table>
+<tr><th align="left">GitHub</th><td>https://github.com/yuga-hashimoto/and-code</td></tr>
+<tr><th align="left">Website</th><td>https://yuga-hashimoto.github.io/and-code/</td></tr>
+<tr><th align="left">License</th><td>MIT</td></tr>
+<tr><th align="left">Type</th><td>Mobile app</td></tr>
+<tr><th align="left">Platforms</th><td>Android</td></tr>
+<tr><th align="left">Pricing</th><td>Free, Open Source</td></tr>
+<tr><th align="left">Programming Languages</th><td>Kotlin</td></tr>
+</table>
+
+**AndCode** is an open-source native Android app that runs AI coding agents (OpenCode, Claude Code, Codex, and Antigravity) directly on-device without root or remote servers. It includes built-in MCP server management (local stdio and remote HTTP/SSE servers with custom headers and OAuth) so agents running on Android can connect to external MCP tools and built-in Android device tools.
 
 ### Ano
 
