@@ -78,6 +78,7 @@ A curated list of awesome Model Context Protocol (MCP) clients.
     - [MCP Playground](#mcp-playground)
     - [McPico](#mcpico)
     - [MCP Simple Slackbot](#mcp-simple-slackbot)
+    - [mcptui](#mcptui)
     - [Memex](#memex)
     - [MCPOmni Connect](#mcpomni-connect)
     - [MCP SuperAssistant](#mcp-superassistant)
@@ -109,7 +110,6 @@ A curated list of awesome Model Context Protocol (MCP) clients.
     - [BoltAI](#boltai)
     - [Argo-LocalAI](#argo-localai)
     - [MCPCLIHost](#mcpclihost)
-    - [mcptui](#mcptui)
     - [AdaL](#adal)
     - [Agent-cli](#agent-cli)
     - [Zin MCP Client](#zin-mcp-client)
@@ -1306,6 +1306,22 @@ A simple Slack bot that uses LLMs and the Model Context Protocol (MCP) tools.
 
 </details>
 
+### mcptui
+
+<table>
+<tr><th align="left">GitHub</th><td>https://github.com/kimarsen/mcptui</td></tr>
+<tr><th align="left">Website</th><td>-</td></tr>
+<tr><th align="left">License</th><td>MIT</td></tr>
+<tr><th align="left">Type</th><td>CLI (TUI)</td></tr>
+<tr><th align="left">Platforms</th><td>Linux, Windows, MacOS</td></tr>
+<tr><th align="left">Pricing</th><td>Free</td></tr>
+<tr><th align="left">Programming Languages</th><td>Python</td></tr>
+</table>
+
+**mcptui** is a keyboard-driven terminal client for testing MCP servers. Call tools, browse resources and prompts, and inspect live JSON-RPC traffic without an LLM. Try it with the built-in demo server:
+
+`uvx --from git+https://github.com/kimarsen/mcptui mcptui demo`
+
 ### Memex
 
 <table>
@@ -2188,22 +2204,6 @@ Qordinate is a personal assistant that talks on your behalf, it knows what to sh
 </table>
 
 PraisonAI is a production-ready Multi-AI Agents framework with native MCP integration. Features fastest agent instantiation (3.77μs), 100+ LLM support via LiteLLM, agentic workflows (route/parallel/loop/repeat), built-in memory, and self-reflection. Available as Python & JavaScript SDKs.
-
-### mcptui
-
-<table>
-<tr><th align="left">GitHub</th><td>https://github.com/kimarsen/mcptui</td></tr>
-<tr><th align="left">Website</th><td>-</td></tr>
-<tr><th align="left">License</th><td>MIT</td></tr>
-<tr><th align="left">Type</th><td>TUI, CLI, Developer Tool</td></tr>
-<tr><th align="left">Platforms</th><td>Linux, Windows, MacOS</td></tr>
-<tr><th align="left">Pricing</th><td>Free</td></tr>
-<tr><th align="left">Programming Languages</th><td>Python</td></tr>
-</table>
-
-**mcptui** is an interactive Terminal UI (TUI) playground and inspector for testing, executing, and debugging Model Context Protocol (MCP) servers ("The Postman for MCP").
-
-`uvx --from git+https://github.com/kimarsen/mcptui mcptui demo`
 
 ## Servers
 
