@@ -459,6 +459,16 @@ Chainlit is a python framework to build conversational AI apps with support for 
 
 </details>
 
+### Character Agent
+<table>
+<tr><th align="left">Website</th><td>https://characteragent.ai/</td></tr>
+<tr><th align="left">Type</th><td>Mobile app</td></tr>
+<tr><th align="left">Platforms</th><td>iOS, iPadOS</td></tr>
+<tr><th align="left">Pricing</th><td>Freemium</td></tr>
+</table>
+
+Character Agent is a character chat and roleplay client that connects to remote MCP servers to make tools available in conversations.
+
 ### ChatMCP
 
 <table>
