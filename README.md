@@ -55,6 +55,7 @@ A curated list of awesome Model Context Protocol (MCP) clients.
     - [Continue](#continue)
     - [DeepChat](#deepchat)
     - [Dexto](#dexto)
+    - [Ditto](#ditto)
     - [DocsGPT](#docsgpt)
     - [Dolphin-MCP](#dolphin-mcp)
     - [Fastchat MCP](#fastchat-mcp)
@@ -733,6 +734,27 @@ DeepChat is a cross-platform desktop AI assistant, MCP client. DeepChat brings t
 </table>
 
 Dexto is an open agent harness that ships with a production-ready coding agent and native MCP client support. It can connect to MCP servers for tools, resources, and prompts while also providing its own MCP tool packages (filesystem, process, task, plan).
+
+### Ditto
+
+<table>
+<tr><th align="left">GitHub</th><td>https://github.com/JayDev-27/claude-desktop-ditto</td></tr>
+<tr><th align="left">Website</th><td>https://jaydev-27.github.io/claude-desktop-ditto/</td></tr>
+<tr><th align="left">License</th><td>MIT</td></tr>
+<tr><th align="left">Type</th><td>Desktop app</td></tr>
+<tr><th align="left">Platforms</th><td>MacOS</td></tr>
+<tr><th align="left">Pricing</th><td>Free</td></tr>
+<tr><th align="left">Programming Languages</th><td>TypeScript, Rust</td></tr>
+</table>
+
+Ditto is an open-source macOS workspace for chat and coding agents. It connects to local stdio and remote MCP servers, with a built-in directory of remote connectors that sign in through OAuth, and runs Claude Code, Codex, OpenCode and other coding agents on free, local or your own models.
+
+<details>
+<summary>Screenshots</summary>
+
+![](https://raw.githubusercontent.com/JayDev-27/claude-desktop-ditto/main/assets/readme/hero.png)
+
+</details>
 
 ### DocsGPT
 
