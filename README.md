@@ -1181,6 +1181,20 @@ Modern AI chat framework with multi-model support: Features OpenAI, Anthropic Cl
 
 </details>
 
+### Mao
+
+<table>
+<tr><th align="left">GitHub</th><td>https://github.com/DC-ET/mao</td></tr>
+<tr><th align="left">Website</th><td>https://mao.etarch.cn/welcome</td></tr>
+<tr><th align="left">License</th><td>MIT license</td></tr>
+<tr><th align="left">Type</th><td>Self-hosted platform, Web app, Desktop app, CLI, Android app</td></tr>
+<tr><th align="left">Platforms</th><td>Web, Windows, macOS, Linux, Android</td></tr>
+<tr><th align="left">Pricing</th><td>Free(Open Source)</td></tr>
+<tr><th align="left">Programming Languages</th><td>TypeScript</td></tr>
+</table>
+
+Mao is a self-hosted AI agent platform for teams and works as an MCP client: admins configure MCP servers, skills and role-based agents centrally, and members reach the same agents from the web workbench, desktop app, Android, terminal CLI or IM bots. Tool access is injected per agent as `mcp__server__tool`, with permission tiers, audit logs and cost tracking around execution.
+
 ### MCP Chatbot
 
 <table>
