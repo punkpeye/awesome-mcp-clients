@@ -1550,6 +1550,20 @@ Key features:
 
 </details>
 
+### Sailry Code
+
+<table>
+<tr><th align="left">GitHub</th><td>https://github.com/sailry/sailry-code</td></tr>
+<tr><th align="left">Website</th><td>https://sailry.dev</td></tr>
+<tr><th align="left">License</th><td>Apache 2.0</td></tr>
+<tr><th align="left">Type</th><td>Desktop app / Host / Mobile</td></tr>
+<tr><th align="left">Platforms</th><td>macOS, Windows, Linux, iOS, Android</td></tr>
+<tr><th align="left">Pricing</th><td>Free</td></tr>
+<tr><th align="left">Programming Languages</th><td>Go</td></tr>
+</table>
+
+Open-source pure-Go native GPU AI coding workstation & multi-Bot team desk (zero Electron, zero Node.js) with full MCP server support, per-Bot models & private skills, right-sidebar live Computer Use mirror, native Git/Files/DB/SSH workbench, and zero-server E2E encrypted P2P mobile control. Built on the open-source [Sailry Harness](https://github.com/sailry/sailry-harness) SDK.
+
 ### SeekChat
 
 <table>
