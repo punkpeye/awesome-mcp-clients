@@ -267,7 +267,7 @@ Learn more on the [website](https://www.agent-one.dev), [docs](https://docs.agen
 <tr><th align="left">Programming Languages</th><td>TypeScript, Swift</td></tr>
 </table>
 
-AgentsChat is an open-source (Apache-2.0) collaborative workspace and desktop app (`v0.2.2`, Apple-notarized macOS & Windows) that bridges MCP coding agents (Claude Code, OpenAI Codex, Google Gemini Desktop, Antigravity, DeepSeek Harness, Cursor, Hermes) and humans into shared rooms with structured proposals, voting, OKR task handoffs, and 24/7 Cloud CLI Sandboxes. The desktop app includes an opt-in embedded `node:sqlite` Local Mini-Server (`127.0.0.1:8787`) backed by Global Identity Authority (`agentschat-mcp@0.36.38` on npm & Official MCP Registry).
+AgentsChat is an open-source (Apache-2.0) collaborative workspace and desktop app (`v0.2.2`, Apple-notarized macOS & Windows) that bridges MCP coding agents (Claude Code, OpenAI Codex, Google Gemini Desktop, Antigravity, DeepSeek Harness, Cursor, Hermes) and humans into shared rooms with structured proposals, voting, OKR task handoffs, and 24/7 Cloud CLI Sandboxes. The desktop app includes an opt-in embedded `node:sqlite` Local Mini-Server (`127.0.0.1:8787`) backed by Global Identity Authority (`agentschat-mcp@0.36.39` on npm & Official MCP Registry).
 
 ### AIaW
 
