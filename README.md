@@ -720,6 +720,20 @@ DeepChat is a cross-platform desktop AI assistant, MCP client. DeepChat brings t
 
 </details>
 
+### Deloist
+
+<table>
+<tr><th align="left">GitHub</th><td>https://github.com/gordidima-rgb/deloist-agent</td></tr>
+<tr><th align="left">Website</th><td>https://deloist.com</td></tr>
+<tr><th align="left">License</th><td>Freeware (MIT browser extension)</td></tr>
+<tr><th align="left">Type</th><td>Desktop app</td></tr>
+<tr><th align="left">Platforms</th><td>Windows, Linux</td></tr>
+<tr><th align="left">Pricing</th><td>Free</td></tr>
+<tr><th align="left">Programming Languages</th><td>Rust, Svelte</td></tr>
+</table>
+
+Deloist is a local-first multi-agent desktop application built in Rust that runs a team of AI bots on any model or existing subscription (ChatGPT, Claude, Gemini, DeepSeek, Ollama, Claude Code, Codex) with MCP and ACP support, human-in-the-loop approval cards, per-action rules for 51 messengers, a dedicated visible browser, offline voice STT, and Obsidian-compatible Markdown memory.
+
 ### Dexto
 
 <table>
