@@ -38,6 +38,7 @@ A curated list of awesome Model Context Protocol (MCP) clients.
     - [AstrBot](#AstrBot)
     - [Autohand Code CLI](#autohand-code-cli)
     - [AnythingLLM](#anythingllm)
+    - [BridgeBell](#bridgebell)
     - [BrowseWiz](#browsewiz)
     - [Canvas MCP Client](#canvas-mcp-client)
     - [CarrotAI](#carrotai)
@@ -348,6 +349,14 @@ The all-in-one AI app you were looking for. Chat with your docs, use AI Agents, 
 ![](./screenshots/anythingllm/anythingllm.png)
 
 </details>
+
+### BridgeBell
+
+- **Website:** https://bridgebell.app
+- **Protocol & Relay (MIT):** https://github.com/bogdanvelesca/bridgebell-protocol
+- **Platforms:** macOS, iOS
+
+Zero-server iPhone and macOS companion for local MCP coding agents. Routes structured `ask_user` questions, checklists, inline Markdown/HTML evidence, live terminal panes, and Face ID tool approvals over AES-256-GCM (Bonjour LAN, Tailscale, self-hosted Cloudflare Durable Objects relay, or private iCloud).
 
 ### BrowseWiz
 
