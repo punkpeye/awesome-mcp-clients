@@ -63,6 +63,7 @@ A curated list of awesome Model Context Protocol (MCP) clients.
     - [Goose](#goose)
     - [Glue](#glue)
     - [HyperChat](#hyperchat)
+    - [IteraBot](#iterabot)
     - [JDBCX](#jdbcx)
     - [kibitz](#kibitz)
     - [LangBot](#LangBot)
@@ -970,6 +971,20 @@ HyperChat is an open Chat client that can use various LLM APIs to provide the be
 ![](./screenshots/hyperchat/image48.png)
 
 </details>
+
+### IteraBot
+
+<table>
+<tr><th align="left">GitHub</th><td>https://github.com/IteraCompute/IteraBot-Releases</td></tr>
+<tr><th align="left">Website</th><td>https://iteracompute.com/harness/</td></tr>
+<tr><th align="left">License</th><td>Proprietary</td></tr>
+<tr><th align="left">Type</th><td>Desktop app</td></tr>
+<tr><th align="left">Platforms</th><td>Windows, MacOS, Linux</td></tr>
+<tr><th align="left">Pricing</th><td>Freemium</td></tr>
+<tr><th align="left">Programming Languages</th><td>TypeScript</td></tr>
+</table>
+
+IteraBot is a local-first desktop AI assistant and multi-agent workspace with Model Context Protocol (MCP) server support, multi-provider BYOK routing, and cross-platform builds for Windows (Microsoft Store), macOS, and Linux.
 
 ### JDBCX
 
