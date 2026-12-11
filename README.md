@@ -60,6 +60,7 @@ A curated list of awesome Model Context Protocol (MCP) clients.
     - [Fastchat MCP](#fastchat-mcp)
     - [Enola.dev](#enola)
     - [FLUJO](#flujo)
+    - [Gemini Sidecar MCP](#gemini-sidecar-mcp)
     - [Goose](#goose)
     - [Glue](#glue)
     - [HyperChat](#hyperchat)
@@ -115,6 +116,19 @@ A curated list of awesome Model Context Protocol (MCP) clients.
     - [Qordinate](#qordinate)
     - [PraisonAI](#praisonai)
   - [Servers](#servers)
+
+### Gemini Sidecar MCP
+
+<table>
+<tr><th align="left">GitHub</th><td>https://github.com/yehe0401-dot/gemini-sidecar-mcp</td></tr>
+<tr><th align="left">License</th><td>MIT</td></tr>
+<tr><th align="left">Type</th><td>Web + Desktop Workbench</td></tr>
+<tr><th align="left">Platforms</th><td>Windows</td></tr>
+<tr><th align="left">Pricing</th><td>Free / Open Source ($0 API key)</td></tr>
+<tr><th align="left">Programming Languages</th><td>Python, PowerShell, JavaScript</td></tr>
+</table>
+
+**Gemini Sidecar MCP** turns cloud-only Gemini Web task mode directly into a full local desktop coding and automation agent over pure `127.0.0.1` StreamableHTTP MCP (zero cloud tunnels, zero mouse hijacking). It bundles a 1-click Windows installer for `filesystem` (sandboxed), `context-mode` (`server --agent gemini`), read-only desktop capture (`see_screen`), `@playwright/mcp`, and optional `blender-mcp`, paired with multi-monitor auto split-screen and a zero-dependency 10-chat Windows UIAutomation floating HUD (click-to-switch exact conversation + configurable timeout red-light loop warning).
 
 ### OpenClaw
 
