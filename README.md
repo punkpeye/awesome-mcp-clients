@@ -34,6 +34,7 @@ A curated list of awesome Model Context Protocol (MCP) clients.
     - [Agent Bridge](#agent-bridge)
     - [AgentOne](#agentone)
     - [AIaW](#aiaw)
+    - [aiopsterm](#aiopsterm)
     - [Ano](#ano)
     - [AstrBot](#AstrBot)
     - [Autohand Code CLI](#autohand-code-cli)
@@ -274,6 +275,27 @@ AIaW is a cross-platform, full-featured and lightweight AI Chat client with full
 ![](./screenshots/aiaw/plugins.png)
 ![](./screenshots/aiaw/dialog.png)
 ![](./screenshots/aiaw/dark.png)
+
+</details>
+
+### aiopsterm
+
+<table>
+<tr><th align="left">GitHub</th><td>https://github.com/TangGee/aiopsterm</td></tr>
+<tr><th align="left">Website</th><td>https://aiopsterm.com</td></tr>
+<tr><th align="left">License</th><td>Apache 2.0</td></tr>
+<tr><th align="left">Type</th><td>Desktop app</td></tr>
+<tr><th align="left">Platforms</th><td>Windows, MacOS, Linux</td></tr>
+<tr><th align="left">Pricing</th><td>Free</td></tr>
+<tr><th align="left">Programming Languages</th><td>TypeScript, Vue</td></tr>
+</table>
+
+**aiopsterm** is an open-source, cross-platform desktop operations terminal that connects third-party Model Context Protocol (MCP) servers alongside live SSH, bastion/JumpServer, SFTP, Kubernetes, and read-only database sessions, with command-preview approval cards and a unified multi-agent CLI inbox.
+
+<details>
+<summary>Screenshots</summary>
+
+![aiopsterm MCP & operations workspace](./screenshots/aiopsterm/mcp-workspace.png)
 
 </details>
 
