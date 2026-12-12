@@ -84,6 +84,7 @@ A curated list of awesome Model Context Protocol (MCP) clients.
     - [Nerve](#nerve)
     - [NextChat](#nextchat)
     - [Octomind](#octomind)
+  - [OffconAI](#offconai)
     - [oterm](#oterm)
     - [Slack MCP Client](#slack-mcp-client)
     - [Runbear](#runbear)
@@ -1443,6 +1444,20 @@ Light and Fast AI Assistant, with Claude, DeepSeek, GPT4, Gemini Pro & MCP suppo
 ![](https://github.com/ChatGPTNextWeb/NextChat/blob/main/docs/images/cover.png)
 
 </details>
+
+### OffconAI
+
+<table>
+<tr><th align="left">GitHub</th><td>https://github.com/zmxnpquryet-gif/OffconAI</td></tr>
+<tr><th align="left">Website</th><td>https://zmxnpquryet-gif.github.io/OffconAI/</td></tr>
+<tr><th align="left">License</th><td>Apache 2.0</td></tr>
+<tr><th align="left">Type</th><td>Mobile app, Desktop app</td></tr>
+<tr><th align="left">Platforms</th><td>Android, Desktop</td></tr>
+<tr><th align="left">Pricing</th><td>Free</td></tr>
+<tr><th align="left">Programming Languages</th><td>Kotlin</td></tr>
+</table>
+
+OffconAI is a local-first, offline AI client for Android and desktop with on-device GGUF inference, RAG, and voice. As an MCP client it connects to local stdio and remote HTTP/SSE servers, with per-call approval for tool use.
 
 ### oterm
 
