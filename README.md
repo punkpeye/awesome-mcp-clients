@@ -95,6 +95,7 @@ A curated list of awesome Model Context Protocol (MCP) clients.
     - [Tester MCP Client](#tester-mcp-client)
     - [Tiles Notebook](#tiles-notebook)
     - [Tome](#tome)
+    - [TulipFarm](#tulipfarm)
     - [Vercade](#vercade)
     - [VS Code GitHub Copilot](#vs-code-github-copilot)
     - [Windsurf](#windsurf)
@@ -1734,6 +1735,20 @@ Tome is an open source cross-platform desktop app designed for working with loca
 ![Chat](./screenshots/tome/chat.png)
 ![MCP Servers](./screenshots/tome/mcp.png)
 </details>
+
+### TulipFarm
+
+<table>
+<tr><th align="left">GitHub</th><td>https://github.com/TulipFarm/tulipfarm</td></tr>
+<tr><th align="left">Website</th><td>https://tulipfarm.ai</td></tr>
+<tr><th align="left">License</th><td>AGPL-3.0</td></tr>
+<tr><th align="left">Type</th><td>Web app</td></tr>
+<tr><th align="left">Platforms</th><td>Web (self-hosted via Docker or npx @tulipfarm/cli, or Cloud)</td></tr>
+<tr><th align="left">Pricing</th><td>Free (self-hosted); Cloud research preview</td></tr>
+<tr><th align="left">Programming Languages</th><td>TypeScript</td></tr>
+</table>
+
+**TulipFarm** is an open-source workspace where AI agents run business operations on shared data tables, files and knowledge, with durable approval workflows and server-enforced permissions. It connects to Slack, Google Workspace, GitHub, Atlassian and a catalog of 351 apps with official MCP servers.
 
 ### Vercade
 
