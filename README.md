@@ -1305,6 +1305,25 @@ A simple Slack bot that uses LLMs and the Model Context Protocol (MCP) tools.
 
 </details>
 
+### MCP Workbench
+
+<table>
+<tr><th align="left">GitHub</th><td>https://github.com/J-L-OE/mcp-workbench</td></tr>
+<tr><th align="left">Website</th><td>https://j-l-oe.github.io/mcp-workbench/</td></tr>
+<tr><th align="left">License</th><td>MIT</td></tr>
+<tr><th align="left">Type</th><td>IDE Extension (VS Code)</td></tr>
+<tr><th align="left">Platforms</th><td>Windows, MacOS, Linux</td></tr>
+<tr><th align="left">Pricing</th><td>Freemium</td></tr>
+<tr><th align="left">Programming Languages</th><td>TypeScript</td></tr>
+</table>
+
+A multi-IDE MCP config manager, secret guard, and tool tester inside VS Code that auto-discovers MCP servers across VS Code, Cursor, Claude Desktop/Code, Windsurf, and Antigravity.
+
+**Key Features:**
+- **Multi-IDE Auto-Discovery**: Unified TreeView across workspace and global IDE MCP configs
+- **Hardcoded Secret Guard**: Local audit detecting leaked API tokens before Git commits
+- **Live JSON-RPC Probe & Tool Playground**: Measures handshake latency, schema token footprint, and executes tools locally
+
 ### Memex
 
 <table>
