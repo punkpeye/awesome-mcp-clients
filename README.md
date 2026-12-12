@@ -114,6 +114,7 @@ A curated list of awesome Model Context Protocol (MCP) clients.
     - [Zin MCP Client](#zin-mcp-client)
     - [Qordinate](#qordinate)
     - [PraisonAI](#praisonai)
+    - [Piomio](#piomio)
   - [Servers](#servers)
 
 ### OpenClaw
@@ -2187,6 +2188,20 @@ Qordinate is a personal assistant that talks on your behalf, it knows what to sh
 </table>
 
 PraisonAI is a production-ready Multi-AI Agents framework with native MCP integration. Features fastest agent instantiation (3.77μs), 100+ LLM support via LiteLLM, agentic workflows (route/parallel/loop/repeat), built-in memory, and self-reflection. Available as Python & JavaScript SDKs.
+
+### Piomio
+
+<table>
+<tr><th align="left">GitHub</th><td>https://github.com/legostin/piomio</td></tr>
+<tr><th align="left">Website</th><td>https://piomio.io</td></tr>
+<tr><th align="left">License</th><td>Apache 2.0</td></tr>
+<tr><th align="left">Type</th><td>Self-hosted AI Agent, Desktop App</td></tr>
+<tr><th align="left">Platforms</th><td>macOS, Windows, Linux server</td></tr>
+<tr><th align="left">Pricing</th><td>Free</td></tr>
+<tr><th align="left">Programming Languages</th><td>TypeScript, Rust, Go</td></tr>
+</table>
+
+**Piomio** is a self-hosted team of personal AI agents with names, roles and memory. It connects to any service that has an MCP server. Show an agent a task once, in the browser or in a Mac app, and it repeats it later or on a schedule. Agents work across your own computers and think with your Claude Code, Codex or Kimi Code CLI. Secrets stay in an encrypted vault, so the model only sees vault:// references.
 
 ## Servers
 
