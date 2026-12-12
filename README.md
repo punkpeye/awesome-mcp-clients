@@ -2196,12 +2196,12 @@ PraisonAI is a production-ready Multi-AI Agents framework with native MCP integr
 <tr><th align="left">Website</th><td>https://piomio.io</td></tr>
 <tr><th align="left">License</th><td>Apache 2.0</td></tr>
 <tr><th align="left">Type</th><td>Self-hosted AI Agent, Desktop App</td></tr>
-<tr><th align="left">Platforms</th><td>MacOS, Windows, Docker</td></tr>
+<tr><th align="left">Platforms</th><td>macOS, Windows, Linux server</td></tr>
 <tr><th align="left">Pricing</th><td>Free</td></tr>
 <tr><th align="left">Programming Languages</th><td>TypeScript, Rust, Go</td></tr>
 </table>
 
-**Piomio** is an open-source team of personal AI agents that runs on your own computer and uses your existing Claude Code or Codex subscription or an API key (Anthropic, OpenAI, OpenRouter, DeepSeek, Kimi, GLM). It connects to any service that has an MCP server, asks for approval before any outgoing action, and keeps secrets in an encrypted vault so the model only sees vault:// references.
+**Piomio** is a self-hosted team of personal AI agents with names, roles and memory. It connects to any service that has an MCP server. Show an agent a task once, in the browser or in a Mac app, and it repeats it later or on a schedule. Agents work across your own computers and think with your Claude Code, Codex or Kimi Code CLI. Secrets stay in an encrypted vault, so the model only sees vault:// references.
 
 ## Servers
 
