@@ -95,6 +95,7 @@ A curated list of awesome Model Context Protocol (MCP) clients.
     - [Tester MCP Client](#tester-mcp-client)
     - [Tiles Notebook](#tiles-notebook)
     - [Tome](#tome)
+    - [VelCode](#velcode)
     - [Vercade](#vercade)
     - [VS Code GitHub Copilot](#vs-code-github-copilot)
     - [Windsurf](#windsurf)
@@ -1733,6 +1734,34 @@ Tome is an open source cross-platform desktop app designed for working with loca
 
 ![Chat](./screenshots/tome/chat.png)
 ![MCP Servers](./screenshots/tome/mcp.png)
+</details>
+
+### VelCode
+
+<table>
+<tr><th align="left">GitHub</th><td>https://github.com/pumpkinn-sn/huanvel-studio-releases</td></tr>
+<tr><th align="left">Website</th><td>https://huanvel.com/download/</td></tr>
+<tr><th align="left">License</th><td>Freeware (based on MIT-licensed t3code)</td></tr>
+<tr><th align="left">Type</th><td>Desktop app, Mobile app</td></tr>
+<tr><th align="left">Platforms</th><td>Windows, MacOS, Android</td></tr>
+<tr><th align="left">Pricing</th><td>Free</td></tr>
+<tr><th align="left">Programming Languages</th><td>TypeScript</td></tr>
+</table>
+
+Multi-engine AI coding workbench built on `t3code` with a unified MCP Hub across Claude Code, Codex CLI, and Gemini CLI, plus an Android companion app for remote review and approval.
+
+**Key Features:**
+
+- Unified Skills & MCP Hub: configure local (`stdio`) and remote (`HTTP`/`SSE`) MCP servers once and sync across Claude Code, Codex CLI, and Gemini CLI
+- Built-in MCP lazy-loading proxy and one-click connectivity test to reduce tool-definition token overhead
+- Works with BYOK / official CLI authentication or custom API endpoints
+- Cross-platform desktop app (macOS & Windows) with Android companion for remote diff review and command approval
+
+<details>
+<summary>Screenshots</summary>
+
+![VelCode unified Skills and MCP hub](https://huanvel.com/download/screenshots/velcode-tools-mcp.webp)
+
 </details>
 
 ### Vercade
