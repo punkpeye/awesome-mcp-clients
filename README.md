@@ -63,6 +63,7 @@ A curated list of awesome Model Context Protocol (MCP) clients.
     - [Goose](#goose)
     - [Glue](#glue)
     - [HyperChat](#hyperchat)
+    - [Incredible](#incredible)
     - [JDBCX](#jdbcx)
     - [kibitz](#kibitz)
     - [LangBot](#LangBot)
@@ -970,6 +971,20 @@ HyperChat is an open Chat client that can use various LLM APIs to provide the be
 ![](./screenshots/hyperchat/image48.png)
 
 </details>
+
+### Incredible
+
+<table>
+<tr><th align="left">GitHub</th><td>-</td></tr>
+<tr><th align="left">Website</th><td>https://www.incredible.one</td></tr>
+<tr><th align="left">License</th><td>Proprietary</td></tr>
+<tr><th align="left">Type</th><td>Desktop app</td></tr>
+<tr><th align="left">Platforms</th><td>MacOS, Windows</td></tr>
+<tr><th align="left">Pricing</th><td>Paid (7-day free trial)</td></tr>
+<tr><th align="left">Programming Languages</th><td>-</td></tr>
+</table>
+
+Incredible is a desktop AI agent platform for Mac and Windows that connects custom MCP tool servers alongside your browser, local files, and 3,000+ business apps. Agents store company knowledge in plain Markdown files, run scheduled routines, and pause for approval before sending, paying, or deleting.
 
 ### JDBCX
 
