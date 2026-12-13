@@ -34,6 +34,7 @@ A curated list of awesome Model Context Protocol (MCP) clients.
     - [Agent Bridge](#agent-bridge)
     - [AgentOne](#agentone)
     - [AIaW](#aiaw)
+    - [aiboom-studio](#aiboom-studio)
     - [Ano](#ano)
     - [AstrBot](#AstrBot)
     - [Autohand Code CLI](#autohand-code-cli)
@@ -274,6 +275,27 @@ AIaW is a cross-platform, full-featured and lightweight AI Chat client with full
 ![](./screenshots/aiaw/plugins.png)
 ![](./screenshots/aiaw/dialog.png)
 ![](./screenshots/aiaw/dark.png)
+
+</details>
+
+### aiboom-studio
+
+<table>
+<tr><th align="left">GitHub</th><td>https://github.com/tenlyra-ai/aiboom-studio</td></tr>
+<tr><th align="left">Website</th><td>https://aiboom.ai</td></tr>
+<tr><th align="left">License</th><td>MIT</td></tr>
+<tr><th align="left">Type</th><td>CLI, Local Web app</td></tr>
+<tr><th align="left">Platforms</th><td>Linux, Windows, MacOS, Docker</td></tr>
+<tr><th align="left">Pricing</th><td>Free</td></tr>
+<tr><th align="left">Programming Languages</th><td>Node.js, JavaScript</td></tr>
+</table>
+
+**aiboom-studio** is a zero-dependency, local-first open-source AI media studio and MCP client (`npx aiboom-studio`) for generating video, image, music, and 4K upscales from one interface. It connects over Streamable HTTP JSON-RPC 2.0 to `aiboom.ai/mcp` (56+ media models with mandatory pre-run quote confirmation and local disk downloads) and also supports custom BYOK providers via an open `ProviderAdapter` contract.
+
+<details>
+<summary>Screenshots</summary>
+
+![aiboom-studio local interface](./screenshots/aiboom-studio/studio.png)
 
 </details>
 
