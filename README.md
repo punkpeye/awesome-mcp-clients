@@ -951,7 +951,7 @@ Glue is a full-featured, thread-first team chat platform with a built-in AI agen
 <tr><th align="left">Programming Languages</th><td>JavaScript</td></tr>
 </table>
 
-Harness203 is an open-source agent in Chrome's side panel. It reads and acts on the pages you have open, using a model you connect yourself, and can call tools from remote MCP servers alongside its built-in browser tools.
+Harness203 is an open-source agent harness that runs as a Chrome extension. Built on the Pi runtime, it works with Claude, OpenAI, Gemini, OpenRouter or a local model. Compare tabs, extract tables and replay tasks on sites where you’re already signed in. It can call tools from remote MCP servers alongside its built-in browser tools.
 
 **Key Features:**
 - Connects to remote MCP servers over Streamable HTTP, with OAuth sign-in, a token or custom headers
@@ -964,7 +964,7 @@ Harness203 is an open-source agent in Chrome's side panel. It reads and acts on 
 <summary>Screenshots</summary>
 
 ![Tools view listing MCP servers to connect](./screenshots/harness203/connect-tool.png)
-![Chat in the side panel](./screenshots/harness203/chat-ready.png)
+![Chat](./screenshots/harness203/chat-ready.png)
 
 </details>
 
