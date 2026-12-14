@@ -57,6 +57,7 @@ A curated list of awesome Model Context Protocol (MCP) clients.
     - [Dexto](#dexto)
     - [DocsGPT](#docsgpt)
     - [Dolphin-MCP](#dolphin-mcp)
+    - [Ducoro](#ducoro)
     - [Fastchat MCP](#fastchat-mcp)
     - [Enola.dev](#enola)
     - [FLUJO](#flujo)
@@ -777,6 +778,25 @@ DocsGPT is a privacy-focused, open-source AI platform designed to create intelli
 ![](./screenshots/dolphin-mcp/dolphin-mcp.png)
 
 </details>
+
+### Ducoro
+
+<table>
+<tr><th align="left">GitHub</th><td>https://github.com/ducoro</td></tr>
+<tr><th align="left">Website</th><td>https://ducoro.ai/</td></tr>
+<tr><th align="left">License</th><td>Proprietary</td></tr>
+<tr><th align="left">Type</th><td>Desktop app, CLI background service, Web workspace</td></tr>
+<tr><th align="left">Platforms</th><td>macOS (Apple silicon desktop + CLI), Windows (CLI), Linux (CLI), Web</td></tr>
+<tr><th align="left">Pricing</th><td>Freemium (free forever with BYO coding agent subscriptions, API keys, and local models; optional paid membership for hosted services)</td></tr>
+<tr><th align="left">Documentation</th><td>https://ducoro.ai/docs/files-and-connectors/</td></tr>
+</table>
+
+**Ducoro** is a local-first personal AI Chief of Staff workspace for ongoing work and life goals. Each goal runs inside a dedicated local folder (Space) with files, recurring schedules, interactive HTML Boards, and auditable history.
+
+**MCP capabilities:**
+- Connect local and remote MCP servers, official plugins (`github.com/ducoro/plugins`), cloud app connectors (Gmail, GitHub, Notion, and more), and macOS native app connectors (Calendar, Reminders, Notes, Contacts, Mail, Shortcuts).
+- Unified MCP tool delivery across Claude Code, Codex, Pi Agent (BYOK and local Ollama/LM Studio models), and Built-in Agent.
+- Explicit Inbox approval boundaries for sensitive actions, with end-to-end encrypted mobile browser access (`app.ducoro.ai`).
 
 ### Fastchat MCP
 
