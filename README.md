@@ -64,6 +64,7 @@ A curated list of awesome Model Context Protocol (MCP) clients.
     - [Glue](#glue)
     - [HyperChat](#hyperchat)
     - [JDBCX](#jdbcx)
+    - [Kettu](#kettu)
     - [kibitz](#kibitz)
     - [LangBot](#LangBot)
     - [Klavis AI](#klavis-ai)
@@ -991,6 +992,20 @@ JDBCX extends JDBC by providing enhanced support for data formats and compressio
 ![CLI](./screenshots/jdbcx/cli.png)
 ![JDBC Client - DBeaver](./screenshots/jdbcx/dbeaver.png)
 </details>
+
+### Kettu
+
+<table>
+<tr><th align="left">GitHub</th><td>https://github.com/KettuAI/Kettu</td></tr>
+<tr><th align="left">Website</th><td>https://www.kettu.sh</td></tr>
+<tr><th align="left">License</th><td>GNU AGPLv3</td></tr>
+<tr><th align="left">Type</th><td>Desktop app, Mobile app, Web app</td></tr>
+<tr><th align="left">Platforms</th><td>MacOS, Windows, Linux, iOS, Android, Web</td></tr>
+<tr><th align="left">Pricing</th><td>Free</td></tr>
+<tr><th align="left">Programming Languages</th><td>TypeScript</td></tr>
+</table>
+
+Open-source multi-agent coding workspace that runs Claude Code, Codex, OpenCode, Pi, and 40+ coding agents side by side with MCP support, Git worktree isolation, visual diff approvals, built-in browser and Artifacts preview, and end-to-end encrypted remote access.
 
 ### kibitz
 
