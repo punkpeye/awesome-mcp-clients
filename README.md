@@ -82,6 +82,7 @@ A curated list of awesome Model Context Protocol (MCP) clients.
     - [MCPOmni Connect](#mcpomni-connect)
     - [MCP SuperAssistant](#mcp-superassistant)
     - [Nerve](#nerve)
+    - [NeuralGTR](#neuralgtr)
     - [NextChat](#nextchat)
     - [Octomind](#octomind)
     - [oterm](#oterm)
@@ -1399,6 +1400,27 @@ Nerve is an ADK ( Agent Development Kit ) and CLI designed to be a simple yet po
 <summary>Screenshots</summary>
 
 [![asciicast](https://asciinema.org/a/710433.svg)](https://asciinema.org/a/710433)
+
+</details>
+
+### NeuralGTR
+
+<table>
+<tr><th align="left">GitHub</th><td>https://github.com/NeuralGTR/NeuralGTR</td></tr>
+<tr><th align="left">Website</th><td>https://neuralgtr.com</td></tr>
+<tr><th align="left">License</th><td>AGPL-3.0</td></tr>
+<tr><th align="left">Type</th><td>Desktop app, Web app, CLI</td></tr>
+<tr><th align="left">Platforms</th><td>Windows, MacOS, Linux, Web</td></tr>
+<tr><th align="left">Pricing</th><td>Free</td></tr>
+<tr><th align="left">Programming Languages</th><td>TypeScript</td></tr>
+</table>
+
+NeuralGTR is a free, open-source AI app and coding agent. NeuralGTR Code connects to MCP servers and adds plan mode, subagents, sandboxed commands, diffs and git. It works with local models (llama.cpp, MLX, Ollama, LM Studio) or your own API keys. Local Anywhere lets your phone or any browser use the models on your computer over an end-to-end encrypted link, and no account is needed.
+
+<details>
+<summary>Screenshots</summary>
+
+![NeuralGTR desktop app](https://raw.githubusercontent.com/NeuralGTR/NeuralGTR/main/docs/images/demo.gif)
 
 </details>
 
