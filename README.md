@@ -62,6 +62,7 @@ A curated list of awesome Model Context Protocol (MCP) clients.
     - [FLUJO](#flujo)
     - [Goose](#goose)
     - [Glue](#glue)
+    - [HeyCC](#heycc)
     - [HyperChat](#hyperchat)
     - [JDBCX](#jdbcx)
     - [kibitz](#kibitz)
@@ -937,6 +938,17 @@ Glue is a full-featured, thread-first team chat platform with a built-in AI agen
 ![Glue Create Issue](./screenshots/glue/glue-create-issue.png)
 
 </details>
+
+### HeyCC
+
+<table>
+  <tr><th align="left">Homepage</th><td>https://heycc.fun/mcp-client-mobile/</td></tr>
+  <tr><th align="left">Community &amp; Releases</th><td>https://github.com/Heycc-app/Heycc-community</td></tr>
+  <tr><th align="left">Platforms</th><td>iOS, iPadOS, macOS, Android</td></tr>
+  <tr><th align="left">License</th><td>Free (BYOK, Proprietary)</td></tr>
+</table>
+
+**HeyCC** is a native direct-to-provider BYOK mobile AI agent and MCP client for iOS, iPadOS, macOS, and Android. Connect remote MCP servers over Streamable HTTP and SSE with explicit human-in-the-loop confirmation for sensitive tool calls, switch across 172+ LLM providers (Claude, GPT, Gemini, DeepSeek, OpenRouter, or LAN Ollama/vLLM) with zero relay servers, and store API keys securely in Apple Keychain / Android Keystore.
 
 ### HyperChat
 
