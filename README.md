@@ -62,6 +62,7 @@ A curated list of awesome Model Context Protocol (MCP) clients.
     - [FLUJO](#flujo)
     - [Goose](#goose)
     - [Glue](#glue)
+    - [Harness203](#harness203)
     - [HyperChat](#hyperchat)
     - [JDBCX](#jdbcx)
     - [kibitz](#kibitz)
@@ -935,6 +936,35 @@ Glue is a full-featured, thread-first team chat platform with a built-in AI agen
 
 ![Glue MCP Hero](./screenshots/glue/glue-mcp-hero.jpg)
 ![Glue Create Issue](./screenshots/glue/glue-create-issue.png)
+
+</details>
+
+### Harness203
+
+<table>
+<tr><th align="left">GitHub</th><td>https://github.com/mathaix/harness203</td></tr>
+<tr><th align="left">Website</th><td>-</td></tr>
+<tr><th align="left">License</th><td>Apache 2.0</td></tr>
+<tr><th align="left">Type</th><td>Browser extension</td></tr>
+<tr><th align="left">Platforms</th><td>Chrome 116+ (desktop)</td></tr>
+<tr><th align="left">Pricing</th><td>Free</td></tr>
+<tr><th align="left">Programming Languages</th><td>JavaScript</td></tr>
+</table>
+
+Harness203 is an open-source agent in Chrome's side panel. It reads and acts on the pages you have open, using a model you connect yourself, and can call tools from remote MCP servers alongside its built-in browser tools.
+
+**Key Features:**
+- Connects to remote MCP servers over Streamable HTTP, with OAuth sign-in, a token or custom headers
+- Asks before a tool call sends data to a server; a server's approval stops applying if its tool list changes
+- Skills (`SKILL.md` files) can name the MCP servers they need
+- Works with Claude, OpenAI, Gemini, OpenRouter or a local model (Ollama, LM Studio, llama.cpp)
+- No backend and no telemetry; requests go from the browser to the services you configure
+
+<details>
+<summary>Screenshots</summary>
+
+![Tools view listing MCP servers to connect](./screenshots/harness203/connect-tool.png)
+![Chat in the side panel](./screenshots/harness203/chat-ready.png)
 
 </details>
 
