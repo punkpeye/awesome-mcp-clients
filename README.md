@@ -84,6 +84,7 @@ A curated list of awesome Model Context Protocol (MCP) clients.
     - [Nerve](#nerve)
     - [NextChat](#nextchat)
     - [Octomind](#octomind)
+    - [OpenBot](#openbot)
     - [oterm](#oterm)
     - [Slack MCP Client](#slack-mcp-client)
     - [Runbear](#runbear)
@@ -1443,6 +1444,20 @@ Light and Fast AI Assistant, with Claude, DeepSeek, GPT4, Gemini Pro & MCP suppo
 ![](https://github.com/ChatGPTNextWeb/NextChat/blob/main/docs/images/cover.png)
 
 </details>
+
+### OpenBot
+
+<table>
+<tr><th align="left">GitHub</th><td>https://github.com/CopilotKit/OpenBot</td></tr>
+<tr><th align="left">Website</th><td>https://open.bot</td></tr>
+<tr><th align="left">License</th><td>MIT</td></tr>
+<tr><th align="left">Type</th><td>AI coworker workspace</td></tr>
+<tr><th align="left">Platforms</th><td>macOS, Windows, Web, iOS, Android, Kubernetes</td></tr>
+<tr><th align="left">Pricing</th><td>Free; paid plans for teams</td></tr>
+<tr><th align="left">Programming Languages</th><td>TypeScript</td></tr>
+</table>
+
+**OpenBot** is a workspace for AI coworkers. Bots use MCP servers as tools under per-tool permissions and approvals, and each Bot has its own computer and browser.
 
 ### oterm
 
