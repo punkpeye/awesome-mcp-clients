@@ -35,7 +35,7 @@ A curated list of awesome Model Context Protocol (MCP) clients.
     - [AgentOne](#agentone)
     - [AIaW](#aiaw)
     - [Ano](#ano)
-    - [Apollo](#apollo)
+- [Apollo](#apollo)
     - [AstrBot](#AstrBot)
     - [Autohand Code CLI](#autohand-code-cli)
     - [AnythingLLM](#anythingllm)
@@ -822,7 +822,7 @@ pip install fastchat-mcp
 Future versions are expected to include additional features such as voice systems, quick integrations with databases, built-in websocket support for frontend connections, among other useful functionalities. We invite you to follow this repository to stay updated on the latest news and improvements implemented.
 
 <details>
-
+  
 <summary>Screenshots</summary>
 
 <https://github.com/user-attachments/assets/1fcb0db8-5798-4745-8711-4b93198e36cc>
@@ -874,7 +874,7 @@ It can also [simply invoke (call) any MCP server's tools directly](https://docs.
 <tr><th align="left">Programming Languages</th><td>TypeScript</td></tr>
 </table>
 
-Think n8n + ChatGPT. **FLUJO** is a desktop application that integrates with MCP to provide a workflow-builder interface for AI interactions. Built with Next.js and React, it supports both online and offline (ollama) models, it manages API Keys and environment variables centrally and can install MCP Servers from GitHub. FLUJO has a ChatCompletions endpoint and flows can be executed from other AI applications like Cline, Roo or Claude.
+Think n8n + ChatGPT. **FLUJO** is a desktop application that integrates with MCP to provide a workflow-builder interface for AI interactions. Built with Next.js and React, it supports both online and offline (ollama) models, it manages API Keys and environment variables centrally and can install MCP Servers from GitHub. FLUJO has a ChatCompletions endpoint and flows can be executed from other AI applications like Cline, Roo or Claude. 
 
 - Environment & API Key Management
 - Model Management
@@ -883,7 +883,7 @@ Think n8n + ChatGPT. **FLUJO** is a desktop application that integrates with MCP
 - Chat Interface
 
 <details>
-
+  
 <summary>Screenshots</summary>
 
 ![image](https://github.com/user-attachments/assets/24e23174-4f1d-46e6-bf67-d40bec7135af)
@@ -1023,7 +1023,7 @@ kibitiz is the free and open-source Replit. Minimally, it is a lightweight chat 
 
 <details>
 <summary>Screenshots</summary>
-
+  
 https://github.com/user-attachments/assets/3f8df448-1c81-4ff2-8598-c48283a4dc00
 
 </details>
@@ -1070,7 +1070,7 @@ Whether you're a non-technical user wanting to leverage AI workflows or a develo
 
 <details>
 <summary>Screenshots</summary>
-
+  
 ![](./screenshots/klavis-ai/home.png)
 ![](./screenshots/klavis-ai/dashboard.png)
 ![](./screenshots/klavis-ai/slack.png)
@@ -1261,7 +1261,7 @@ MCP Playground is a comprehensive web-based MCP client for testing Claude and Ge
 
 Key Features:
 - **Dual AI Support** - Claude & Gemini models with seamless switching
-- **Smart Tool Control** - Restrict which tools AI can access (all/selected/none)
+- **Smart Tool Control** - Restrict which tools AI can access (all/selected/none)  
 - **Custom System Prompts** - Shape AI personality and behavior
 - **OAuth & Bearer Auth** - Production-ready authentication support
 - **Real-time Testing** - Live server monitoring and direct tool execution
@@ -1682,15 +1682,15 @@ Key features:
 <tr><th align="left">Programming Languages</th><td>JavaScript</td></tr>
 </table>
 
-A client that connects to any MCP server using Server-Sent Events (SSE) and displays conversations in a chat-like UI.
-It is a standalone Apify Actor for testing MCP servers over SSE, with support for Authorization headers.
-Built with plain JavaScript (old-school style) and hosted on Apify, it requires no setup to run.
+A client that connects to any MCP server using Server-Sent Events (SSE) and displays conversations in a chat-like UI.  
+It is a standalone Apify Actor for testing MCP servers over SSE, with support for Authorization headers.  
+Built with plain JavaScript (old-school style) and hosted on Apify, it requires no setup to run.  
 
 Key features:
 
-- Connects to any MCP server via Server-Sent Events (SSE).
-- Works with the [Apify MCP Server](https://apify.com/apify/actors-mcp-server) to interact with one or more Apify [Actors](https://apify.com/store).
-- Dynamically utilizes tools based on context and user queries (if supported by the server).
+- Connects to any MCP server via Server-Sent Events (SSE).  
+- Works with the [Apify MCP Server](https://apify.com/apify/actors-mcp-server) to interact with one or more Apify [Actors](https://apify.com/store).  
+- Dynamically utilizes tools based on context and user queries (if supported by the server).  
 - Open-source—review, suggest improvements, or modify as needed.
 
 <details>
