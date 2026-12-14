@@ -62,6 +62,7 @@ A curated list of awesome Model Context Protocol (MCP) clients.
     - [FLUJO](#flujo)
     - [Goose](#goose)
     - [Glue](#glue)
+    - [HachiNeo](#hachineo)
     - [HyperChat](#hyperchat)
     - [JDBCX](#jdbcx)
     - [kibitz](#kibitz)
@@ -937,6 +938,20 @@ Glue is a full-featured, thread-first team chat platform with a built-in AI agen
 ![Glue Create Issue](./screenshots/glue/glue-create-issue.png)
 
 </details>
+
+### HachiNeo
+
+<table>
+<tr><th align="left">GitHub</th><td>https://github.com/chenshi723/hachineo</td></tr>
+<tr><th align="left">Website</th><td>-</td></tr>
+<tr><th align="left">License</th><td>Proprietary (Freeware; Apache-2.0 baseline)</td></tr>
+<tr><th align="left">Type</th><td>Mobile app (Android)</td></tr>
+<tr><th align="left">Platforms</th><td>Android 8.0+ (arm64)</td></tr>
+<tr><th align="left">Pricing</th><td>Free</td></tr>
+<tr><th align="left">Programming Languages</th><td>Java, Node.js</td></tr>
+</table>
+
+HachiNeo is a pure-native 144Hz Android AI coding workstation that runs the official unmodified Google Antigravity CLI (`agy`) and Gemini locally alongside 329 no-root Termux Linux tools and an Android 16+ native Work Island. It includes visual local/remote MCP server management with explicit workspace `.mcp.json` project trust verification and an optional biometric-gated Device Tools MCP server (hard-blocked on banking, payment, and 2FA apps). Free with zero ads and zero first-party telemetry.
 
 ### HyperChat
 
