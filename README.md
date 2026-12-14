@@ -114,6 +114,7 @@ A curated list of awesome Model Context Protocol (MCP) clients.
     - [Zin MCP Client](#zin-mcp-client)
     - [Qordinate](#qordinate)
     - [PraisonAI](#praisonai)
+    - [Pi Bot](#pi-bot)
   - [Servers](#servers)
 
 ### OpenClaw
@@ -2187,6 +2188,20 @@ Qordinate is a personal assistant that talks on your behalf, it knows what to sh
 </table>
 
 PraisonAI is a production-ready Multi-AI Agents framework with native MCP integration. Features fastest agent instantiation (3.77μs), 100+ LLM support via LiteLLM, agentic workflows (route/parallel/loop/repeat), built-in memory, and self-reflection. Available as Python & JavaScript SDKs.
+
+### Pi Bot
+
+<table>
+<tr><th align="left">GitHub</th><td>https://github.com/w01fb0ss/PiBot</td></tr>
+<tr><th align="left">Website</th><td>https://pibot.space</td></tr>
+<tr><th align="left">License</th><td>Apache-2.0</td></tr>
+<tr><th align="left">Type</th><td>Desktop app, CLI</td></tr>
+<tr><th align="left">Platforms</th><td>macOS, Windows, Linux, iOS, Android</td></tr>
+<tr><th align="left">Pricing</th><td>Free</td></tr>
+<tr><th align="left">Programming Languages</th><td>TypeScript</td></tr>
+</table>
+
+Pi Bot is an open-source, local-first AI agent team desktop app and headless runner with full MCP client support, OS-level command sandboxing, check-first 0-token routines, ACP integration for external coding agents (Claude Code, Codex, Cursor, OpenCode), and E2E-encrypted mobile approvals. Zero telemetry.
 
 ## Servers
 
