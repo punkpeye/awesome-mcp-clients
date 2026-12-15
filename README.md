@@ -75,6 +75,7 @@ A curated list of awesome Model Context Protocol (MCP) clients.
     - [MCP Chatbot](#mcp-chatbot)
     - [MCP CLI client](#mcp-cli-client)
     - [MCPHost](#mcphost)
+    - [MCP Inspector & Client](#mcp-inspector--client)
     - [MCP Playground](#mcp-playground)
     - [McPico](#mcpico)
     - [MCP Simple Slackbot](#mcp-simple-slackbot)
@@ -1215,6 +1216,20 @@ A simple CLI to run LLM prompt and implement MCP client.
 ![](./screenshots/mcp-cli-client/usage.png)
 
 </details>
+
+### MCP Inspector & Client
+
+<table>
+<tr><th align="left">GitHub</th><td>https://github.com/adityawirawan002/mcp-inspector-vscode</td></tr>
+<tr><th align="left">Website</th><td>https://open-vsx.org/extension/adityawirawan002/mcp-inspector-client</td></tr>
+<tr><th align="left">License</th><td>MIT</td></tr>
+<tr><th align="left">Type</th><td>IDE Extension (VS Code / Cursor / Windsurf / VSCodium)</td></tr>
+<tr><th align="left">Platforms</th><td>Linux, Windows, MacOS</td></tr>
+<tr><th align="left">Pricing</th><td>Free</td></tr>
+<tr><th align="left">Programming Languages</th><td>JavaScript</td></tr>
+</table>
+
+**MCP Inspector & Client** is a zero-dependency VS Code / Open VSX extension for testing and debugging remote Streamable HTTP MCP (2025-03-26) servers directly inside your IDE. It supports `initialize`, `tools/list`, interactive JSON `tools/call`, latency profiling, 1-click config export for Cursor / VS Code / Claude Desktop / Codex, and optional Cloudflare edge reachability & schema-hash probing.
 
 ### MCPHost
 
