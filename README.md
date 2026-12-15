@@ -83,6 +83,7 @@ A curated list of awesome Model Context Protocol (MCP) clients.
     - [MCP SuperAssistant](#mcp-superassistant)
     - [Nerve](#nerve)
     - [NextChat](#nextchat)
+    - [OAra Beacon & Prometheus](#oara-beacon--prometheus)
     - [Octomind](#octomind)
     - [oterm](#oterm)
     - [Slack MCP Client](#slack-mcp-client)
@@ -1401,6 +1402,20 @@ Nerve is an ADK ( Agent Development Kit ) and CLI designed to be a simple yet po
 [![asciicast](https://asciinema.org/a/710433.svg)](https://asciinema.org/a/710433)
 
 </details>
+
+### OAra Beacon & Prometheus
+
+<table>
+<tr><th align="left">GitHub</th><td>https://github.com/OAraLabs/Beacon · https://github.com/OAraLabs/Prometheus</td></tr>
+<tr><th align="left">Website</th><td>https://oara.ai/beacon</td></tr>
+<tr><th align="left">License</th><td>MIT</td></tr>
+<tr><th align="left">Type</th><td>Local-first AI Agent Daemon & Desktop Cockpit</td></tr>
+<tr><th align="left">Platforms</th><td>macOS, Linux, Docker</td></tr>
+<tr><th align="left">Pricing</th><td>Free</td></tr>
+<tr><th align="left">Programming Languages</th><td>Python, TypeScript, Electron, React</td></tr>
+</table>
+
+**OAra Beacon** (desktop cockpit) and **OAra Prometheus** (local-first agent daemon) include a curated MCP Connector Gallery with 21+ verified remote presets (Google Workspace, Notion, Linear, GitHub, Jira, Cloudflare, Sentry, Vercel, Railway, Home Assistant, and custom servers) supporting browser-based **OAuth 2.1 + PKCE** sign-in and automatic token refresh, with every MCP tool call governed by per-tool allowlists and explicit approval gates.
 
 ### Octomind
 
