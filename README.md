@@ -102,6 +102,7 @@ A curated list of awesome Model Context Protocol (MCP) clients.
     - [Enconvo](#enconvo)
     - [y-cli](#y-cli)
     - [Yume](#yume)
+    - [YTS Terminal Manager](#yts-terminal-manager)
     - [Zed](#zed)
     - [MindPal](#mindpal)
     - [WhatsMCP](#whatsmcp)
@@ -1887,6 +1888,20 @@ A tiny command-line interface chat application that brings AI conversations to y
 </table>
 
 Desktop GUI for Claude Code with built-in MCP server management, custom MCP memory server (yume-mcp-memory), multi-tab sessions, background agents, and plugin system.
+
+### YTS Terminal Manager
+
+<table>
+<tr><th align="left">GitHub</th><td>https://github.com/YTS-HUB/yts-terminal-manager</td></tr>
+<tr><th align="left">Website</th><td>https://yts-hub.com/terminal-manager.html</td></tr>
+<tr><th align="left">License</th><td>Proprietary</td></tr>
+<tr><th align="left">Type</th><td>Desktop app</td></tr>
+<tr><th align="left">Platforms</th><td>Windows, Linux (Beta)</td></tr>
+<tr><th align="left">Pricing</th><td>Currently free</td></tr>
+<tr><th align="left">Programming Languages</th><td>Python</td></tr>
+</table>
+
+**YTS Terminal Manager** is a terminal and session manager for network engineers (SSH, Telnet, serial, SFTP, RDP) whose built-in AI assistant is an MCP client: add any MCP server and the assistant can use its tools alongside the live terminal sessions, with an approval step before anything that changes a device. Works with Claude, OpenAI, Gemini and other cloud models, or fully local models through Ollama, LM Studio or vLLM.
 
 ### Zed
 
