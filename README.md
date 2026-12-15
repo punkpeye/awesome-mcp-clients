@@ -74,6 +74,7 @@ A curated list of awesome Model Context Protocol (MCP) clients.
     - [LobeHub](#lobehub)
     - [MCP Chatbot](#mcp-chatbot)
     - [MCP CLI client](#mcp-cli-client)
+    - [MCPFS Mount Builder](#mcpfs-mount-builder)
     - [MCPHost](#mcphost)
     - [MCP Playground](#mcp-playground)
     - [McPico](#mcpico)
@@ -1215,6 +1216,20 @@ A simple CLI to run LLM prompt and implement MCP client.
 ![](./screenshots/mcp-cli-client/usage.png)
 
 </details>
+
+### MCPFS Mount Builder
+
+<table>
+<tr><th align="left">GitHub</th><td>-</td></tr>
+<tr><th align="left">Website</th><td>https://mcpfs.cc/</td></tr>
+<tr><th align="left">License</th><td>Independent companion utility for <a href="https://github.com/openai/mcpfs">openai/mcpfs</a> (Apache-2.0)</td></tr>
+<tr><th align="left">Type</th><td>Web app, CLI builder</td></tr>
+<tr><th align="left">Platforms</th><td>Web (targets Linux FUSE 3 / QEMU virtio-fs)</td></tr>
+<tr><th align="left">Pricing</th><td>Free</td></tr>
+<tr><th align="left">Programming Languages</th><td>HTML, CSS, JavaScript</td></tr>
+</table>
+
+**MCPFS Mount Builder** is an independent, browser-local command builder, namespace collision previewer, and error debugger for [`openai/mcpfs`](https://github.com/openai/mcpfs) — the Linux FUSE 3 (`mcpfs-fusefs`) and QEMU `vhost-user` `virtio-fs` (`mcpfs-virtiofs`) filesystem mount adapter for HTTP and `stdio://` MCP servers. All command generation runs client-side with zero network calls and zero token collection, alongside a free [MCP Error Debugger](https://mcpfs.cc/mcp-error-debugger) for `/dev/fuse`, `--bearer-token-env`, and `--command` flag ordering issues.
 
 ### MCPHost
 
