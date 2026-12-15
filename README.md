@@ -86,6 +86,7 @@ A curated list of awesome Model Context Protocol (MCP) clients.
     - [Octomind](#octomind)
     - [oterm](#oterm)
     - [Slack MCP Client](#slack-mcp-client)
+    - [Reformed Agent](#reformed-agent)
     - [Runbear](#runbear)
     - [Superinterface](#superinterface)
     - [SeekChat](#seekchat)
@@ -1496,6 +1497,20 @@ Key features:
 
 ![](./screenshots/slack-mcp-client/demo.gif)
 </details>
+
+### Reformed Agent
+
+<table>
+<tr><th align="left">GitHub</th><td>https://github.com/yungSNAT/reformed-agent</td></tr>
+<tr><th align="left">Website</th><td>https://yungsnat.github.io/reformed-agent/</td></tr>
+<tr><th align="left">License</th><td>MIT</td></tr>
+<tr><th align="left">Type</th><td>CLI, TUI, Desktop app, Gateway</td></tr>
+<tr><th align="left">Platforms</th><td>Linux, macOS, Windows</td></tr>
+<tr><th align="left">Pricing</th><td>Free, Open Source</td></tr>
+<tr><th align="left">Programming Languages</th><td>Rust</td></tr>
+</table>
+
+Single-binary Rust AI agent with a built-in MCP client (stdio, Streamable HTTP/SSE, OAuth, tools, resources and prompts) and MCP server (`reformed mcp serve`), local-first SQLite session persistence and 17-platform messaging gateway support.
 
 ### Runbear
 
