@@ -35,6 +35,7 @@ A curated list of awesome Model Context Protocol (MCP) clients.
     - [AgentOne](#agentone)
     - [AIaW](#aiaw)
     - [Ano](#ano)
+    - [Archipelago](#archipelago)
     - [AstrBot](#AstrBot)
     - [Autohand Code CLI](#autohand-code-cli)
     - [AnythingLLM](#anythingllm)
@@ -290,6 +291,20 @@ AIaW is a cross-platform, full-featured and lightweight AI Chat client with full
 </table>
 
 **Ano** is a collaborative chat and workspace for devs that features a native in-app terminal and integrated AI (like Claude Code). It is built as an MCP client, allowing users to run local CLIs, trigger custom automations, and connect to any Model Context Protocol (MCP) server directly from their channels.
+
+### Archipelago
+
+<table>
+<tr><th align="left">GitHub</th><td>https://github.com/xianglifei/archipelago-app</td></tr>
+<tr><th align="left">Website</th><td>https://qundao.app/en/</td></tr>
+<tr><th align="left">License</th><td>Apache-2.0</td></tr>
+<tr><th align="left">Type</th><td>Desktop app</td></tr>
+<tr><th align="left">Platforms</th><td>macOS, Windows</td></tr>
+<tr><th align="left">Pricing</th><td>Free (BYOK) / Optional credit packs</td></tr>
+<tr><th align="left">Programming Languages</th><td>TypeScript</td></tr>
+</table>
+
+**Archipelago** is an open-source, local-first multi-agent desktop app where specialized AI teammates collaborate across isolated task threads, a Kanban board, and scheduled runs. It supports connecting external tools via MCP (Model Context Protocol) service skill cards with per-action human-in-the-loop approval gates.
 
 ### AstrBot
 <table>
