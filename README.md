@@ -69,6 +69,7 @@ A curated list of awesome Model Context Protocol (MCP) clients.
     - [Klavis AI](#klavis-ai)
     - [Kiro](#kiro)
     - [LibreChat](#librechat)
+    - [LUCI](#luci)
     - [Lutra](#lutra)
     - [mcp-agent](#mcp-agent)
     - [LobeHub](#lobehub)
@@ -1104,6 +1105,20 @@ Enhanced ChatGPT Clone: Features Agents, Anthropic, AWS, OpenAI, Assistants API,
 ![](./screenshots/librechat/librechat.webp)
 
 </details>
+
+### LUCI
+
+<table>
+<tr><th align="left">GitHub</th><td>https://github.com/Memories-ai-labs/Luci-skills</td></tr>
+<tr><th align="left">Website</th><td>https://luci.memories.ai</td></tr>
+<tr><th align="left">License</th><td>Proprietary (MIT skills & CLI plugins)</td></tr>
+<tr><th align="left">Type</th><td>Desktop app, CLI</td></tr>
+<tr><th align="left">Platforms</th><td>macOS, Windows</td></tr>
+<tr><th align="left">Pricing</th><td>Freemium</td></tr>
+<tr><th align="left">Programming Languages</th><td>TypeScript</td></tr>
+</table>
+
+**LUCI** is a local-first desktop AI memory application and multi-agent workspace for Apple Silicon macOS and Windows 10/11. It captures screen activity and bot-free meeting transcripts (with live captions, speaker separation, and translation in Meeting mode) on the user's machine by default, provides an in-app AI chat client supporting local models (Ollama, Foundry Local, LM Studio) and auto-discovered ACP/coding agents, and exposes local screen and meeting memory via MCP, CLI, and reusable agent skills to Claude Desktop, Claude Code, Cursor, Codex, OpenCode, GitHub Copilot CLI, Kiro, and Antigravity.
 
 ### Lutra
 
