@@ -57,6 +57,7 @@ A curated list of awesome Model Context Protocol (MCP) clients.
     - [Dexto](#dexto)
     - [DocsGPT](#docsgpt)
     - [Dolphin-MCP](#dolphin-mcp)
+    - [Driven.ai](#drivenai)
     - [Fastchat MCP](#fastchat-mcp)
     - [Enola.dev](#enola)
     - [FLUJO](#flujo)
@@ -777,6 +778,20 @@ DocsGPT is a privacy-focused, open-source AI platform designed to create intelli
 ![](./screenshots/dolphin-mcp/dolphin-mcp.png)
 
 </details>
+
+### Driven.ai
+
+<table>
+<tr><th align="left">GitHub</th><td>-</td></tr>
+<tr><th align="left">Website</th><td>https://driven.ai</td></tr>
+<tr><th align="left">License</th><td>Proprietary</td></tr>
+<tr><th align="left">Type</th><td>Web app</td></tr>
+<tr><th align="left">Platforms</th><td>Web</td></tr>
+<tr><th align="left">Pricing</th><td>Freemium</td></tr>
+<tr><th align="left">Programming Languages</th><td>TypeScript</td></tr>
+</table>
+
+Driven.ai is an AI investment research agent platform with native MCP client support over Streamable HTTP and OAuth 2.1. It connects built-in brokerage and financial data connectors (such as IBKR, Longbridge, SnapTrade, and Wind) as well as custom third-party MCP servers for market research, portfolio analysis, and automated monitoring.
 
 ### Fastchat MCP
 
