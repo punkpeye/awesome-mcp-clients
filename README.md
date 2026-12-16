@@ -62,6 +62,7 @@ A curated list of awesome Model Context Protocol (MCP) clients.
     - [FLUJO](#flujo)
     - [Goose](#goose)
     - [Glue](#glue)
+    - [Harp](#harp)
     - [HyperChat](#hyperchat)
     - [JDBCX](#jdbcx)
     - [kibitz](#kibitz)
@@ -937,6 +938,20 @@ Glue is a full-featured, thread-first team chat platform with a built-in AI agen
 ![Glue Create Issue](./screenshots/glue/glue-create-issue.png)
 
 </details>
+
+### Harp
+
+<table>
+<tr><th align="left">GitHub</th><td>-</td></tr>
+<tr><th align="left">Website</th><td>https://hecara.com/en/harp/</td></tr>
+<tr><th align="left">License</th><td>Proprietary</td></tr>
+<tr><th align="left">Type</th><td>Mobile app</td></tr>
+<tr><th align="left">Platforms</th><td>iOS, iPadOS, Android, macOS (Apple Silicon), visionOS</td></tr>
+<tr><th align="left">Pricing</th><td>Free (BYOK), one-time Lifetime Client Unlock (HK$80 / ¥68), or Harp Pro (HK$45 / ¥38 per month)</td></tr>
+<tr><th align="left">Programming Languages</th><td>-</td></tr>
+</table>
+
+**Harp** is a native multi-model AI chat and workspace app for iPhone, iPad, and Android supporting 18+ official remote MCP connectors with one-tap OAuth and inline chat approval, reusable Skills, Projects, free unlimited BYOK (with API keys stored in iOS Keychain / Android Keystore), and optional built-in 1M-context cloud models with encrypted Cloud Sync. [Mobile MCP guide.](https://hecara.com/en/harp/mcp-ai-chat-mobile/)
 
 ### HyperChat
 
