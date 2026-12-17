@@ -93,6 +93,7 @@ A curated list of awesome Model Context Protocol (MCP) clients.
     - [Tambo](#tambo)
     - [Taskade](#taskade)
     - [Tester MCP Client](#tester-mcp-client)
+    - [Threebot](#threebot)
     - [Tiles Notebook](#tiles-notebook)
     - [Tome](#tome)
     - [Vercade](#vercade)
@@ -1685,6 +1686,19 @@ Key features:
 ![](./screenshots/tester-mcp-client/chat-ui.png)
 
 </details>
+
+### Threebot
+<table>
+<tr><th align="left">GitHub</th><td>https://github.com/swk-tools/threebot</td></tr>
+<tr><th align="left">Website</th><td>https://threebot.dev</td></tr>
+<tr><th align="left">License</th><td>MIT</td></tr>
+<tr><th align="left">Type</th><td>Self-hosted AI Agent</td></tr>
+<tr><th align="left">Platforms</th><td>macOS, Windows, Linux, Web / Mobile PWA</td></tr>
+<tr><th align="left">Pricing</th><td>Free</td></tr>
+<tr><th align="left">Programming Languages</th><td>TypeScript</td></tr>
+</table>
+
+**Threebot** is an open-source, self-hosted personal AI agents app built on T3 Code. It connects persistent local bots to MCP servers and OAuth-backed apps, combining plain Markdown memory, scheduled routines, an encrypted local Vault, and mobile PWA notifications using your existing Claude, Codex, or Gemini subscriptions.
 
 ### Tiles Notebook
 
