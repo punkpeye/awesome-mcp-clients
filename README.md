@@ -114,6 +114,7 @@ A curated list of awesome Model Context Protocol (MCP) clients.
     - [Zin MCP Client](#zin-mcp-client)
     - [Qordinate](#qordinate)
     - [PraisonAI](#praisonai)
+    - [Praxi-Bot](#praxi-bot)
   - [Servers](#servers)
 
 ### OpenClaw
@@ -2187,6 +2188,20 @@ Qordinate is a personal assistant that talks on your behalf, it knows what to sh
 </table>
 
 PraisonAI is a production-ready Multi-AI Agents framework with native MCP integration. Features fastest agent instantiation (3.77μs), 100+ LLM support via LiteLLM, agentic workflows (route/parallel/loop/repeat), built-in memory, and self-reflection. Available as Python & JavaScript SDKs.
+
+### Praxi-Bot
+
+<table>
+<tr><th align="left">GitHub</th><td>https://github.com/emreocell/Praxi-Bot</td></tr>
+<tr><th align="left">Website</th><td>https://emreocel.com/projeler/praxi-bot/</td></tr>
+<tr><th align="left">License</th><td>Apache-2.0</td></tr>
+<tr><th align="left">Type</th><td>Desktop app, CLI</td></tr>
+<tr><th align="left">Platforms</th><td>Windows, Linux</td></tr>
+<tr><th align="left">Pricing</th><td>Free</td></tr>
+<tr><th align="left">Programming Languages</th><td>Rust, TypeScript</td></tr>
+</table>
+
+Praxi-Bot is a local-first, open-source AI agent platform built with Rust and Tauri. Its bots can use tools from MCP servers alongside files, shell, browser and desktop control, and every action goes through a permission engine; approved MCP tool descriptions are pinned and a changed description is held back.
 
 ## Servers
 
