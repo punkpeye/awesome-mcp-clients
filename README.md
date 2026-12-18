@@ -68,6 +68,7 @@ A curated list of awesome Model Context Protocol (MCP) clients.
     - [LangBot](#LangBot)
     - [Klavis AI](#klavis-ai)
     - [Kiro](#kiro)
+    - [Kivio Desktop](#kivio-desktop)
     - [LibreChat](#librechat)
     - [Lutra](#lutra)
     - [mcp-agent](#mcp-agent)
@@ -1083,6 +1084,19 @@ Kiro is an AI assistant and IDE built to assist developers. Kiro helps you do yo
 ![MCP Integration](./screenshots/kiro/mcp-integration.png)
 
 </details>
+
+### Kivio Desktop
+
+<table>
+<tr><th align="left">GitHub</th><td>https://github.com/kivio-app/kivio</td></tr>
+<tr><th align="left">Website</th><td>https://kivio-desktop.xyz</td></tr>
+<tr><th align="left">License</th><td>GPL-3.0</td></tr>
+<tr><th align="left">Type</th><td>Desktop app</td></tr>
+<tr><th align="left">Platforms</th><td>macOS, Windows</td></tr>
+<tr><th align="left">Pricing</th><td>Free, Open Source</td></tr>
+</table>
+
+Kivio Desktop is an open-source local desktop workspace (built with Tauri 2 and Rust) that orchestrates 10+ local coding CLIs (Claude Code, Codex, OpenCode, Gemini CLI, and more) alongside a pure Rust built-in agent engine. It supports local stdio and remote MCP servers (including remote MCP OAuth), cross-CLI delegation through its built-in local MCP bus (`Kivio-server`), conversation branching with isolated Git worktrees, and screen-level translation, OCR, and visual Q&A.
 
 ### LibreChat
 
