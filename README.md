@@ -83,6 +83,7 @@ A curated list of awesome Model Context Protocol (MCP) clients.
     - [MCP SuperAssistant](#mcp-superassistant)
     - [Nerve](#nerve)
     - [NextChat](#nextchat)
+- [Notchi](#notchi)
     - [Octomind](#octomind)
     - [oterm](#oterm)
     - [Slack MCP Client](#slack-mcp-client)
@@ -1443,6 +1444,20 @@ Light and Fast AI Assistant, with Claude, DeepSeek, GPT4, Gemini Pro & MCP suppo
 ![](https://github.com/ChatGPTNextWeb/NextChat/blob/main/docs/images/cover.png)
 
 </details>
+
+### Notchi
+
+<table>
+<tr><th align="left">GitHub</th><td>https://github.com/cyrus-cai/notchi</td></tr>
+<tr><th align="left">Website</th><td>https://notch.website</td></tr>
+<tr><th align="left">License</th><td>MIT</td></tr>
+<tr><th align="left">Type</th><td>Desktop app</td></tr>
+<tr><th align="left">Platforms</th><td>macOS</td></tr>
+<tr><th align="left">Pricing</th><td>Freemium</td></tr>
+<tr><th align="left">Programming Languages</th><td>Swift</td></tr>
+</table>
+
+**Notchi** is a local-first personal AI for Mac that lives in the notch and menu bar. Chat, web search, and connected apps (Notion, GitHub, and more via MCP) share one conversation, with managed models or bring your own key (BYOK).
 
 ### oterm
 
