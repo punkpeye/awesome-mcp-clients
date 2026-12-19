@@ -110,9 +110,8 @@ A curated list of awesome Model Context Protocol (MCP) clients.
     - [Argo-LocalAI](#argo-localai)
     - [MCPCLIHost](#mcpclihost)
     - [AdaL](#adal)
+    - [Agav](#agav)
     - [Agent-cli](#agent-cli)
-    - [Zin MCP Client](#zin-mcp-client)
-    - [Qordinate](#qordinate)
     - [PraisonAI](#praisonai)
   - [Servers](#servers)
 
@@ -2127,6 +2126,35 @@ Lightweight, Fast, Simple, CLI-Based MCP Client for STDIO MCP Servers, to fill t
 
 AdaL is a self-evolving AI coding agent with full MCP support. Compatible with Claude Code skills and plugins, it features multi-model support (Claude, GPT, Gemini), web research capabilities, and autonomous code editing.
 
+
+### Agav
+
+<table>
+<tr><th align="left">GitHub</th><td>https://github.com/prapaa-ai/agav</td></tr>
+<tr><th align="left">Website</th><td>https://www.agav.dev</td></tr>
+<tr><th align="left">License</th><td>Apache 2.0</td></tr>
+<tr><th align="left">Type</th><td>CLI</td></tr>
+<tr><th align="left">Platforms</th><td>Windows, MacOS, Linux</td></tr>
+<tr><th align="left">Pricing</th><td>Free</td></tr>
+<tr><th align="left">Programming Languages</th><td>TypeScript</td></tr>
+</table>
+
+Agav is an open-source, single-binary terminal coding agent that runs across Anthropic, OpenAI, Gemini, Vertex AI, OpenRouter, NVIDIA NIM, and local models via Ollama—built to stop wasting tokens without sacrificing frontier performance.
+
+Key features:
+- Multi-provider support with mid-session model switching (/model, /fast, /deep)
+- Native Ollama + OpenAI-compatible local models (llama.cpp, LM Studio, MLX)
+- Unified cost observability and 97% prompt cache reuse
+- OS-level per-tool sandboxing (Seatbelt, Bubblewrap, Windows Restricted Token)
+- Self-contained binary (no Node.js required)
+- Scriptable CI/pipelines with JSON Schema output
+
+<details>
+<summary>Screenshots</summary>
+
+![Agav switching models mid-session, editing code, and running tests in the terminal](https://www.agav.dev/preview.gif)
+
+</details>
 
 ### Agent-cli
 
