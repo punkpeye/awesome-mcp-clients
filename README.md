@@ -1611,10 +1611,10 @@ Self-hosted multi-agent AI runtime. Acts as both an MCP client and an MCP server
 
 `npm install -g @swarmclawai/swarmclaw`
 
-### Sol Next
+### codex go
 
 <table>
-<tr><th align="left">GitHub</th><td>https://github.com/chongyangzhang92-hub/Sol-Next</td></tr>
+<tr><th align="left">GitHub</th><td>https://github.com/chongyangzhang92-hub/codex-go</td></tr>
 <tr><th align="left">Website</th><td>https://chongyangzhang92-hub.github.io/Sol-Next/</td></tr>
 <tr><th align="left">License</th><td>Apache-2.0</td></tr>
 <tr><th align="left">Type</th><td>Android app, CLI, MCP Server</td></tr>
