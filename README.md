@@ -1084,6 +1084,20 @@ Kiro is an AI assistant and IDE built to assist developers. Kiro helps you do yo
 
 </details>
 
+### Lamsa Agent
+
+<table>
+<tr><th align="left">GitHub</th><td>https://github.com/atr7a/Lamsa</td></tr>
+<tr><th align="left">Website</th><td>https://www.lamsa-agent.cv</td></tr>
+<tr><th align="left">License</th><td>MIT</td></tr>
+<tr><th align="left">Type</th><td>Mobile App (Android)</td></tr>
+<tr><th align="left">Platforms</th><td>Android</td></tr>
+<tr><th align="left">Pricing</th><td>Open Source: Free (BYOK)</td></tr>
+<tr><th align="left">Programming Languages</th><td>Kotlin</td></tr>
+</table>
+
+Open-source AI phone agent and mobile coding workspace for Android with verified MCP connectors, no-root Accessibility and Shizuku automation, Plan/Build modes, bring-your-own API keys (BYOK), and bilingual Arabic RTL / English UI.
+
 ### LibreChat
 
 <table>
