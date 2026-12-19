@@ -59,8 +59,9 @@ A curated list of awesome Model Context Protocol (MCP) clients.
     - [Dolphin-MCP](#dolphin-mcp)
     - [Fastchat MCP](#fastchat-mcp)
     - [Enola.dev](#enola)
+    - [Ergo](#ergo)
     - [FLUJO](#flujo)
-    - [Goose](#goose)
+     - [Goose](#goose)
     - [Glue](#glue)
     - [HyperChat](#hyperchat)
     - [JDBCX](#jdbcx)
@@ -846,6 +847,42 @@ It can also [simply invoke (call) any MCP server's tools directly](https://docs.
 ![MCP Tools](https://docs.enola.dev/use/mcp/script.svg)
 
 </details>
+
+
+### Ergo
+
+<table>
+<tbody>
+<tr>
+<td>GitHub</td>
+<td><a href="https://github.com/tudor-22/Ergo">tudor-22/Ergo</a></td>
+</tr>
+<tr>
+<td>License</td>
+<td>Apache-2.0</td>
+</tr>
+<tr>
+<td>Type</td>
+<td>Desktop</td>
+</tr>
+<tr>
+<td>Platforms</td>
+<td>macOS</td>
+</tr>
+<tr>
+<td>Pricing</td>
+<td>Free</td>
+</tr>
+<tr>
+<td>Programming Languages</td>
+<td>TypeScript</td>
+</tr>
+</tbody>
+</table>
+
+**Ergo**
+
+Ergo is a local-first desktop AI workspace for chat, coding, deep research and browser automation. It runs local LLMs (Ollama, LM Studio, llama.cpp, vLLM) or cloud providers, with computer use, persistent memory and MCP support.
 
 ### FLUJO
 
