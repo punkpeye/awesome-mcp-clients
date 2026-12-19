@@ -57,6 +57,7 @@ A curated list of awesome Model Context Protocol (MCP) clients.
     - [Dexto](#dexto)
     - [DocsGPT](#docsgpt)
     - [Dolphin-MCP](#dolphin-mcp)
+    - [Dreamshift](#dreamshift)
     - [Fastchat MCP](#fastchat-mcp)
     - [Enola.dev](#enola)
     - [FLUJO](#flujo)
@@ -92,7 +93,6 @@ A curated list of awesome Model Context Protocol (MCP) clients.
     - [Simple AI](#simple-ai)
     - [Tambo](#tambo)
     - [Taskade](#taskade)
-    - [Taskdesk](#taskdesk)
     - [Tester MCP Client](#tester-mcp-client)
     - [Tiles Notebook](#tiles-notebook)
     - [Tome](#tome)
@@ -778,6 +778,20 @@ DocsGPT is a privacy-focused, open-source AI platform designed to create intelli
 ![](./screenshots/dolphin-mcp/dolphin-mcp.png)
 
 </details>
+
+### Dreamshift
+
+<table>
+<tr><th align="left">GitHub</th><td>https://github.com/dreamshiftdev/dreamshift</td></tr>
+<tr><th align="left">Website</th><td>https://dreamshift.dev</td></tr>
+<tr><th align="left">License</th><td>MIT</td></tr>
+<tr><th align="left">Type</th><td>Web app, Desktop app, Mobile app</td></tr>
+<tr><th align="left">Platforms</th><td>Linux (self-hosted server), Web, MacOS, Windows, Linux, iOS, Android</td></tr>
+<tr><th align="left">Pricing</th><td>Free</td></tr>
+<tr><th align="left">Programming Languages</th><td>TypeScript</td></tr>
+</table>
+
+[Dreamshift](https://dreamshift.dev) is an open source, self-hosted workspace that runs AI coding agents (Claude Code, Codex and other models) as background tasks on your own server. Agents use MCP connectors, their own browser and logins from your password manager, and bring you only what needs a decision as a card in one inbox on web, desktop and phone.
 
 ### Fastchat MCP
 
@@ -1655,20 +1669,6 @@ Key features:
 - 8 workspace views (list, board, table, mind map, org chart, calendar, gallery, action)
 - Real-time multiplayer collaboration across all platforms
 - Cross-platform: Web, Desktop (Mac/Windows/Linux), Mobile (iOS/Android), Browser Extensions (Chrome/Firefox/Edge)
-
-### Taskdesk
-
-<table>
-<tr><th align="left">GitHub</th><td>https://github.com/taskdeskdev/taskdesk</td></tr>
-<tr><th align="left">Website</th><td>https://taskdesk.dev</td></tr>
-<tr><th align="left">License</th><td>MIT</td></tr>
-<tr><th align="left">Type</th><td>Web app, Desktop app, Mobile app</td></tr>
-<tr><th align="left">Platforms</th><td>Linux (self-hosted server), Web, MacOS, Windows, Linux, iOS, Android</td></tr>
-<tr><th align="left">Pricing</th><td>Free</td></tr>
-<tr><th align="left">Programming Languages</th><td>TypeScript</td></tr>
-</table>
-
-[Taskdesk](https://taskdesk.dev) is an open source, self-hosted workspace that runs AI coding agents (Claude Code, Codex and other models) as background tasks on your own server. Agents use MCP connectors, their own browser and logins from your password manager, and bring you only what needs a decision as a card in one inbox on web, desktop and phone.
 
 ### Tester MCP Client
 
