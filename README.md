@@ -81,6 +81,7 @@ A curated list of awesome Model Context Protocol (MCP) clients.
     - [Memex](#memex)
     - [MCPOmni Connect](#mcpomni-connect)
     - [MCP SuperAssistant](#mcp-superassistant)
+    - [MyAgents](#myagents)
     - [Nerve](#nerve)
     - [NextChat](#nextchat)
     - [Octomind](#octomind)
@@ -1380,6 +1381,20 @@ Add MCP Capabilities to Chatgpt, Gemini, Grok, Google AI Studio, DeepSeek, AI St
 ![](./screenshots/mcp-superassistant/chatgpt.jpg)
 
 </details>
+
+### MyAgents
+
+<table>
+<tr><th align="left">GitHub</th><td>https://github.com/hAcKlyc/MyAgents</td></tr>
+<tr><th align="left">Website</th><td>https://myagents.io</td></tr>
+<tr><th align="left">License</th><td>Apache-2.0</td></tr>
+<tr><th align="left">Type</th><td>Desktop app</td></tr>
+<tr><th align="left">Platforms</th><td>macOS, Windows</td></tr>
+<tr><th align="left">Pricing</th><td>Free</td></tr>
+<tr><th align="left">Programming Languages</th><td>Rust, TypeScript</td></tr>
+</table>
+
+MyAgents is an open-source (`Apache-2.0`), local-first desktop AI agent workbench built with Tauri 2 and Rust for macOS 13+ and Windows 10+. It connects to MCP servers over STDIO, HTTP, and SSE across multiple agent runtimes (Claude SDK, DeepSeek, Codex, Claude Code, and Antigravity CLI), with cross-runtime context handoff, scheduled/conditional Task automation (Command Detector), unified desktop and IM routing, and local Record notes.
 
 ### Nerve
 
