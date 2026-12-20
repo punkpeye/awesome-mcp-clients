@@ -1013,6 +1013,20 @@ https://github.com/user-attachments/assets/3f8df448-1c81-4ff2-8598-c48283a4dc00
 
 </details>
 
+### kwant
+<table>
+<tr><th align="left">GitHub</th><td>https://github.com/alexsergivan/kwant</td></tr>
+<tr><th align="left">Website</th><td>https://kwant.si</td></tr>
+<tr><th align="left">License</th><td>AGPL-3.0</td></tr>
+<tr><th align="left">Type</th><td>Self-hosted Web App</td></tr>
+<tr><th align="left">Platforms</th><td>Linux, macOS, Windows, Docker</td></tr>
+<tr><th align="left">Pricing</th><td>Free (Open Source)</td></tr>
+<tr><th align="left">Programming Languages</th><td>Rust, TypeScript</td></tr>
+</table>
+
+**kwant** is an open-source, self-hosted team of AI bots packaged as a single Rust binary with SQLite (an open-source alternative to Grok Bot, Claude Duet, and OpenAI Dots). It connects to MCP servers and tools per bot/Space, supports isolated Spaces for work and personal accounts, bot handoffs via `@mentions`, scheduled routines, approval gates for sensitive actions, Telegram + web UI, and local Ollama models alongside existing AI subscriptions with automatic failover on usage limits.
+
+
 ### LangBot
 
 <table>
