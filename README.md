@@ -94,6 +94,7 @@ A curated list of awesome Model Context Protocol (MCP) clients.
     - [Taskade](#taskade)
     - [Tester MCP Client](#tester-mcp-client)
     - [Tiles Notebook](#tiles-notebook)
+    - [TinCan](#tincan)
     - [Tome](#tome)
     - [Vercade](#vercade)
     - [VS Code GitHub Copilot](#vs-code-github-copilot)
@@ -1707,6 +1708,19 @@ Tiles is a notebook interface that makes working with AI agents easier.
 
 </details>
 
+
+### TinCan
+
+<table>
+<tr><th align="left">GitHub</th><td>https://github.com/radianceskills-dev/tincan-releases</td></tr>
+<tr><th align="left">Website</th><td>https://tincan.rdskills-lab.com/</td></tr>
+<tr><th align="left">License</th><td>Proprietary (free, not open source)</td></tr>
+<tr><th align="left">Type</th><td>Android app</td></tr>
+<tr><th align="left">Platforms</th><td>Android</td></tr>
+<tr><th align="left">Pricing</th><td>Free</td></tr>
+</table>
+
+TinCan is a free native Android AI agent workspace and MCP client. It connects to MCP servers alongside an embedded Alpine Linux sandbox and SSH, with subagents, cron-scheduled tasks, and switching across free models, BYOK/OAuth providers, custom OpenAI/Google/Anthropic-protocol endpoints and local GGUF models in one conversation thread. Android 7.0+ ARM64, no account wall, conversations and keys stay on the device.
 
 ### Tome
 
