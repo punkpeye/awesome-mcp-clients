@@ -38,6 +38,7 @@ A curated list of awesome Model Context Protocol (MCP) clients.
     - [AstrBot](#AstrBot)
     - [Autohand Code CLI](#autohand-code-cli)
     - [AnythingLLM](#anythingllm)
+    - [Better Robinhood](#better-robinhood)
     - [BrowseWiz](#browsewiz)
     - [Canvas MCP Client](#canvas-mcp-client)
     - [CarrotAI](#carrotai)
@@ -348,6 +349,20 @@ The all-in-one AI app you were looking for. Chat with your docs, use AI Agents, 
 ![](./screenshots/anythingllm/anythingllm.png)
 
 </details>
+
+### Better Robinhood
+
+<table>
+<tr><th align="left">GitHub</th><td>https://github.com/donoage/better-robinhood</td></tr>
+<tr><th align="left">Website</th><td>https://github.com/donoage/better-robinhood/releases/latest</td></tr>
+<tr><th align="left">License</th><td>MIT</td></tr>
+<tr><th align="left">Type</th><td>Desktop app</td></tr>
+<tr><th align="left">Platforms</th><td>macOS, Windows, Linux</td></tr>
+<tr><th align="left">Pricing</th><td>Free</td></tr>
+<tr><th align="left">Programming Languages</th><td>TypeScript</td></tr>
+</table>
+
+**Better Robinhood** is a local-first, Thinkorswim-style desktop options & equities workstation built on top of Robinhood's official MCP endpoint (`https://agent.robinhood.com/mcp/trading`). It connects via OAuth 2.1 loopback (`127.0.0.1`), stores credentials strictly in the OS keychain (`safeStorage`), and includes a 161-rung Active Trader DOM, multi-pod Flexible Grid, SMART midpoint limit chase, local OCO brackets / trailing stops, 1-click roll, and an offline Simulation Mode (`npm run dev:sim`) requiring no broker account.
 
 ### BrowseWiz
 
