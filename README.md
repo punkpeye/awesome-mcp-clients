@@ -78,6 +78,7 @@ A curated list of awesome Model Context Protocol (MCP) clients.
     - [MCP Playground](#mcp-playground)
     - [McPico](#mcpico)
     - [MCP Simple Slackbot](#mcp-simple-slackbot)
+    - [MCP Toggle](#mcp-toggle)
     - [Memex](#memex)
     - [MCPOmni Connect](#mcpomni-connect)
     - [MCP SuperAssistant](#mcp-superassistant)
@@ -1302,6 +1303,27 @@ A simple Slack bot that uses LLMs and the Model Context Protocol (MCP) tools.
 <summary>Screenshots</summary>
 
 ![](./screenshots/mcp-simple-slackbot/demo.gif)
+
+</details>
+
+### MCP Toggle
+
+<table>
+<tr><th align="left">GitHub</th><td>https://github.com/gabrielbacha/MCP-Manager-GUI</td></tr>
+<tr><th align="left">Website</th><td>https://mindfulapps.xyz/mcp/?utm_source=awesome_mcp_clients&utm_medium=referral&utm_campaign=mcp_directory&utm_content=mcp_toggle_listing</td></tr>
+<tr><th align="left">License</th><td>Proprietary</td></tr>
+<tr><th align="left">Type</th><td>Desktop App (MCP manager)</td></tr>
+<tr><th align="left">Platforms</th><td>macOS, Windows</td></tr>
+<tr><th align="left">Pricing</th><td>$5 one-time</td></tr>
+<tr><th align="left">Programming Languages</th><td>TypeScript</td></tr>
+</table>
+
+Turn MCP servers on and off for each MCP client from one window. Add any client by pointing to its JSON config, add servers through a form instead of editing JSON, and export or import setups. It works offline and backs up a client's config before writing it.
+
+<details>
+<summary>Screenshots</summary>
+
+![](https://raw.githubusercontent.com/gabrielbacha/MCP-Manager-GUI/main/assets/MCP_Toggle_Screenshot1.png)
 
 </details>
 
