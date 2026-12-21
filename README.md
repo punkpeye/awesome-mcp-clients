@@ -72,6 +72,7 @@ A curated list of awesome Model Context Protocol (MCP) clients.
     - [Lutra](#lutra)
     - [mcp-agent](#mcp-agent)
     - [LobeHub](#lobehub)
+    - [Loupist](#loupist)
     - [MCP Chatbot](#mcp-chatbot)
     - [MCP CLI client](#mcp-cli-client)
     - [MCPHost](#mcphost)
@@ -1104,6 +1105,20 @@ Enhanced ChatGPT Clone: Features Agents, Anthropic, AWS, OpenAI, Assistants API,
 ![](./screenshots/librechat/librechat.webp)
 
 </details>
+
+### Loupist
+
+<table>
+<tr><th align="left">GitHub</th><td>https://github.com/loupistai/loupist</td></tr>
+<tr><th align="left">Website</th><td>https://loupist.com</td></tr>
+<tr><th align="left">License</th><td>MIT</td></tr>
+<tr><th align="left">Type</th><td>Desktop app</td></tr>
+<tr><th align="left">Platforms</th><td>macOS (Apple Silicon), Windows</td></tr>
+<tr><th align="left">Pricing</th><td>Free and open source (BYO AI provider)</td></tr>
+<tr><th align="left">Programming Languages</th><td>TypeScript, Rust</td></tr>
+</table>
+
+**Loupist** is a local-first Agent Development Environment (ADE) for investment research. Connect custom MCP servers and your existing AI provider (OpenAI Codex, Claude, Gemini, Grok, OpenCode) while agents continuously build a Rust/SQLite citation graph (`World`), a Markdown wiki with 0-LLM exact-decimal checks (`Lens`), custom chart indicators, and scheduled local briefs.
 
 ### Lutra
 
