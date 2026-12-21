@@ -38,6 +38,7 @@ A curated list of awesome Model Context Protocol (MCP) clients.
     - [AstrBot](#AstrBot)
     - [Autohand Code CLI](#autohand-code-cli)
     - [AnythingLLM](#anythingllm)
+    - [BLACKICE](#blackice)
     - [BrowseWiz](#browsewiz)
     - [Canvas MCP Client](#canvas-mcp-client)
     - [CarrotAI](#carrotai)
@@ -348,6 +349,19 @@ The all-in-one AI app you were looking for. Chat with your docs, use AI Agents, 
 ![](./screenshots/anythingllm/anythingllm.png)
 
 </details>
+
+### BLACKICE
+
+<table>
+<tr><th align="left">GitHub</th><td>https://github.com/MoonlightClarity/BLACKICE</td></tr>
+<tr><th align="left">Website</th><td>https://github.com/MoonlightClarity/BLACKICE</td></tr>
+<tr><th align="left">License</th><td>Apache-2.0</td></tr>
+<tr><th align="left">Type</th><td>Desktop</td></tr>
+<tr><th align="left">Platforms</th><td>Windows</td></tr>
+<tr><th align="left">Pricing</th><td>Free / Open-source</td></tr>
+<tr><th align="left">Programming Languages</th><td>JavaScript</td></tr>
+</table>
+-source Windows desktop AI agent workspace and bidirectional MCP harness with a contained background Chromium browser, bundled `llama.cpp` runtime, autonomous multi-turn Goals, and an SVG Draw studio. Connects to external MCP servers and exposes its own tools over MCP to Claude, Codex, and Gemini.
 
 ### BrowseWiz
 
