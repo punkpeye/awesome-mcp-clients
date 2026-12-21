@@ -35,6 +35,7 @@ A curated list of awesome Model Context Protocol (MCP) clients.
     - [AgentOne](#agentone)
     - [AIaW](#aiaw)
     - [Ano](#ano)
+    - [Apollo (ApolloX AI)](#apollo-apollox-ai)
     - [AstrBot](#AstrBot)
     - [Autohand Code CLI](#autohand-code-cli)
     - [AnythingLLM](#anythingllm)
@@ -290,6 +291,20 @@ AIaW is a cross-platform, full-featured and lightweight AI Chat client with full
 </table>
 
 **Ano** is a collaborative chat and workspace for devs that features a native in-app terminal and integrated AI (like Claude Code). It is built as an MCP client, allowing users to run local CLIs, trigger custom automations, and connect to any Model Context Protocol (MCP) server directly from their channels.
+
+### Apollo (ApolloX AI)
+
+<table>
+<tr><th align="left">GitHub</th><td>https://github.com/apollox-app</td></tr>
+<tr><th align="left">Website</th><td>https://apollox.app/en</td></tr>
+<tr><th align="left">License</th><td>Proprietary</td></tr>
+<tr><th align="left">Type</th><td>Desktop app</td></tr>
+<tr><th align="left">Platforms</th><td>Windows, Linux</td></tr>
+<tr><th align="left">Pricing</th><td>Freemium (Free tier + 10-provider $0-fee Cloud BYOK; paid plans from $10/mo)</td></tr>
+<tr><th align="left">MCP Docs</th><td>https://apollox.app/en/docs/mcp</td></tr>
+</table>
+
+**Apollo (ApolloX AI)** is a local-first multi-model AI desktop workspace and MCP client supporting both local stdio MCP servers and Remote OAuth 2.1 MCP integrations (authorize once and reuse across devices with per-tool read/write switches). It pairs a 51-item plugin/skill marketplace and local persistent memory (`@apollox/soul`) with 13 platform official model groups and zero-markup 10-provider Cloud BYOK.
 
 ### AstrBot
 <table>
