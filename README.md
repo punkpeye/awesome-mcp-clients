@@ -38,6 +38,7 @@ A curated list of awesome Model Context Protocol (MCP) clients.
     - [AstrBot](#AstrBot)
     - [Autohand Code CLI](#autohand-code-cli)
     - [AnythingLLM](#anythingllm)
+    - [Bragnan](#bragnan)
     - [BrowseWiz](#browsewiz)
     - [Canvas MCP Client](#canvas-mcp-client)
     - [CarrotAI](#carrotai)
@@ -346,6 +347,35 @@ The all-in-one AI app you were looking for. Chat with your docs, use AI Agents, 
 <summary>Screenshots</summary>
 
 ![](./screenshots/anythingllm/anythingllm.png)
+
+</details>
+
+### Bragnan
+
+<table>
+<tr><th align="left">GitHub</th><td>https://github.com/ndnci/bragnan</td></tr>
+<tr><th align="left">Website</th><td>https://www.bragnan.com</td></tr>
+<tr><th align="left">License</th><td>Apache 2.0</td></tr>
+<tr><th align="left">Type</th><td>Self-hosted web app, command line</td></tr>
+<tr><th align="left">Platforms</th><td>Linux server (Docker), any browser, terminal client for Linux and macOS</td></tr>
+<tr><th align="left">Pricing</th><td>Free</td></tr>
+<tr><th align="left">Programming Languages</th><td>Rust, TypeScript</td></tr>
+</table>
+
+Bragnan is an open source personal AI that you host on your own server. Each person gets an assistant with its own memory, tools, files and tasks.
+
+**MCP support:**
+
+- Remote servers over Streamable HTTP, with OAuth or a token
+- stdio servers, which run in a sandbox and only reach the sites the admin allows
+- Tools that change something ask you first by default
+- Bragnan is also an MCP server, so other clients can use its tools
+
+<details>
+<summary>Screenshots</summary>
+
+![](./screenshots/bragnan/presence.png)
+![](./screenshots/bragnan/mcp.png)
 
 </details>
 
