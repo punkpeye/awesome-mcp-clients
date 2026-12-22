@@ -54,6 +54,7 @@ A curated list of awesome Model Context Protocol (MCP) clients.
     - [Cursor](#cursor)
     - [Continue](#continue)
     - [DeepChat](#deepchat)
+    - [DepthNet](#depthnet)
     - [Dexto](#dexto)
     - [DocsGPT](#docsgpt)
     - [Dolphin-MCP](#dolphin-mcp)
@@ -717,6 +718,29 @@ DeepChat is a cross-platform desktop AI assistant, MCP client. DeepChat brings t
 
 ![](./screenshots/deepchat/deepchat.png)
 ![](./screenshots/deepchat/setting.png)
+
+</details>
+
+### DepthNet
+
+<table>
+<tr><th align="left">GitHub</th><td>https://github.com/rnr1721/depthnet</td></tr>
+<tr><th align="left">Website</th><td>https://github.com/rnr1721/depthnet</td></tr>
+<tr><th align="left">License</th><td>MIT</td></tr>
+<tr><th align="left">Type</th><td>Self-hosted web app, AI agent platform</td></tr>
+<tr><th align="left">Platforms</th><td>Linux (Docker), any OS via browser</td></tr>
+<tr><th align="left">Pricing</th><td>Free</td></tr>
+<tr><th align="left">Programming Languages</th><td>PHP, Vue, JavaScript</td></tr>
+</table>
+
+DepthNet is an open-source, self-hosted platform for persistent AI agents with long-term memory, autonomous cycles and sandboxed tools (terminal, browser, skills). Its MCP plugin connects agents to external MCP servers over Streamable HTTP or legacy SSE; servers are added per agent in the admin panel or by the agent itself, and their tools become available to the agent alongside its built-in plugins.
+
+<details>
+<summary>Screenshots</summary>
+
+![](./screenshots/depthnet/preset_mcp.png)
+![](./screenshots/depthnet/chat.png)
+![](./screenshots/depthnet/engines.png)
 
 </details>
 
