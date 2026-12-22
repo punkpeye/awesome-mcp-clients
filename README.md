@@ -78,6 +78,7 @@ A curated list of awesome Model Context Protocol (MCP) clients.
     - [MCP Playground](#mcp-playground)
     - [McPico](#mcpico)
     - [MCP Simple Slackbot](#mcp-simple-slackbot)
+    - [mcpstore](#mcpstore)
     - [Memex](#memex)
     - [MCPOmni Connect](#mcpomni-connect)
     - [MCP SuperAssistant](#mcp-superassistant)
@@ -1304,6 +1305,20 @@ A simple Slack bot that uses LLMs and the Model Context Protocol (MCP) tools.
 ![](./screenshots/mcp-simple-slackbot/demo.gif)
 
 </details>
+
+### mcpstore
+
+<table>
+<tr><th align="left">GitHub</th><td>https://github.com/ip2a/mcpstore</td></tr>
+<tr><th align="left">Website</th><td>-</td></tr>
+<tr><th align="left">License</th><td>MIT</td></tr>
+<tr><th align="left">Type</th><td>Desktop app, Web UI, CLI</td></tr>
+<tr><th align="left">Platforms</th><td>macOS, Windows, Linux</td></tr>
+<tr><th align="left">Pricing</th><td>Free</td></tr>
+<tr><th align="left">Programming Languages</th><td>Rust, TypeScript</td></tr>
+</table>
+
+[mcpstore](https://github.com/ip2a/mcpstore) manages MCP server connections independently of agent sessions. Users can group services by task, choose which tools each agent sees, and edit tool descriptions without modifying the server.
 
 ### Memex
 
