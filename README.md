@@ -1479,7 +1479,7 @@ A terminal client for Ollama, with support for MCP servers.
 <tr><th align="left">Programming Languages</th><td>Java, TypeScript</td></tr>
 </table>
 
-[Pump Up](https://github.com/pumpupai/pumpup) is a platform for vibe coding AI agents and turning them into apps. Agents can use tools from remote MCP servers over HTTPS.
+[Pump Up](https://github.com/pumpupai/pumpup) — Platform for vibe coding AI agentic workflows and applications. Agents can use tools from remote MCP servers over HTTPS.
 
 ### Slack MCP Client
 
