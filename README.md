@@ -75,6 +75,7 @@ A curated list of awesome Model Context Protocol (MCP) clients.
     - [MCP Chatbot](#mcp-chatbot)
     - [MCP CLI client](#mcp-cli-client)
     - [MCPHost](#mcphost)
+    - [MCP Inspector](#mcp-inspector)
     - [MCP Playground](#mcp-playground)
     - [McPico](#mcpico)
     - [MCP Simple Slackbot](#mcp-simple-slackbot)
@@ -1229,6 +1230,35 @@ A simple CLI to run LLM prompt and implement MCP client.
 </table>
 
 MCPHost is a multi-server MCP client web application. It allows you to connect to multiple MCP servers simultaneously and manage your server configurations with persistence. Features include GitHub login for syncing server lists across devices and a streamlined interface for interacting with server tools, resources, and prompts.
+
+### MCP Inspector
+
+<table>
+<tr><th align="left">GitHub</th><td>https://github.com/Dhananjay-JSR/mcp-inspector</td></tr>
+<tr><th align="left">Website</th><td>https://dhananjay-jsr.github.io/mcp-inspector/</td></tr>
+<tr><th align="left">License</th><td>MIT</td></tr>
+<tr><th align="left">Type</th><td>VS Code extension, CLI</td></tr>
+<tr><th align="left">Platforms</th><td>Windows, MacOS, Linux, Web</td></tr>
+<tr><th align="left">Pricing</th><td>Free</td></tr>
+<tr><th align="left">Programming Languages</th><td>TypeScript</td></tr>
+</table>
+
+MCP Inspector is a VS Code extension and headless CLI for inspecting, debugging and testing MCP servers and MCP Apps. Connect over STDIO, Streamable HTTP or SSE, run tools with typed or raw JSON arguments, render MCP Apps with optional execution context, and inspect execution history and the JSON-RPC protocol trace. It supports OAuth sign-in, static headers, private CA/mTLS on desktop, and a CORS/OAuth relay for VS Code for the Web.
+
+Key Features:
+- Connect to local STDIO and remote Streamable HTTP/SSE MCP servers.
+- Run tools with schema-driven forms or raw JSON and inspect results and execution history.
+- Check and render MCP Apps with no execution context or with a saved execution.
+- OAuth 2.0/2.1 with PKCE, RFC 9207 issuer validation and SecretStorage tokens.
+- Protocol trace, classified error cards and a relay for VS Code for the Web.
+- Headless `mcp-inspector` CLI for agents and CI.
+
+<details>
+<summary>Screenshots</summary>
+
+![MCP Inspector preview](https://github.com/Dhananjay-JSR/mcp-inspector/raw/HEAD/site/assets/og.png)
+
+</details>
 
 ### MCP Playground
 
