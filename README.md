@@ -85,6 +85,7 @@ A curated list of awesome Model Context Protocol (MCP) clients.
     - [NextChat](#nextchat)
     - [Octomind](#octomind)
     - [oterm](#oterm)
+    - [Pump Up](#pump-up)
     - [Slack MCP Client](#slack-mcp-client)
     - [Runbear](#runbear)
     - [Superinterface](#superinterface)
@@ -1465,6 +1466,20 @@ A terminal client for Ollama, with support for MCP servers.
 ![](./screenshots/oterm/mcp.svg)
 
 </details>
+
+### Pump Up
+
+<table>
+<tr><th align="left">GitHub</th><td>https://github.com/pumpupai/pumpup</td></tr>
+<tr><th align="left">Website</th><td>https://pumpup.com</td></tr>
+<tr><th align="left">License</th><td>Business Source License 1.1</td></tr>
+<tr><th align="left">Type</th><td>Web app</td></tr>
+<tr><th align="left">Platforms</th><td>Web, Docker</td></tr>
+<tr><th align="left">Pricing</th><td>Free for eligible self-hosters, paid plans available</td></tr>
+<tr><th align="left">Programming Languages</th><td>Java, TypeScript</td></tr>
+</table>
+
+[Pump Up](https://github.com/pumpupai/pumpup) — Platform for vibe coding AI agentic workflows and applications. Agents can use tools from remote MCP servers over HTTPS.
 
 ### Slack MCP Client
 
