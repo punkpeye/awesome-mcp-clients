@@ -28,6 +28,7 @@ A curated list of awesome Model Context Protocol (MCP) clients.
   - [What is MCP?](#what-is-mcp)
   - [Community](#community)
   - [Clients](#clients)
+    - [Rakazo](#rakazo)
     - [askit-mcp](#askit-mcp)
     - [eechat](#eechat)
     - [5ire](#5ire)
@@ -130,6 +131,20 @@ A curated list of awesome Model Context Protocol (MCP) clients.
 
 **OpenClaw** is a powerful open-source AI agent that connects to multiple messaging platforms (WhatsApp, Telegram, Discord) and supports Model Context Protocol (MCP) for tool integration. It features a robust plugin ecosystem and automated workflows.
 
+
+### Rakazo
+
+<table>
+<tr><th align="left">GitHub</th><td>https://github.com/elie222/rakazo</td></tr>
+<tr><th align="left">Website</th><td>https://rakazo.com</td></tr>
+<tr><th align="left">License</th><td>Apache 2.0</td></tr>
+<tr><th align="left">Type</th><td>Self-hosted AI Agent</td></tr>
+<tr><th align="left">Platforms</th><td>Web, Linux, Windows, MacOS, iOS, Android, Docker</td></tr>
+<tr><th align="left">Pricing</th><td>Free (self-hosted), paid cloud plans</td></tr>
+<tr><th align="left">Programming Languages</th><td>TypeScript</td></tr>
+</table>
+
+**Rakazo** is an open-source alternative to Grok Bot. Each bot gets its own memory, scheduled routines, connected apps (including MCP servers) and a sandboxed computer, and sets itself up through chat. Works with any model, including local ones via Ollama. Self-host with Docker or use Rakazo Cloud.
 
 ### askit-mcp
 
