@@ -58,6 +58,7 @@ A curated list of awesome Model Context Protocol (MCP) clients.
     - [DocsGPT](#docsgpt)
     - [Dolphin-MCP](#dolphin-mcp)
     - [Fastchat MCP](#fastchat-mcp)
+    - [EasyTrack Mind](#easytrack-mind)
     - [Enola.dev](#enola)
     - [FLUJO](#flujo)
     - [Goose](#goose)
@@ -813,6 +814,28 @@ Future versions are expected to include additional features such as voice system
 <https://github.com/user-attachments/assets/1fcb0db8-5798-4745-8711-4b93198e36cc>
 
 </details>
+
+### EasyTrack Mind
+
+<table>
+<tr><th align="left">GitHub</th><td>https://github.com/suyouwanggang/suyouwanggang.github.io</td></tr>
+<tr><th align="left">Website</th><td>https://suyouwanggang.github.io/</td></tr>
+<tr><th align="left">License</th><td>Proprietary</td></tr>
+<tr><th align="left">Type</th><td>Desktop app with local Web UI</td></tr>
+<tr><th align="left">Platforms</th><td>Windows, Linux</td></tr>
+<tr><th align="left">Pricing</th><td>Freemium</td></tr>
+<tr><th align="left">Programming Languages</th><td>Java, TypeScript</td></tr>
+</table>
+
+**EasyTrack Mind** is a local AI agent workbench that connects to external MCP servers over HTTP and stdio, discovering their tools and using them in conversation alongside built-in tools and skills.
+
+<details>
+<summary>Screenshots</summary>
+
+![](https://suyouwanggang.github.io/assets/screens/mcp-list.webp)
+
+</details>
+
 
 ### Enola
 
