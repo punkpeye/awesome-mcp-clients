@@ -57,6 +57,7 @@ A curated list of awesome Model Context Protocol (MCP) clients.
     - [Dexto](#dexto)
     - [DocsGPT](#docsgpt)
     - [Dolphin-MCP](#dolphin-mcp)
+    - [Endless](#endless)
     - [Fastchat MCP](#fastchat-mcp)
     - [Enola.dev](#enola)
     - [FLUJO](#flujo)
@@ -777,6 +778,20 @@ DocsGPT is a privacy-focused, open-source AI platform designed to create intelli
 ![](./screenshots/dolphin-mcp/dolphin-mcp.png)
 
 </details>
+
+### Endless
+
+<table>
+<tr><th align="left">GitHub</th><td>-</td></tr>
+<tr><th align="left">Website</th><td>https://endless.app</td></tr>
+<tr><th align="left">License</th><td>Proprietary</td></tr>
+<tr><th align="left">Type</th><td>Web app, Mobile app</td></tr>
+<tr><th align="left">Platforms</th><td>Web, iOS</td></tr>
+<tr><th align="left">Pricing</th><td>Freemium</td></tr>
+<tr><th align="left">Programming Languages</th><td>TypeScript</td></tr>
+</table>
+
+[Endless](https://endless.app) is an AI workspace for making images, video and audio and for researching social media. Its chats connect to remote MCP servers over Streamable HTTP or SSE: pick one from the [connector catalog](https://endless.app/docs/automate/connectors) (Linear, Notion, GitHub, Granola and others) or add your own by URL, with OAuth, a bearer token or no authentication. Each member of a workspace signs in with their own account, and scheduled tasks can use the same servers.
 
 ### Fastchat MCP
 
