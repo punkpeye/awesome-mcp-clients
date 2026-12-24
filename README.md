@@ -63,6 +63,7 @@ A curated list of awesome Model Context Protocol (MCP) clients.
     - [Goose](#goose)
     - [Glue](#glue)
     - [HyperChat](#hyperchat)
+    - [IM.codes](#imcodes)
     - [JDBCX](#jdbcx)
     - [kibitz](#kibitz)
     - [LangBot](#LangBot)
@@ -970,6 +971,20 @@ HyperChat is an open Chat client that can use various LLM APIs to provide the be
 ![](./screenshots/hyperchat/image48.png)
 
 </details>
+
+### IM.codes
+
+<table>
+<tr><th align="left">GitHub</th><td>https://github.com/im4codes/imcodes</td></tr>
+<tr><th align="left">Website</th><td>https://im.codes</td></tr>
+<tr><th align="left">License</th><td>BSL-1.1 (Source-available)</td></tr>
+<tr><th align="left">Type</th><td>Web, Desktop app, Mobile app, Watch, CLI</td></tr>
+<tr><th align="left">Platforms</th><td>macOS, Windows, Linux, Web, iOS, Android, watchOS</td></tr>
+<tr><th align="left">Pricing</th><td>Free (Self-hosted)</td></tr>
+<tr><th align="left">Programming Languages</th><td>TypeScript, Rust</td></tr>
+</table>
+
+**IM.codes** is a self-hosted multi-device IM and orchestration workspace for 18+ AI coding agents (Claude Code, Codex, OpenCode, Gemini, etc.) across Desktop, Web, iOS/Android, and Apple Watch. It includes built-in MCP capability management that syncs stdio and Streamable HTTP/SSE MCP servers across local agents, plus direct cross-server agent messaging, git-worktree cross-vendor audit loops, and NAT-free Rust edge nodes for 4K remote desktop and hardware KVM.
 
 ### JDBCX
 
