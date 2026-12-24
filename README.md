@@ -21,6 +21,7 @@ A curated list of awesome Model Context Protocol (MCP) clients.
 
 * [r/mcp Reddit](https://www.reddit.com/r/mcp)
 * [Discord Server](https://glama.ai/mcp/discord)
+* [MCPServers.sh](https://mcpservers.sh/) - Curated developer directory of the best Model Context Protocol (MCP) servers with categories, alternatives, and comparisons.
 
 ## Clients
 
