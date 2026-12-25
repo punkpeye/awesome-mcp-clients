@@ -58,6 +58,7 @@ A curated list of awesome Model Context Protocol (MCP) clients.
     - [DocsGPT](#docsgpt)
     - [Dolphin-MCP](#dolphin-mcp)
     - [Fastchat MCP](#fastchat-mcp)
+    - [fcode](#fcode)
     - [Enola.dev](#enola)
     - [FLUJO](#flujo)
     - [Goose](#goose)
@@ -846,6 +847,20 @@ It can also [simply invoke (call) any MCP server's tools directly](https://docs.
 ![MCP Tools](https://docs.enola.dev/use/mcp/script.svg)
 
 </details>
+
+### fcode
+
+<table>
+<tr><th align="left">GitHub</th><td>https://github.com/ftooling/fcode</td></tr>
+<tr><th align="left">Website</th><td>https://ftooling.dev/fcode/</td></tr>
+<tr><th align="left">License</th><td>AGPL-3.0-or-later</td></tr>
+<tr><th align="left">Type</th><td>CLI, TUI, and Desktop app</td></tr>
+<tr><th align="left">Platforms</th><td>Linux, macOS, Windows</td></tr>
+<tr><th align="left">Pricing</th><td>Free</td></tr>
+<tr><th align="left">Programming Languages</th><td>Rust</td></tr>
+</table>
+
+`fcode` is a native Rust coding-agent harness backed by a single SQLite WAL daemon shared by its CLI, Ratatui TUI, and Tauri v2 desktop app. It integrates per-session MCP clients (stdio, Streamable HTTP, and SSE) alongside a schema-locked MCP server (`rmcp`) and ACP support, with OS-native shell sandboxing (Linux Landlock, macOS Seatbelt, Windows AppContainer) and hash-anchored `LINE#HASH` file edits.
 
 ### FLUJO
 
