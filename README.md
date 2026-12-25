@@ -35,6 +35,7 @@ A curated list of awesome Model Context Protocol (MCP) clients.
     - [AgentOne](#agentone)
     - [AIaW](#aiaw)
     - [Ano](#ano)
+    - [Arcana](#arcana)
     - [AstrBot](#AstrBot)
     - [Autohand Code CLI](#autohand-code-cli)
     - [AnythingLLM](#anythingllm)
@@ -290,6 +291,20 @@ AIaW is a cross-platform, full-featured and lightweight AI Chat client with full
 </table>
 
 **Ano** is a collaborative chat and workspace for devs that features a native in-app terminal and integrated AI (like Claude Code). It is built as an MCP client, allowing users to run local CLIs, trigger custom automations, and connect to any Model Context Protocol (MCP) server directly from their channels.
+
+### Arcana
+
+<table>
+<tr><th align="left">GitHub</th><td>https://github.com/tyxben/arcana</td></tr>
+<tr><th align="left">Website</th><td>https://tyxben.github.io/arcana/</td></tr>
+<tr><th align="left">License</th><td>MIT</td></tr>
+<tr><th align="left">Type</th><td>Python library / Agent runtime</td></tr>
+<tr><th align="left">Platforms</th><td>macOS, Linux, Windows</td></tr>
+<tr><th align="left">Pricing</th><td>Free</td></tr>
+<tr><th align="left">Programming Languages</th><td>Python</td></tr>
+</table>
+
+**Arcana** (`arcana-agent`) is a production Python runtime for LLM agents with a hardened MCP client. It connects to stdio MCP servers with `BaseException` subprocess rollback, camelCase `inputSchema` and JSON Schema union-type validation, duplicate-server and local-tool overwrite protection, plus unified `PermissionPolicy`, guardrails, pre-flight USD/token budgets, and SQLite pause/resume across 8 LLM providers.
 
 ### AstrBot
 <table>
