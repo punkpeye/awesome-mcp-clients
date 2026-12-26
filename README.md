@@ -8,7 +8,7 @@ A curated list of awesome Model Context Protocol (MCP) clients.
 > [!NOTE]
 > For most up to date MCP client list, please refer to https://glama.ai/mcp/clients
 
-* [What is MCP?](#what-is-mcp)
+
 * [Community](#community)
 * [Clients](#clients)
 * [Servers](#servers)
@@ -94,8 +94,7 @@ A curated list of awesome Model Context Protocol (MCP) clients.
     - [Taskade](#taskade)
     - [Tester MCP Client](#tester-mcp-client)
     - [Tiles Notebook](#tiles-notebook)
-    - [Tome](#tome)
-    -     - [ToolScope](#toolscope)
+    - [Tome]  - [ToolScope](#toolscope)
     - [Vercade](#vercade)
     - [VS Code GitHub Copilot](#vs-code-github-copilot)
     - [Windsurf](#windsurf)
@@ -1753,9 +1752,7 @@ Key features:
 
 - Diffs MCP tool schemas, descriptions, and return shapes between snapshots
 - Highlights parameter and contract changes that break existing agent calls
-- Runs locally with zero external cloud dependency
-
-</td></tr></tr></td></td></tr></tr></td></td></tr></table>
+- Runs locally with zero external clou</</tr></table>
 
 ### Vercade
 
