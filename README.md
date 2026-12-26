@@ -86,6 +86,7 @@ A curated list of awesome Model Context Protocol (MCP) clients.
     - [Octomind](#octomind)
     - [oterm](#oterm)
     - [Slack MCP Client](#slack-mcp-client)
+    - [ReqMCP Studio](#reqmcp-studio)
     - [Runbear](#runbear)
     - [Superinterface](#superinterface)
     - [SeekChat](#seekchat)
@@ -1496,6 +1497,28 @@ Key features:
 
 ![](./screenshots/slack-mcp-client/demo.gif)
 </details>
+
+### ReqMCP Studio
+
+<table>
+<tr><th align="left">GitHub</th><td>https://github.com/NGrey9/reqmcp-studio</td></tr>
+<tr><th align="left">Website</th><td>https://ngrey9.github.io/reqmcp-studio/</td></tr>
+<tr><th align="left">License</th><td>MIT</td></tr>
+<tr><th align="left">Type</th><td>IDE extension (VS Code, Cursor, VSCodium, Windsurf), CLI</td></tr>
+<tr><th align="left">Platforms</th><td>Windows, MacOS, Linux, WSL</td></tr>
+<tr><th align="left">Pricing</th><td>Freemium</td></tr>
+<tr><th align="left">Programming Languages</th><td>TypeScript</td></tr>
+</table>
+
+**ReqMCP Studio** is a local-first, Git-native API client and native Model Context Protocol (MCP) server inspector for VS Code, Open VSX editors, and headless CI/CD pipelines.
+
+Key features:
+
+- Native MCP Server Inspector supporting local `stdio` servers (NDJSON & `Content-Length` framing with clean `SIGTERM`/`SIGKILL` teardown) and remote Streamable HTTP endpoints (JSON & SSE with `Mcp-Session-Id`).
+- Full JSON-RPC 2.0 wire tracing, interactive `tools/list`, `resources/list`, `prompts/list`, and `tools/call` invocation.
+- Git-diffable `.reqmcp/*.reqmcp.json` and `.http` collections with automatic `.env` masking and a `SecretLeakError` write guard.
+- OpenAPI 3.x and MCP tool schema breaking-change diffing with JUnit XML and SARIF 2.1.0 CI exports.
+- Zero telemetry, zero forced accounts, and 100% MIT Free Core for the IDE client and MCP Inspector.
 
 ### Runbear
 
