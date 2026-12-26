@@ -95,6 +95,7 @@ A curated list of awesome Model Context Protocol (MCP) clients.
     - [Tester MCP Client](#tester-mcp-client)
     - [Tiles Notebook](#tiles-notebook)
     - [Tome](#tome)
+    - [Touchdown](#touchdown)
     - [Vercade](#vercade)
     - [VS Code GitHub Copilot](#vs-code-github-copilot)
     - [Windsurf](#windsurf)
@@ -1733,6 +1734,27 @@ Tome is an open source cross-platform desktop app designed for working with loca
 
 ![Chat](./screenshots/tome/chat.png)
 ![MCP Servers](./screenshots/tome/mcp.png)
+</details>
+
+### Touchdown
+
+<table>
+<tr><th align="left">GitHub</th><td>https://github.com/deepvariance/touchdown</td></tr>
+<tr><th align="left">Website</th><td>-</td></tr>
+<tr><th align="left">License</th><td>Apache 2.0</td></tr>
+<tr><th align="left">Type</th><td>Terminal coding agent</td></tr>
+<tr><th align="left">Platforms</th><td>MacOS, Linux, Windows (WSL)</td></tr>
+<tr><th align="left">Pricing</th><td>Free</td></tr>
+<tr><th align="left">Programming Languages</th><td>Rust</td></tr>
+</table>
+
+Touchdown is a coding agent for the terminal. It runs your project's tests in a sandbox before it calls a job done, and keeps fixing until they pass. It uses tools from local and remote MCP servers, and works with most model providers and with local models.
+
+<details>
+<summary>Screenshots</summary>
+
+![Touchdown in the terminal](./screenshots/touchdown/demo.gif)
+
 </details>
 
 ### Vercade
