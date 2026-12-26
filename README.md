@@ -95,6 +95,7 @@ A curated list of awesome Model Context Protocol (MCP) clients.
     - [Tester MCP Client](#tester-mcp-client)
     - [Tiles Notebook](#tiles-notebook)
     - [Tome](#tome)
+    - [ToolScope](#toolscope)
     - [Vercade](#vercade)
     - [VS Code GitHub Copilot](#vs-code-github-copilot)
     - [Windsurf](#windsurf)
@@ -1734,6 +1735,26 @@ Tome is an open source cross-platform desktop app designed for working with loca
 ![Chat](./screenshots/tome/chat.png)
 ![MCP Servers](./screenshots/tome/mcp.png)
 </details>
+
+### ToolScope
+
+<table>
+<tr><th align="left">GitHub</th><td>https://github.com/nazeeh111/ToolScope</td></tr>
+<tr><th align="left">Website</th><td>https://github.com/nazeeh111/ToolScope</td></tr>
+<tr><th align="left">License</th><td>MIT</td></tr>
+<tr><th align="left">Type</th><td>CLI, Web app</td></tr>
+<tr><th align="left">Platforms</th><td>Linux, MacOS, Windows</td></tr>
+<tr><th align="left">Pricing</th><td>Free</td></tr>
+<tr><th align="left">Programming Languages</th><td>TypeScript</td></tr>
+</table>
+
+[ToolScope](https://github.com/nazeeh111/ToolScope) is an open-source MCP tool contract inspector and diffing client that compares tool schemas, descriptions, and return shapes across server versions to catch breaking changes before rollout.
+
+Key features:
+
+- Diffs MCP tool schemas, descriptions, and return shapes between snapshots
+- Highlights parameter and contract changes that break existing agent calls
+- Runs locally with zero external cloud dependency
 
 ### Vercade
 
