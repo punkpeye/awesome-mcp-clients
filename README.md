@@ -60,6 +60,7 @@ A curated list of awesome Model Context Protocol (MCP) clients.
     - [Fastchat MCP](#fastchat-mcp)
     - [Enola.dev](#enola)
     - [FLUJO](#flujo)
+    - [Galamay](#galamay)
     - [Goose](#goose)
     - [Glue](#glue)
     - [HyperChat](#hyperchat)
@@ -888,6 +889,27 @@ Think n8n + ChatGPT. **FLUJO** is a desktop application that integrates with MCP
 ![image](https://github.com/user-attachments/assets/076a5d0c-bb35-4765-a2dc-8423d103eeb0)
 
 ![image](https://github.com/user-attachments/assets/91cd4525-9b13-4a5a-8f88-72efc11a913d)
+
+</details>
+
+### Galamay
+
+<table>
+<tr><th align="left">GitHub</th><td>https://github.com/VoxDroid/Galamay</td></tr>
+<tr><th align="left">Website</th><td>https://voxdroid.github.io/Galamay/</td></tr>
+<tr><th align="left">License</th><td>MIT or Apache 2.0</td></tr>
+<tr><th align="left">Type</th><td>Desktop app with browser extension</td></tr>
+<tr><th align="left">Platforms</th><td>Windows, MacOS, Linux</td></tr>
+<tr><th align="left">Pricing</th><td>Free</td></tr>
+<tr><th align="left">Programming Languages</th><td>Rust, TypeScript, JavaScript, Svelte</td></tr>
+</table>
+
+Galamay lets the AI chats in your browser, such as ChatGPT, Gemini, Grok and DeepSeek, use MCP servers and work with your files and commands. It needs no API key: the chat stays in its own tab, with the account you already have. A browser extension passes the requests on, and the desktop app asks you before a change. File changes can be undone; commands and calls to other programs cannot. Setup steps for Blender, Roblox Studio, GitHub, Figma and a web browser are included. It is early software.
+
+<details>
+<summary>Screenshots</summary>
+
+![Galamay beside a Gemini chat](https://raw.githubusercontent.com/VoxDroid/Galamay/main/docs/images/browser-gemini.png)
 
 </details>
 
