@@ -33,6 +33,7 @@ A curated list of awesome Model Context Protocol (MCP) clients.
     - [5ire](#5ire)
     - [Agent Bridge](#agent-bridge)
     - [AgentOne](#agentone)
+    - [Agents Upstairs](#agents-upstairs)
     - [AIaW](#aiaw)
     - [Ano](#ano)
     - [AstrBot](#AstrBot)
@@ -253,6 +254,23 @@ Learn more on the [website](https://www.agent-one.dev), [docs](https://docs.agen
 ![Screenshot of AgentOne settings page on account tab](./screenshots/agent-one/2.png)
 
 </details>
+
+
+### Agents Upstairs
+
+<table>
+<tr><th align="left">GitHub</th><td>https://github.com/The-code-giant/agents-upstairs-community</td></tr>
+<tr><th align="left">Website</th><td>https://www.agentsupstairs.com</td></tr>
+<tr><th align="left">License</th><td>MIT</td></tr>
+<tr><th align="left">Type</th><td>Desktop &amp; Local Web App</td></tr>
+<tr><th align="left">Platforms</th><td>macOS, Linux, Web (loopback)</td></tr>
+<tr><th align="left">Pricing</th><td>Free / Open Source</td></tr>
+<tr><th align="left">Programming Languages</th><td>TypeScript, Node.js, React, SQLite</td></tr>
+</table>
+
+Agents Upstairs is a local-first illustrated office workspace for managing persistent AI teams with verifiable Draft SHA-256 source receipts, revision loops, and zero idle AI tokens. It includes a scoped MCP connector client that reads per-teammate grants on every invocation, supports Codex CLI, Antigravity CLI, and local models with isolated quota pools, and keeps external actions behind explicit human approval gates.
+
+Learn more on the [website](https://www.agentsupstairs.com), [docs](https://www.agentsupstairs.com/docs), [Product Hunt](https://www.producthunt.com/products/agents-upstairs), or watch the [70-second real software walkthrough](https://youtu.be/jC6Xp93y9Ks).
 
 ### AIaW
 
