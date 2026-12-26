@@ -60,6 +60,7 @@ A curated list of awesome Model Context Protocol (MCP) clients.
     - [Fastchat MCP](#fastchat-mcp)
     - [Enola.dev](#enola)
     - [FLUJO](#flujo)
+    - [Fusion](#fusion)
     - [Goose](#goose)
     - [Glue](#glue)
     - [HyperChat](#hyperchat)
@@ -890,6 +891,20 @@ Think n8n + ChatGPT. **FLUJO** is a desktop application that integrates with MCP
 ![image](https://github.com/user-attachments/assets/91cd4525-9b13-4a5a-8f88-72efc11a913d)
 
 </details>
+
+### Fusion
+
+<table>
+<tr><th align="left">GitHub</th><td>https://github.com/AustinPerfect/Fusion</td></tr>
+<tr><th align="left">Website</th><td>https://github.com/AustinPerfect/Fusion</td></tr>
+<tr><th align="left">License</th><td>GPL-3.0</td></tr>
+<tr><th align="left">Type</th><td>Desktop app</td></tr>
+<tr><th align="left">Platforms</th><td>macOS</td></tr>
+<tr><th align="left">Pricing</th><td>Free</td></tr>
+<tr><th align="left">Programming Languages</th><td>TypeScript, JavaScript, Swift</td></tr>
+</table>
+
+**Fusion** is a local multi-model AI coding workspace for macOS that orchestrates Codex (GPT), Antigravity (Gemini), DeepSeek, and 17 ACP/MCP agents in one native window. It features smart quota-aware routing across local subscriptions, live mid-turn steering, bidirectional desktop history sync, a `⌘P` command palette, and a built-in preview browser.
 
 ### Goose
 
