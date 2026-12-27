@@ -1757,7 +1757,6 @@ Key features:
 - Checks supplied call and result examples against saved contracts to find regressions
 
 
-
 ### Vercade
 
 <table>
