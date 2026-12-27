@@ -1736,25 +1736,7 @@ Tome is an open source cross-platform desktop app designed for working with loca
 ![MCP Servers](./screenshots/tome/mcp.png)
 </details>
 
-### ToolScope
-
-<table>
-<tr><th align="left">GitHub</th><td>https://github.com/nazeeh111/ToolScope</td></tr>
-<tr><th align="left">Website</th><td>https://github.com/nazeeh111/ToolScope</td></tr>
-<tr><th align="left">License</th><td>MIT</td></tr>
-<tr><th align="left">Type</th><td>CLI, Web app</td></tr>
-<tr><th align="left">Platforms</th><td>Linux, MacOS, Windows</td></tr>
-<tr><th align="left">Pricing</th><td>Free</td></tr>
-<tr><th align="left">Programming Languages</th><td>TypeScript</td></tr>
-</table>
-
-[ToolScope](https://github.com/nazeeh111/ToolScope) is an open-source MCP tool contract inspector and diffing client that compares tool schemas, descriptions, and return shapes across server versions to catch breaking changes before rollout.
-
-Key features:
-
-- Diffs MCP tool schemas, descriptions, and return shapes between snapshots
-- Highlights parameter and contract changes that break existing agent calls
-- Runs locally with zero external cloud dependency
+### ToolScope  <table> <tr><th align="left">GitHub</th><td>https://github.com/nazeeh111/ToolScope</td></tr> <tr><th align="left">Website</th><td>https://github.com/nazeeh111/ToolScope</td></tr> <tr><th align="left">License</th><td>Apache 2.0 (upstream MCP Inspector code under MIT or Apache 2.0)</td></tr> <tr><th align="left">Type</th><td>CLI, Web app</td></tr> <tr><th align="left">Platforms</th><td>Linux</td></tr> <tr><th align="left">Pricing</th><td>Free</td></tr> <tr><th align="left">Programming Languages</th><td>TypeScript, JavaScript</td></tr> </table>  [ToolScope](https://github.com/nazeeh111/ToolScope) is a local workspace adapted from MCP Inspector for checking tool definitions and comparing schemas in a browser or terminal.  Key features:  - Connects to a local MCP server to inspect tools, resources and prompts - Saves a definition baseline and compares it with a later one - Checks supplied call and result examples against saved contracts to find regressions
 
 ### Vercade
 
