@@ -113,6 +113,7 @@ A curated list of awesome Model Context Protocol (MCP) clients.
     - [Agent-cli](#agent-cli)
     - [Zin MCP Client](#zin-mcp-client)
     - [Qordinate](#qordinate)
+    - [Pippa](#pippa)
     - [PraisonAI](#praisonai)
   - [Servers](#servers)
 
@@ -2173,6 +2174,20 @@ Qordinate is a personal assistant that talks on your behalf, it knows what to sh
 ![example3](./screenshots/qordinate/whatsapp.png)
 
 </details>
+
+### Pippa
+
+<table>
+<tr><th align="left">GitHub</th><td>https://github.com/tschnorpfeil/pippa</td></tr>
+<tr><th align="left">Website</th><td>https://heypippa.app/en/</td></tr>
+<tr><th align="left">License</th><td>MIT</td></tr>
+<tr><th align="left">Type</th><td>Native macOS Desktop App (SwiftUI)</td></tr>
+<tr><th align="left">Platforms</th><td>macOS 26.2+ (Apple silicon)</td></tr>
+<tr><th align="left">Pricing</th><td>Free / Open Source</td></tr>
+<tr><th align="left">Programming Languages</th><td>Swift, TypeScript</td></tr>
+</table>
+
+Pippa is a free, MIT-licensed native macOS AI agent built on Pi (`pi --mode rpc`) and oMLX (Apple MLX) with an embedded in-process MCP server for Calendar, Reminders, Apple Mail, Photos, Notes, Documents, and PDF building — running offline by default with one-click SQLite RunJournal Undo, Touch ID Vault, and zero Full Disk Access.
 
 ### PraisonAI
 
