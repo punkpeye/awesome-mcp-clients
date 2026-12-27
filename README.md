@@ -1471,10 +1471,10 @@ A terminal client for Ollama, with support for MCP servers.
 
 <table>
 <tr><th align="left">GitHub</th><td>https://github.com/anatolykoptev/oxmcp</td></tr>
-<tr><th align="left">Website</th><td>-</td></tr>
+<tr><th align="left">Website</th><td>https://oxfound.com/products/oxmcp</td></tr>
 <tr><th align="left">License</th><td>Apache 2.0</td></tr>
 <tr><th align="left">Type</th><td>CLI</td></tr>
-<tr><th align="left">Platforms</th><td>macOS, Linux</td></tr>
+<tr><th align="left">Platforms</th><td>macOS, Linux, Windows (experimental, source build)</td></tr>
 <tr><th align="left">Pricing</th><td>Free</td></tr>
 <tr><th align="left">Programming Languages</th><td>Rust</td></tr>
 </table>
