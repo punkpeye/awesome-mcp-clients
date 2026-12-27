@@ -2192,16 +2192,16 @@ PraisonAI is a production-ready Multi-AI Agents framework with native MCP integr
 ### BayesChat
 
 <table>
-<tr><th align="left">GitHub</th><td>N/A</td></tr>
+<tr><th align="left">GitHub</th><td>https://github.com/fan3cn/bayeschat</td></tr>
 <tr><th align="left">Website</th><td>https://bayeschat.xyz</td></tr>
 <tr><th align="left">License</th><td>Proprietary</td></tr>
 <tr><th align="left">Type</th><td>Mobile app</td></tr>
 <tr><th align="left">Platforms</th><td>iOS, iPadOS</td></tr>
-<tr><th align="left">Pricing</th><td>Freemium</td></tr>
+<tr><th align="left">Pricing</th><td>Freemium (Pro is a one-time $14.99 purchase)</td></tr>
 <tr><th align="left">Programming Languages</th><td>Swift</td></tr>
 </table>
 
-BayesChat is a native iOS and iPadOS chat client that brings your own API key and connects to remote MCP servers over Streamable HTTP, running their tools inside the conversation. It requires no account and keeps credentials in the on-device Keychain.
+BayesChat is a native iOS and iPadOS BYOK AI chat app that uses your own API key (OpenAI, Anthropic Claude, Gemini, DeepSeek, OpenRouter or local models) and connects to remote MCP servers over Streamable HTTP, running their tools inside the conversation and alongside built-in tools. It requires no account and keeps chats, keys and memory on device.
 
 <details>
 <summary>Screenshots</summary>
