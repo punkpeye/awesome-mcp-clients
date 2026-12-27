@@ -16,6 +16,7 @@ A curated list of awesome Model Context Protocol (MCP) clients.
 ## What is MCP?
 
 [MCP](https://modelcontextprotocol.io/) is an open protocol that enables AI models to securely interact with local and remote resources through standardized server implementations. This list focuses on production-ready and experimental MCP clients that extend AI capabilities through file access, database connections, API integrations, and other contextual services.
+- [IPtorch Patent Search MCP](https://iptorch.com/free-patent-search-connector) - Free remote MCP server for searching 7.2M US and EP mechanical patents and running pay-per-run claim charts.
 
 ## Community
 
