@@ -81,6 +81,7 @@ A curated list of awesome Model Context Protocol (MCP) clients.
     - [Memex](#memex)
     - [MCPOmni Connect](#mcpomni-connect)
     - [MCP SuperAssistant](#mcp-superassistant)
+    - [MCP Test Lab](#mcp-test-lab)
     - [Nerve](#nerve)
     - [NextChat](#nextchat)
     - [Octomind](#octomind)
@@ -1378,6 +1379,27 @@ Add MCP Capabilities to Chatgpt, Gemini, Grok, Google AI Studio, DeepSeek, AI St
 <summary>Screenshots</summary>
 
 ![](./screenshots/mcp-superassistant/chatgpt.jpg)
+
+</details>
+
+### MCP Test Lab
+
+<table>
+<tr><th align="left">GitHub</th><td>https://github.com/cute-baobao/mcp-test-lab</td></tr>
+<tr><th align="left">Website</th><td>https://cute-baobao.github.io/mcp-test-lab/</td></tr>
+<tr><th align="left">License</th><td>MIT</td></tr>
+<tr><th align="left">Type</th><td>Local web app and CLI</td></tr>
+<tr><th align="left">Platforms</th><td>Windows, macOS, Linux</td></tr>
+<tr><th align="left">Pricing</th><td>Free</td></tr>
+<tr><th align="left">Programming Languages</th><td>JavaScript</td></tr>
+</table>
+
+A local MCP client for exploring tools, resources and prompts over stdio, Streamable HTTP or SSE. Inspect JSON-RPC messages and export requests as repeatable CLI tests. The built-in demo runs without a model or API key.
+
+<details>
+<summary>Screenshots</summary>
+
+![MCP Test Lab showing a tool call and its structured result](./screenshots/mcp-test-lab/workspace.png)
 
 </details>
 
