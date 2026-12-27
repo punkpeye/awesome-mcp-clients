@@ -1739,14 +1739,14 @@ Tome is an open source cross-platform desktop app designed for working with loca
 ### ToolScope
 
 <table>
-<tr><th align="left">GitHub</th>th><td>https://github.com/nazeeh111/ToolScope</td>td></tr>tr>
-<tr><th align="left">Website</th>th><td>https://github.com/nazeeh111/ToolScope</td>td></tr>tr>
-<tr><th align="left">License</th>th><td>Apache 2.0 (upstream MCP Inspector code under MIT or Apache 2.0)</td>td></tr>tr>
-<tr><th align="left">Type</th>th><td>CLI, Web app</td>td></tr>tr>
-<tr><th align="left">Platforms</th>th><td>Linux</td>td></tr>tr>
-<tr><th align="left">Pricing</th>th><td>Free</td>td></tr>tr>
-<tr><th align="left">Programming Languages</th>th><td>TypeScript, JavaScript</td>td></tr>tr>
-</table>table>
+<tr><th align="left">GitHub</th><td>https://github.com/nazeeh111/ToolScope</td></tr>
+<tr><th align="left">Website</th><td>https://github.com/nazeeh111/ToolScope</td></tr>
+<tr><th align="left">License</th><td>Apache 2.0 (upstream MCP Inspector code under MIT or Apache 2.0)</td></tr>
+<tr><th align="left">Type</th><td>CLI, Web app</td></tr>
+<tr><th align="left">Platforms</th><td>Linux</td></tr>
+<tr><th align="left">Pricing</th><td>Free</td></tr>
+<tr><th align="left">Programming Languages</th><td>TypeScript, JavaScript</td></tr>
+</table>
 
 [ToolScope](https://github.com/nazeeh111/ToolScope) is a local workspace adapted from MCP Inspector for checking tool definitions and comparing schemas in a browser or terminal.
 
@@ -1754,7 +1754,8 @@ Key features:
 
 - Connects to a local MCP server to inspect tools, resources and prompts
 - Saves a definition baseline and compares it with a later one
-- Checks supplied call and result examples against saved contracts to find regressions</td></tr></tr></td></td></tr></tr></td></td></tr></table>
+- Checks supplied call and result examples against saved contracts to find regressions
+
 
 
 ### Vercade
