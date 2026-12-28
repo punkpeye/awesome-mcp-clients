@@ -28,6 +28,7 @@ A curated list of awesome Model Context Protocol (MCP) clients.
   - [What is MCP?](#what-is-mcp)
   - [Community](#community)
   - [Clients](#clients)
+    - [a13n Harness UI](#a13n-harness-ui)
     - [askit-mcp](#askit-mcp)
     - [eechat](#eechat)
     - [5ire](#5ire)
@@ -130,6 +131,17 @@ A curated list of awesome Model Context Protocol (MCP) clients.
 
 **OpenClaw** is a powerful open-source AI agent that connects to multiple messaging platforms (WhatsApp, Telegram, Discord) and supports Model Context Protocol (MCP) for tool integration. It features a robust plugin ecosystem and automated workflows.
 
+
+### a13n Harness UI
+
+<table>
+<tr><th align="left">GitHub</th><td>https://github.com/converge-ai-labs/agent-foundation</td></tr>
+<tr><th align="left">Website</th><td>https://a13n.dev/docs/a13n-harness-ui/</td></tr>
+<tr><th align="left">License</th><td>Apache-2.0</td></tr>
+<tr><th align="left">Type</th><td>Terminal and web app</td></tr>
+</table>
+
+[a13n Harness UI](https://a13n.dev/docs/a13n-harness-ui/) is a terminal and browser agent workbench that connects to [stdio and Streamable HTTP MCP servers](https://a13n.dev/docs/a13n-harness-ui/mcp/), supports OAuth Dynamic Client Registration for HTTPS servers, and renders [interactive MCP Apps](https://a13n.dev/docs/a13n-harness-ui/mcp-apps/) in its web UI.
 
 ### askit-mcp
 
