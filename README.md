@@ -69,6 +69,7 @@ A curated list of awesome Model Context Protocol (MCP) clients.
     - [Klavis AI](#klavis-ai)
     - [Kiro](#kiro)
     - [LibreChat](#librechat)
+    - [Local API & MCP Inspector](#local-api--mcp-inspector)
     - [Lutra](#lutra)
     - [mcp-agent](#mcp-agent)
     - [LobeHub](#lobehub)
@@ -1104,6 +1105,20 @@ Enhanced ChatGPT Clone: Features Agents, Anthropic, AWS, OpenAI, Assistants API,
 ![](./screenshots/librechat/librechat.webp)
 
 </details>
+
+### Local API & MCP Inspector
+
+<table>
+<tr><th align="left">GitHub</th><td>https://github.com/NeuramanceHQ/vscode-local-api-mcp</td></tr>
+<tr><th align="left">Website</th><td>https://verify.neuramance.com</td></tr>
+<tr><th align="left">License</th><td>MIT</td></tr>
+<tr><th align="left">Type</th><td>IDE Extension (VS Code / Cursor / Windsurf)</td></tr>
+<tr><th align="left">Platforms</th><td>Windows, MacOS, Linux</td></tr>
+<tr><th align="left">Pricing</th><td>Free</td></tr>
+<tr><th align="left">Programming Languages</th><td>JavaScript</td></tr>
+</table>
+
+Zero-dependency, 100% local VS Code / Cursor extension for inspecting `.http`/`.rest` API requests and Streamable HTTP / JSON-RPC Model Context Protocol (MCP) servers (`initialize`, `tools/list`, `tools/call`) with zero login, zero cloud sync, and instant latency inspection.
 
 ### Lutra
 
