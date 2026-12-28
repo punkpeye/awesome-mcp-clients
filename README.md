@@ -34,6 +34,7 @@ A curated list of awesome Model Context Protocol (MCP) clients.
     - [Agent Bridge](#agent-bridge)
     - [AgentOne](#agentone)
     - [AIaW](#aiaw)
+    - [Align](#align)
     - [Ano](#ano)
     - [AstrBot](#AstrBot)
     - [Autohand Code CLI](#autohand-code-cli)
@@ -276,6 +277,20 @@ AIaW is a cross-platform, full-featured and lightweight AI Chat client with full
 ![](./screenshots/aiaw/dark.png)
 
 </details>
+
+### Align
+
+<table>
+<tr><th align="left">GitHub</th><td>https://github.com/kevinflynn0503/align</td></tr>
+<tr><th align="left">Website</th><td>https://align-site.pages.dev/</td></tr>
+<tr><th align="left">License</th><td>Apache-2.0 for original code; Multica License for derived components</td></tr>
+<tr><th align="left">Type</th><td>Desktop app</td></tr>
+<tr><th align="left">Platforms</th><td>macOS (Apple Silicon)</td></tr>
+<tr><th align="left">Pricing</th><td>Free (agent providers may charge separately)</td></tr>
+<tr><th align="left">Programming Languages</th><td>TypeScript</td></tr>
+</table>
+
+Align connects to project MCP servers over stdio or Streamable HTTP to discover tools. Coding agents such as Claude Code and Codex handle tool calls during runs in separate Git worktrees.
 
 ### Ano
 
