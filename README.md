@@ -34,6 +34,7 @@ A curated list of awesome Model Context Protocol (MCP) clients.
     - [Agent Bridge](#agent-bridge)
     - [AgentOne](#agentone)
     - [AIaW](#aiaw)
+    - [Alook](#alook)
     - [Ano](#ano)
     - [AstrBot](#AstrBot)
     - [Autohand Code CLI](#autohand-code-cli)
@@ -253,6 +254,20 @@ Learn more on the [website](https://www.agent-one.dev), [docs](https://docs.agen
 ![Screenshot of AgentOne settings page on account tab](./screenshots/agent-one/2.png)
 
 </details>
+
+### Alook
+
+<table>
+<tr><th align="left">GitHub</th><td>https://github.com/alookai/alook</td></tr>
+<tr><th align="left">Website</th><td>https://alook.ai</td></tr>
+<tr><th align="left">License</th><td>Apache-2.0</td></tr>
+<tr><th align="left">Type</th><td>Desktop app, Web app, Mobile app, CLI</td></tr>
+<tr><th align="left">Platforms</th><td>macOS, Windows, Linux, iOS, Android, Web</td></tr>
+<tr><th align="left">Pricing</th><td>Free / Freemium</td></tr>
+<tr><th align="left">Programming Languages</th><td>TypeScript, Rust</td></tr>
+</table>
+
+Alook is an open-source multiplayer team and community chat workspace where humans and local AI coding agents (Claude Code, Codex, OpenCode, Cursor CLI, Antigravity) collaborate in shared servers, channels, and DMs while code and credentials remain on each member's local machine with zero model markup.
 
 ### AIaW
 
