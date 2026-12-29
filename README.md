@@ -971,6 +971,20 @@ HyperChat is an open Chat client that can use various LLM APIs to provide the be
 
 </details>
 
+### IncoDesk
+
+<table>
+<tr><th align=left>GitHub</th><td>https://github.com/yinghang815-create/incodesk-mcp</td></tr>
+<tr><th align=left>Website</th><td>https://incodesk.com/</td></tr>
+<tr><th align=left>License</th><td>MIT</td></tr>
+<tr><th align=left>Type</th><td>Desktop app</td></tr>
+<tr><th align=left>Platforms</th><td>Windows, MacOS</td></tr>
+<tr><th align=left>Pricing</th><td>Free</td></tr>
+<tr><th align=left>Programming Languages</th><td>TypeScript</td></tr>
+</table>
+
+IncoDesk is a local-first Windows & macOS import workstation and Streamable HTTP MCP client/server (https://incodesk.com/api/mcp) by ChinaBrandPath (Jinhua Wozan Technology Co., Ltd.) for offline supplier quote vaults, 18-digit China USCC license verification, 6-digit WCO HS lookup, and DDP/CIF/FOB landed-cost calculations.
+
 ### JDBCX
 
 <table>
