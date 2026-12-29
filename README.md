@@ -113,6 +113,7 @@ A curated list of awesome Model Context Protocol (MCP) clients.
     - [Agent-cli](#agent-cli)
     - [Zin MCP Client](#zin-mcp-client)
     - [Qordinate](#qordinate)
+    - [QuickRouter Desktop](#quickrouter-desktop)
     - [PraisonAI](#praisonai)
   - [Servers](#servers)
 
@@ -2173,6 +2174,20 @@ Qordinate is a personal assistant that talks on your behalf, it knows what to sh
 ![example3](./screenshots/qordinate/whatsapp.png)
 
 </details>
+
+### QuickRouter Desktop
+
+<table>
+<tr><th align="left">GitHub</th><td>https://github.com/YunSongMax/QuickRouter-Desktop</td></tr>
+<tr><th align="left">Website</th><td>https://quickrouter.ai/en/download</td></tr>
+<tr><th align="left">License</th><td>Proprietary</td></tr>
+<tr><th align="left">Type</th><td>Desktop App</td></tr>
+<tr><th align="left">Platforms</th><td>MacOS, Windows</td></tr>
+<tr><th align="left">Pricing</th><td>Freemium</td></tr>
+<tr><th align="left">Programming Languages</th><td>TypeScript</td></tr>
+</table>
+
+QuickRouter Desktop is a native macOS and Windows AI workspace with MCP tool integration, local repository coding workflows, 4K image/video generation, and unified routing across 280+ OpenAI-, Anthropic-, and Gemini-compatible models. [Learn more](https://quickrouter.ai/en/download).
 
 ### PraisonAI
 
