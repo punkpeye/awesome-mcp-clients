@@ -85,6 +85,7 @@ A curated list of awesome Model Context Protocol (MCP) clients.
     - [NextChat](#nextchat)
     - [Octomind](#octomind)
     - [oterm](#oterm)
+    - [Qloq](#qloq)
     - [Slack MCP Client](#slack-mcp-client)
     - [Runbear](#runbear)
     - [Superinterface](#superinterface)
@@ -1463,6 +1464,22 @@ A terminal client for Ollama, with support for MCP servers.
 
 ![](./screenshots/oterm/chat.png)
 ![](./screenshots/oterm/mcp.svg)
+
+</details>
+
+### Qloq
+
+<table>
+<tr><th align="left">GitHub</th><td>https://github.com/esnihil/qloq</td></tr>
+<tr><th align="left">Website</th><td>-</td></tr>
+<tr><th align="left">License</th><td>AGPL-3.0</td></tr>
+<tr><th align="left">Type</th><td>Mobile App</td></tr>
+<tr><th align="left">Platforms</th><td>Android</td></tr>
+<tr><th align="left">Pricing</th><td>Free</td></tr>
+<tr><th align="left">Programming Languages</th><td>Kotlin</td></tr>
+</table>
+
+A minimal, open-source native Android AI client with Model Context Protocol (MCP) support, a pure AMOLED black UI, and BYOK multi-provider access.
 
 </details>
 
