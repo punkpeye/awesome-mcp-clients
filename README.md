@@ -62,6 +62,7 @@ A curated list of awesome Model Context Protocol (MCP) clients.
     - [FLUJO](#flujo)
     - [Goose](#goose)
     - [Glue](#glue)
+    - [hsocial](#hsocial)
     - [HyperChat](#hyperchat)
     - [JDBCX](#jdbcx)
     - [kibitz](#kibitz)
@@ -937,6 +938,20 @@ Glue is a full-featured, thread-first team chat platform with a built-in AI agen
 ![Glue Create Issue](./screenshots/glue/glue-create-issue.png)
 
 </details>
+
+### hsocial
+
+<table>
+<tr><th align="left">GitHub</th><td>https://github.com/honestTai/hsocial</td></tr>
+<tr><th align="left">Website</th><td>https://hsocial.app</td></tr>
+<tr><th align="left">License</th><td>AGPL-3.0<a href="https://github.com/honestTai/hsocial/blob/master/LICENSE">*</a></td></tr>
+<tr><th align="left">Type</th><td>Desktop app, CLI, Mobile app</td></tr>
+<tr><th align="left">Platforms</th><td>macOS, Windows, Linux, iOS, Android</td></tr>
+<tr><th align="left">Pricing</th><td>Free</td></tr>
+<tr><th align="left">Programming Languages</th><td>TypeScript, Rust, Swift, Kotlin</td></tr>
+</table>
+
+**hsocial** is an open-source, local-first multi-device AI agent workbench with a standalone **MCP Control Center v2**. Configure an MCP server once (stdio or Streamable HTTP with guided OAuth 2.1) and share a single deduplicated instance across 29 integrated coding and office engines (Claude Code, Codex, Antigravity, Cursor, Copilot CLI, OpenCode, and more), with secret-free cross-device MCP sync over Noise IK E2EE, roots-scoped Chrome CDP (`hsocial-chrome`), a 13-service Google Suite connector, and a 26-tool annotated stdio MCP server.
 
 ### HyperChat
 
