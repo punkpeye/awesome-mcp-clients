@@ -72,6 +72,7 @@ A curated list of awesome Model Context Protocol (MCP) clients.
     - [Lutra](#lutra)
     - [mcp-agent](#mcp-agent)
     - [LobeHub](#lobehub)
+    - [Locally AI](#locally-ai)
     - [MCP Chatbot](#mcp-chatbot)
     - [MCP CLI client](#mcp-cli-client)
     - [MCPHost](#mcphost)
@@ -1180,6 +1181,26 @@ Modern AI chat framework with multi-model support: Features OpenAI, Anthropic Cl
 ![](./screenshots/lobehub/settings.png)
 
 </details>
+
+### Locally AI
+
+<table>
+<tr><th align="left">GitHub</th><td>https://github.com/Adityasah2004/Locally-AI</td></tr>
+<tr><th align="left">Website</th><td>https://adityasah2004.github.io/Locally-AI/</td></tr>
+<tr><th align="left">License</th><td>MIT</td></tr>
+<tr><th align="left">Type</th><td>Desktop app</td></tr>
+<tr><th align="left">Platforms</th><td>Linux</td></tr>
+<tr><th align="left">Pricing</th><td>Free</td></tr>
+<tr><th align="left">Programming Languages</th><td>JavaScript, Python</td></tr>
+</table>
+
+Locally AI runs GGUF models with llama.cpp on your own computer and lets them use tools from MCP servers.
+
+**Key features:**
+
+- Connects to local (stdio) and remote (streamable HTTP) MCP servers
+- Finds models already downloaded by Ollama, LM Studio, Jan and GPT4All
+- Built-in calendar, mail, notes and scheduled jobs
 
 ### MCP Chatbot
 
