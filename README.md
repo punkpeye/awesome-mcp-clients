@@ -323,11 +323,11 @@ AstrBot is an Easy-to-use multi-platform LLM chatbot and development framework P
 <tr><th align="left">License</th><td>Proprietary</td></tr>
 <tr><th align="left">Type</th><td>Desktop app, CLI</td></tr>
 <tr><th align="left">Platforms</th><td>macOS, Linux, Windows</td></tr>
-<tr><th align="left">Pricing</th><td>Free app, paid Atlarix Core</td></tr>
+<tr><th align="left">Pricing</th><td>Hobby plan; Pro $20/month</td></tr>
 <tr><th align="left">Programming Languages</th><td>TypeScript, Rust</td></tr>
 </table>
 
-Atlarix is a desktop agent workstation and MCP client for macOS, Linux and Windows. MCP servers are configured per workspace, added by hand or installed in one click from a public marketplace index (with OAuth connectors), and their tools are called on demand or on a schedule through MCP triggers. It runs against managed Atlarix Core models, your own API keys, or local models via Ollama and LM Studio; retrieval is purely lexical with no index or embeddings, and file writes and shell commands wait for approval inside a per-OS write-confining sandbox.
+Atlarix is a private AI agent and MCP client for macOS, Linux and Windows. MCP servers are configured per workspace, added by hand or installed in one click from a public marketplace index (with OAuth connectors), and their tools are called on demand or on a schedule through MCP triggers. It runs on hosted models such as Claude and GPT, with no keys to manage; code search uses no index or embeddings, edits apply with one-click Revert, and on macOS and Linux everyday commands run in a sandbox.
 
 <details>
 <summary>Screenshots</summary>
