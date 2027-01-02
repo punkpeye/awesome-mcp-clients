@@ -2188,6 +2188,20 @@ Qordinate is a personal assistant that talks on your behalf, it knows what to sh
 
 PraisonAI is a production-ready Multi-AI Agents framework with native MCP integration. Features fastest agent instantiation (3.77μs), 100+ LLM support via LiteLLM, agentic workflows (route/parallel/loop/repeat), built-in memory, and self-reflection. Available as Python & JavaScript SDKs.
 
+### XWorkmate
+
+<table>
+<tr><th align="left">GitHub</th><td>https://github.com/shipyard-products/xworkmate-app</td></tr>
+<tr><th align="left">Website</th><td>https://xworktech.com/products/xworkmate/</td></tr>
+<tr><th align="left">License</th><td>Apache-2.0 AND LicenseRef-MITNC-1.0</td></tr>
+<tr><th align="left">Type</th><td>Desktop app</td></tr>
+<tr><th align="left">Platforms</th><td>macOS, Windows, Linux, iOS, Android</td></tr>
+<tr><th align="left">Pricing</th><td>Free</td></tr>
+<tr><th align="left">Programming Languages</th><td>Dart/Flutter, TypeScript</td></tr>
+</table>
+
+XWorkmate is an AI workspace distribution built around DeepSeek Harness and hosted by a cross-platform Flutter shell. Its connectors can connect to remote MCP servers over Streamable HTTP or SSE and register their tools automatically.
+
 ## Servers
 
 Looking for MCP servers? Check out the [awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) repository.
